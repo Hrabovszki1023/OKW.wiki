@@ -9,7 +9,7 @@
 ## Verify Values
 
 * `VarifyValue( "Functional Name", "Expected Value" )`
-* `VarifyValue( "Functional Name", "REGX" "?atch defin* as Regular Expressi*" )`
+* `VerifyValue( "Time", "WCM", "##:## AM" )`  # match one number (0...9) 
 * `VerifyValue( "Email", "REGX", "([\w.-]+)@([\w-]+)((.(\w){2,3})+)" )' -> Email Patter: match with zh@openkeyword.de
 * `VarifyValue( "Functional Name", "LVD" "Match defined as Regular Expression" )`
 
