@@ -10,7 +10,7 @@
 
 * `VarifyValue( "Functional Name", "Expected Value" )`
 * `VarifyValue( "Functional Name", "REGX" "?atch defin* as Regular Expressi*" )`
-* `VarifyValue( "Functional Name", "REGX" "Match defined as Regular Expression" )`
+* `VerifyValue( "Email", "REGX", "([\w.-]+)@([\w-]+)((.(\w){2,3})+)" )' -> Email Patter: match with zh@openkeyword.de
 * `VarifyValue( "Functional Name", "LVD" "Match defined as Regular Expression" )`
 
 
