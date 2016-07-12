@@ -2,6 +2,9 @@
 # GUI-Keywords
 
 ## User Activities
+* `TypeKey( "Functional Name", "Value" )` 
+* `SetValue( "Functional Name", "Value" )` 
+* `Select( "Functional Name", "Value" )` 
 
 ## Memorize Values
 
