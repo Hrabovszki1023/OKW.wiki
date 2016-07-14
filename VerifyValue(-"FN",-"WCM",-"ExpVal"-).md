@@ -10,7 +10,7 @@ Keyword verifies the text-content of a GUI-Object
 | Parameter   | Description  |
 | ------------|:-------------|
 | `FN`        | Functionalname of the GUI-Object|
-| `MatchType` | For wildcard-match set this option to `"WCM"`<br/> See also [[REGX|]]  |
+| `MatchType` | For wildcard-match set this option to `"WCM"`<br/> See also [[REGX|https://github.com/Hrabovszki1023/OKW/wiki/VerifyValue%28-%22FN%22,-%22REGX%22,-%22ExpVal%22-%29]]  |
 | `ExpVal`    | Expected value. Wildcards are possible.|
 
 ### Reserved `ExpVal` Values
