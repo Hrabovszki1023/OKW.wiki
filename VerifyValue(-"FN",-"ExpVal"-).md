@@ -27,14 +27,15 @@ Keyword verifies the text-content of a
  1. `EN.SelectWindow( "Login" )` - Set context to the Window `Login` with the ChildObject you want to verify.
  2. **`EN.VerifyValue( "User", "Zoltan" )`** - then Verify the GUI-Object with the `FN = "User"`
 
-### Ignore VerifyValue
+### Ignore VerifyValue(...)
+There are two ways to ignore a Keyword: Set the Parameter `ExpVal` = `"${IGNORE}"` or simply `""` 
 
  1. `EN.SelectWindow( "Login" )`
  2. **`EN.VerifyValue( "User", "" )`** - Don´t Verify the GUI-Object `FN = "User"`
 
 ### Enviroment Variables
 On Windowssystems the Enviromentvar ´USERNAME` returns the name of the user who is currently logged on.
-OKW resolves the Enviroment `"${USERNAME}"` to currently logged on Username and uses this as expected value (ExpVal). 
+OKW resolves the Enviroment var `${USERNAME}` to currently logged on username and uses this as expected value (ExpVal). 
 
  1. `EN.SelectWindow( "Login" )`
  2. **`EN.VerifyValue( "User", "${USERNAME}" )`** - Don´t Verify the GUI-Object `FN = "User"`
