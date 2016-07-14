@@ -2,8 +2,8 @@
 
 Keyword verifies the text-content of a GUI-Object
 
-* no wildcards
-* no regular expression 
+* wildcards - yes
+* ~~regular expression~~ - no
 
 ### Parameter
 
