@@ -1,4 +1,4 @@
-## `VarifyValue( "FN", "ExpVal" )`
+## `VerifyValue( "FN", "ExpVal" )`
 
 ### Parameter
 
