@@ -6,10 +6,10 @@ Keyword verifies the text-content of a
 
 ### Parameter
 
-| Parameter | Description   |
-| ----------|:-------------:|
+| Parameter | Description  |
+| ----------|:-------------|
 | `FN`      | Functionalname of the GUI-Object|
-| `ExpVal`  | Expected value||
+| `ExpVal`  | Expected value|
 
 ###Example
 
