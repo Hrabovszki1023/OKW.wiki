@@ -1,8 +1,9 @@
 ## `VerifyValue( "FN", "ExpVal" )`
 
-Keyword verifies the text-content of a 
+Keyword verifies the text-content of a GUI-Object
+
 * no wildcards
-* no 
+* no regular expression 
 
 ### Parameter
 
