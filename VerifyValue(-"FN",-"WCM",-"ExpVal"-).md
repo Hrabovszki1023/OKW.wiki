@@ -1,1 +1,47 @@
 ## `VerifyValue( "FN", "WCM", "ExpVal" )`
+
+Keyword verifies the text-content of a GUI-Object
+
+* no wildcards
+* no regular expression 
+
+### Parameter
+
+| Parameter | Description  |
+| ----------|:-------------|
+| `FN`      | Functionalname of the GUI-Object|
+| `ExpVal`  | Expected value|
+
+### Reserved `ExpVal` Values
+
+| Keyword                   | Description  |
+| --------------------------|:-------------|
+| `""` and `${IGNORE}`      | Don´t execute the keyword. Interesting for data-driven testing |
+| `${EMPTY}`                | The Expected value is empty or "" |
+| `${_ENV_}`                | Expected value is empty or "" |
+| `${_MEMKEY_}`             | OKW Parser substitutes with the Value memorized to Key "_MEMKEY_" |
+
+##Examples
+
+### Default Usage
+
+ 1. `EN.SelectWindow( "Login" )` - Set context to the Window `Login` with the ChildObject you want to verify.
+ 2. **`EN.VerifyValue( "User", "Zoltan" )`** - then Verify the GUI-Object with the `FN = "User"`
+
+### Verify an Empty GUI-object
+
+1. **`EN.VerifyValue( "User", "${EMPTY}" )`** - Verifyies that `User` is empty (= "") 
+
+
+### Ignore VerifyValue(...)
+There are two ways to ignore a Keyword: Set the Parameter `ExpVal` = `"${IGNORE}"` or simply `""` 
+
+ 1. `EN.SelectWindow( "Login" )`
+ 2. **`EN.VerifyValue( "User", "" )`** - Don´t Verify the GUI-Object `FN = "User"`
+
+### Enviroment Variables
+On Windowssystems the Enviromentvar ´USERNAME` returns the name of the user who is currently logged on.
+OKW resolves the Enviroment var `${USERNAME}` to currently logged on username and uses this as expected value (ExpVal). 
+
+ 1. `EN.SelectWindow( "Login" )`
+ 2. **`EN.VerifyValue( "User", "${USERNAME}" )`** - Don´t Verify the GUI-Object `FN = "User"`
