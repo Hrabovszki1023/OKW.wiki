@@ -1,5 +1,9 @@
 ## `VerifyValue( "FN", "ExpVal" )`
 
+Keyword verifies the text-content of a 
+* no wildcards
+* no 
+
 ### Parameter
 
 >
