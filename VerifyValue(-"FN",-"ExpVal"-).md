@@ -41,8 +41,8 @@ There are two ways to ignore a Keyword: Set the Parameter `ExpVal` = `"${IGNORE}
  3. **`EN.VerifyValue( "Passwd", "${IGNORE}" )`** - The other way to _ignore_
 
 ### Enviroment Variables
-On Windowssystems the Enviromentvar ´USERNAME` returns the name of the user who is currently logged on.
-OKW resolves the Enviroment var `${USERNAME}` to currently logged on username and uses this as expected value (ExpVal). 
+On Windowssystems the Enviroment variable `USERNAME` returns the name of the user who is currently logged on.
+OKW resolves the Enviroment variable `${USERNAME}` to the currently logged on username and uses this as expected value (ExpVal). 
 
  1. `EN.SelectWindow( "Login" )`
  2. **`EN.VerifyValue( "User", "${USERNAME}" )`** - Matches the GUI-Object `FN = "User"` with the current logged on username?
