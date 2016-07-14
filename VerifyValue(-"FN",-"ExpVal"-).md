@@ -15,12 +15,18 @@ Keyword verifies the text-content of a
 
 | Keyword                   | Description  |
 | --------------------------|:-------------|
-| `""` and `${IGNORE}`      | Don´t execute the keyword|
-| `${EMPTY}`                | Expected value is empty or "" |
+| `""` and `${IGNORE}`      | Don´t execute the keyword. Interesting for data-driven testing |
+| `${EMPTY}`                | The Expected value is empty or "" |
 | `${_ENV_}`                | Expected value is empty or "" |
 | `${_MEMKEY_}`             | OKW Parser substitutes with the Value memorized to Key "_MEMKEY_" |
 
-###Example
+##Examples
 
+### Default Usage
  1. `EN.SelectWindow( "Login" )` - Set context to the Window `Login` with the ChildObject you want to verify.
  2. **`EN.VerifyValue( "User", "Zoltan" )`** - then Verify the GUI-Object with the `FN = "User"`
+
+### `""` and `${IGNORE}`
+
+ 1. `EN.SelectWindow( "Login" )`
+ 2. **`EN.VerifyValue( "User", "" )`** - Don´t Verify the GUI-Object `FN = "User"`
