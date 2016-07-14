@@ -7,10 +7,11 @@ Keyword verifies the text-content of a GUI-Object
 
 ### Parameter
 
-| Parameter | Description  |
-| ----------|:-------------|
-| `FN`      | Functionalname of the GUI-Object|
-| `ExpVal`  | Expected value|
+| Parameter   | Description  |
+| ------------|:-------------|
+| `FN`        | Functionalname of the GUI-Object|
+| `MatchType` | For wildcard-match set this option to "WCM"` |
+| `ExpVal`    | Expected value|
 
 ### Reserved `ExpVal` Values
 
