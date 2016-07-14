@@ -33,7 +33,7 @@ Keyword verifies the text-content of a GUI-Object
 1. **`EN.VerifyValue( "User", "${EMPTY}" )`** - Verifyies that `User` is empty (= "") 
 
 
-### Ignore VerifyValue(...)
+### Ignore execution of Keyword
 There are two ways to ignore a Keyword: Set the Parameter `ExpVal` = `"${IGNORE}"` or simply `""` 
 
  1. `EN.SelectWindow( "Login" )`
