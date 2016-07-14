@@ -38,7 +38,7 @@ There are two ways to ignore a Keyword: Set the Parameter `ExpVal` = `"${IGNORE}
 
  1. `EN.SelectWindow( "Login" )`
  2. **`EN.VerifyValue( "User", "" )`** - This ignores the execution of GUI-Object `FN = "User"`
- 3. **`EN.VerifyValue( "Passwd", "${IGNORE}" )`** - The other way to Ignore
+ 3. **`EN.VerifyValue( "Passwd", "${IGNORE}" )`** - The other way to _ignore_
 
 ### Enviroment Variables
 On Windowssystems the Enviromentvar ´USERNAME` returns the name of the user who is currently logged on.
