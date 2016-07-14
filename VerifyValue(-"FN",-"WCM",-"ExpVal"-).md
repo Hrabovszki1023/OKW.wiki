@@ -10,8 +10,8 @@ Keyword verifies the text-content of a GUI-Object
 | Parameter   | Description  |
 | ------------|:-------------|
 | `FN`        | Functionalname of the GUI-Object|
-| `MatchType` | For wildcard-match set this option to "WCM"` |
-| `ExpVal`    | Expected value|
+| `MatchType` | For wildcard-match set this option to `"WCM"`<br/> See also [[REGX|]]  |
+| `ExpVal`    | Expected value. Wildcards are possible.|
 
 ### Reserved `ExpVal` Values
 
@@ -22,12 +22,21 @@ Keyword verifies the text-content of a GUI-Object
 | `${_ENV_}`                | Expected value is empty or "" |
 | `${_MEMKEY_}`             | OKW Parser substitutes with the Value memorized to Key "_MEMKEY_" |
 
+### Wildcards
+
+| Wildcard | Description  |
+| ---------|:-------------|
+| `?`      | Masks exact one character. |
+| `*`      | Masks 0-n character. |
+| `#`      | Masks exact one numeric character [0-9]. |
+
+
 ##Examples
 
-### Default Usage
+### Exact match
 
  1. `EN.SelectWindow( "Login" )` - Set context to the Window `Login` with the ChildObject you want to verify.
- 2. **`EN.VerifyValue( "User", "Zoltan" )`** - then Verify the GUI-Object with the `FN = "User"`
+ 2. **`EN.VerifyValue( "User", "WCM", "Zoltan" )`** - then Verify the GUI-Object with the `FN = "User"` matches exact to the given expected value.
 
 ### Verify an Empty GUI-object
 
