@@ -37,11 +37,12 @@ Keyword verifies the text-content of a GUI-Object
 There are two ways to ignore a Keyword: Set the Parameter `ExpVal` = `"${IGNORE}"` or simply `""` 
 
  1. `EN.SelectWindow( "Login" )`
- 2. **`EN.VerifyValue( "User", "" )`** - Don´t Verify the GUI-Object `FN = "User"`
+ 2. **`EN.VerifyValue( "User", "" )`** - This ignores the execution of GUI-Object `FN = "User"`
+ 3. **`EN.VerifyValue( "Passwd", "${IGNORE}" )`** - The other way to Ignore
 
 ### Enviroment Variables
 On Windowssystems the Enviromentvar ´USERNAME` returns the name of the user who is currently logged on.
 OKW resolves the Enviroment var `${USERNAME}` to currently logged on username and uses this as expected value (ExpVal). 
 
  1. `EN.SelectWindow( "Login" )`
- 2. **`EN.VerifyValue( "User", "${USERNAME}" )`** - Don´t Verify the GUI-Object `FN = "User"`
+ 2. **`EN.VerifyValue( "User", "${USERNAME}" )`** - Matches the GUI-Object `FN = "User"` with the current logged on username?
