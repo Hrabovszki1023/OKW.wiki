@@ -5,8 +5,11 @@ Keyword verifies the text-content of a
 * no 
 
 ### Parameter
-- `FN` - Functionalname of the GUI-Object
-- `ExpVal` - Expected value
+
+| Parameter | Description   |
+| ----------|:-------------:|
+| `FN`      | Functionalname of the GUI-Object|
+| `ExpVal`  | Expected value||
 
 ###Example
 
