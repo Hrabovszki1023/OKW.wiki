@@ -10,5 +10,5 @@ Keyword verifies the text-content of a
 
 ###Example
 
-1. `EN.SelectWindow( "" )` - Set context to the Window with the ChildObject you want to verify<br/>
-1. `EN.VerifyValue( "Name", "Zoltan" )` - then Verify the GUI-Object with the `FN = "Name"`
+ 1. `EN.SelectWindow( "Login" )` - Set context to the Window `Login` with the ChildObject you want to verify.
+ 2. **`EN.VerifyValue( "User", "Zoltan" )`** - then Verify the GUI-Object with the `FN = "User"`
