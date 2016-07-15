@@ -46,3 +46,9 @@ OKW resolves the Enviroment variable `${USERNAME}` to the currently logged on us
 
  1. `EN.SelectWindow( "Login" )`
  2. **`EN.VerifyValue( "User", "${USERNAME}" )`** - Matches the GUI-Object `FN = "User"` with the current logged on username?
+
+## Late Bound Function Call
+
+| Keyword                       |<-> | Called GUI-Adapter Method  |
+| ------------------------------:|---|:---------------------------|
+| `EN.VerifyValue( FN, ExpVal )` |<->| `public ArrayList<String> VerifyValue( )` |
