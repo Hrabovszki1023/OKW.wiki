@@ -40,14 +40,14 @@ Keyword verifies the text-content of a GUI-Object
 
 ### Verify an Empty GUI-object
 
-1. **`EN.VerifyValue( "User", "${EMPTY}" )`** - Verifyies that `User` is empty (= "") 
+1. **`EN.VerifyValue( "User", "WCM", "${EMPTY}" )`** - Verifies that `User` is empty (= "") 
 
 
 ### Ignore VerifyValue(...)
 There are two ways to ignore a Keyword: Set the Parameter `ExpVal` = `"${IGNORE}"` or simply `""` 
 
  1. `EN.SelectWindow( "Login" )`
- 2. **`EN.VerifyValue( "User", "" )`** - Don´t Verify the GUI-Object `FN = "User"`
+ 2. **`EN.VerifyValue( "User", "WCM", "" )`** - Don´t Verify the GUI-Object `FN = "User"`
 
 ### Enviroment Variables
 On Windowssystems the Enviromentvar ´USERNAME` returns the name of the user who is currently logged on.
