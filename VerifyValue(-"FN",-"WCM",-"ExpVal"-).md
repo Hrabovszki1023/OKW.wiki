@@ -38,6 +38,14 @@ Keyword verifies the text-content of a GUI-Object
  1. `EN.SelectWindow( "Login" )` - Set context to the Window `Login` with the ChildObject you want to verify.
  2. **`EN.VerifyValue( "User", "WCM", "Zoltan" )`** - then Verify the GUI-Object with the `FN = "User"` matches exact to the given expected value.
 
+### Wildcard match
+
+`EN.SelectWindow( "Login" )` - Set context to the Window `Login` with the ChildObject you want to verify.
+
+**`EN.VerifyValue( "User", "WCM", "?oltan" )`** - True with: `Zoltan`, `ooltan` Fail with `oltan`, `oltan` and `oltann`
+**`EN.VerifyValue( "User", "WCM", "*ltan" )`** - True with: `Zoltan`, `ooltan` Fail with `tan`, `oltann
+
+
 ### Verify an Empty GUI-object
 
 1. **`EN.VerifyValue( "User", "WCM", "${EMPTY}" )`** - Verifies that `User` is empty (= "") 
