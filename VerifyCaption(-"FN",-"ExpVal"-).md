@@ -1,0 +1,54 @@
+## `VerifyCaption( "FN", "ExpVal" )`
+
+Keyword verifies the text-content of a GUI-Object
+
+* no wildcards
+* no regular expression 
+
+### Parameter
+
+| Parameter | Description  |
+| ----------|:-------------|
+| `FN`      | Functionalname of the GUI-Object|
+| `ExpVal`  | Expected value|
+
+### Reserved `ExpVal` Values
+
+| Keyword                   | Description  |
+| --------------------------|:-------------|
+| `""` and `${IGNORE}`      | Don´t execute the keyword. Interesting for data-driven testing |
+| `${EMPTY}`                | The Expected value is empty or "" |
+| `${_ENV_}`                | Expected value is empty or "" |
+| `${_MEMKEY_}`             | OKW Parser substitutes with the Value memorized to Key "_MEMKEY_" |
+
+##Examples
+
+### Default Usage
+
+ 1. `EN.SelectWindow( "Login" )` - Set context to the Window `Login` with the ChildObject you want to verify.
+ 2. **`EN.VerifyCaption( "OK", "OK" )`** - then Verify the GUI-Object with the `FN = "OK"`
+
+### Verify an Empty GUI-object
+
+1. **`EN.VerifyCaption( "OK", "${EMPTY}" )`** - Verifyies that `OK` has an empty (= "") Caption 
+
+
+### Ignore execution of Keyword
+There are two ways to ignore a Keyword: Set the Parameter `ExpVal` = `"${IGNORE}"` or simply `""` 
+
+ 1. `EN.SelectWindow( "Login" )`
+ 2. **`EN.VerifyCaption( "User", "" )`** - This ignores the execution of this Keyword `FN = "User"`
+ 3. **`EN.VerifyCaption( "Passwd", "${IGNORE}" )`** - The other way to _ignore_
+
+### Enviroment Variables
+On Windowssystems the Enviroment variable `USERNAME` returns the name of the user who is currently logged on.
+OKW resolves the Enviroment variable `${USERNAME}` to the currently logged on username and uses this as expected value (ExpVal). 
+
+ 1. `EN.SelectWindow( "Login" )`
+ 2. **`EN.VerifyCaption( "User", "${USERNAME}" )`** - Matches the GUI-Object `FN = "User"` with the current logged on username?
+
+## Late Bound Function Call
+
+| Keyword                        |<-> | Called GUI-Adapter Method  |
+| ------------------------------:|---|:---------------------------|
+| `EN.VerifyCaption( FN, ExpVal )` |<->| `public ArrayList<String> VerifyCaption( )` |
