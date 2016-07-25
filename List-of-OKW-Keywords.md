@@ -9,15 +9,15 @@
 ## Verifying
 ### VerifyCaption
 
-* `VerifyCaption( FN, ExpVal )` use for exact match. [[(Read more...)|https://github.com/Hrabovszki1023/OKW/wiki/VerifyCaption%28-FN, ExpVal-%29]]
-* `VerifyCaptionWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`)
-* `VerifyCaptionREGX( FN, ExpVal )` -> Regular-expression match
+* `VerifyCaption( FN, ExpVal )` use for exact match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyCaption%28-FN,-ExpVal-%29]
+* `VerifyCaptionWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyCaptionWCM%28-FN,-ExpVal-%29]
+* `VerifyCaptionREGX( FN, ExpVal )` -> Regular-expression match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyCaptionREGX%28-FN,-ExpVal-%29]
 
 ### VerifyValue
 
-* `VerifyValue( FN, ExpVal )` use for exact match. [[(Read more...)|https://github.com/Hrabovszki1023/OKW/wiki/VerifyValue%28-%22FN%22,-%22ExpVal%22-%29]]
-* `VerifyValueWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`)
-* `VerifyValueREGX( FN, ExpVal )` -> Regular-expression match
+* `VerifyValue( FN, ExpVal )` use for exact match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyValue%28-FN,-ExpVal-%29]
+* `VerifyValueWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyValueWCM%28-FN,-ExpVal-%29]
+* `VerifyValueREGX( FN, ExpVal )` -> Regular-expression match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyValue%28-FN,-ExpVal-%29]
 
 ## Memorize Values
 
