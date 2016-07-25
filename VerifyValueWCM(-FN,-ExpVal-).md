@@ -1,4 +1,4 @@
-## `VerifyValueWCM( "FN" "ExpVal" )`
+## `VerifyValueWCM( FN ExpVal )`
 
 Keyword verifies the text-content of a GUI-Object
 
