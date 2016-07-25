@@ -9,11 +9,9 @@
 ## Verifying
 ### VerifyValue
 
-* `VerifyValue( "Functional Name", "Expected Value" )` use for exact match. [[(Read more...)|https://github.com/Hrabovszki1023/OKW/wiki/VerifyValue%28-%22FN%22,-%22ExpVal%22-%29]]
-* `VerifyValue( "Time", "WCM", "##:## AM" )`  # match one number (0...9) 
-* `VerifyValue( "Email", "REGX", "([\w.-]+)@([\w-]+)((.(\w){2,3})+)" )` -> Email Patter: match with zh@openkeyword.de
-* `VerifyValue( "Name", "LEVD", "1", "Zoltan" )` - Match with  "Zoltan" ,  "Soltan" ,  "Zolttan" <br/> The Levenshtein algorithm (also called edit distance) calculates the minimum number of edit operations that are necessary to the extent alter a specific string to obtain another particular string.
-`
+* `VerifyValue( FN, ExpVal )` use for exact match. [[(Read more...)|https://github.com/Hrabovszki1023/OKW/wiki/VerifyValue%28-%22FN%22,-%22ExpVal%22-%29]]
+* `VerifyValueWCM( "Time", "##:## AM" )`  # match one number (0...9) 
+* `VerifyValueREGX( "Email", "([\w.-]+)@([\w-]+)((.(\w){2,3})+)" )` -> Email-pattern: zh@openkeyword.de is a vaid value
 
 
 ## Memorize Values
