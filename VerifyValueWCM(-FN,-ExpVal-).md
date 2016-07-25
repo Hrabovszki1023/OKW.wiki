@@ -67,4 +67,4 @@ OKW resolves the Enviroment var `${USERNAME}` to currently logged on username an
 
 | Keyword                        |<->| Called GUI-Adapter Method  |
 | ------------------------------:|---|:---------------------------|
-| `EN.VerifyValue( FN, ExpVal )` |<->| `public ArrayList<String> VerifyValue( )` |
+| `EN.VerifyValueWCM( FN, ExpVal )` |<->| `public ArrayList<String> VerifyValue( )` |
