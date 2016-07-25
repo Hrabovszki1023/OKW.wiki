@@ -1,4 +1,4 @@
-## `VerifyCaption( "FN", "ExpVal" )`
+## `VerifyCaption( FN, ExpVal )`
 
 Keyword verifies the text-content of a GUI-Object
 
