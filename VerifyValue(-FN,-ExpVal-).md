@@ -1,4 +1,4 @@
-## `VerifyValue( "FN", "ExpVal" )`
+## `VerifyValue( FN, ExpVal )`
 
 Keyword verifies the text-content of a GUI-Object
 
