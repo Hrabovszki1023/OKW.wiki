@@ -1,4 +1,4 @@
-## `VerifyCaptionWCM( "FN", "ExpVal" )`
+## `VerifyCaptionWCM( FN, ExpVal )`
 
 Keyword verifies the text-content of a GUI-Object
 
