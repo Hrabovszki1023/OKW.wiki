@@ -17,7 +17,7 @@
 
 * `VerifyValue( FN, ExpVal )` use for exact match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyValue%28-FN,-ExpVal-%29]]
 * `VerifyValueWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyValueWCM%28-FN,-ExpVal-%29]]
-* `VerifyValueREGX( FN, ExpVal )` -> Regular-expression match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyValue%28-FN,-ExpVal-%29]]
+* `VerifyValueREGX( FN, ExpVal )` -> Regular-expression match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyValueREGX%28-FN,-ExpVal-%29]]
 
 ## Memorize Values
 
