@@ -1,6 +1,6 @@
 ## `VerifyCaptionWCM( FN, ExpVal )`
 
-Keyword verifies the text-content of a GUI-Object
+Keyword verifies the text-content of a GUI-Object, ( #97 )
 
 * wildcards - yes
 * ~~regular expression~~ - no
