@@ -2,17 +2,22 @@
 
 #GUI-Keywords
 ## User Activities
-* `TypeKey( "Functional Name", "Value" )`
-* `SetValue( "Functional Name", "Value" )` 
-* `Select( "Functional Name", "Value" )` 
+* `TypeKey( FN, Value )`
+* `SetValue( FN, Value )` 
+* `Select( FN, Value )` 
 
 ## Verifying
+### VerifyCaption
+
+* `VerifyCaption( FN, ExpVal )` use for exact match. [[(Read more...)|https://github.com/Hrabovszki1023/OKW/wiki/VerifyCaption%28-FN, ExpVal-%29]]
+* `VerifyCaptionWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`) 
+* `VerifyCaptionREGX( FN, ExpVal )` -> Regular-expression match
+
 ### VerifyValue
 
 * `VerifyValue( FN, ExpVal )` use for exact match. [[(Read more...)|https://github.com/Hrabovszki1023/OKW/wiki/VerifyValue%28-%22FN%22,-%22ExpVal%22-%29]]
-* `VerifyValueWCM( "Time", "##:## AM" )`  # match one number (0...9) 
-* `VerifyValueREGX( "Email", "([\w.-]+)@([\w-]+)((.(\w){2,3})+)" )` -> Email-pattern: zh@openkeyword.de is a vaid value
-
+* `VerifyValueWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`) 
+* `VerifyValueREGX( FN, ExpVal )` -> Regular-expression match
 
 ## Memorize Values
 
