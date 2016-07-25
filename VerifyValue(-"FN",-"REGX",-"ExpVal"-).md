@@ -1,1 +1,1 @@
-## VerifyValue( "FN", "REGX", "ExpVal" )
+## VerifyValueREGX( "FN", "ExpVal" )
