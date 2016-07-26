@@ -9,3 +9,4 @@
 | `SQN`      | Keyword parameter: **S**e**Q**uence**N**ame |
 | `SEQ_ID`   | Keyword parameter: **SEQ**ence**ID** |
 | `TCN`      | Keyword parameter: **T**est**C**ase**N**ame. |
+| `TN`       | Tecnical|
