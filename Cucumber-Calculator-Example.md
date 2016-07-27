@@ -23,15 +23,16 @@ Feature: This is my dummyfeature file
 ```
 
 #Describe Cucumber Steps with OKW
-Die Step-Datei von Cucumber implementiert die Schritte des Feature-File. Sie ist im Grunde das technische Mapping.
-[[Steps.java|https://github.com/Hrabovszki1023/OKW/blob/master/se/src/test/java/okw/cucumber/Steps.java]]
+This is exactly where the OpenKeyWords come into play: The keywords describe the basic user activity on the GUI. The advantages are:
 
-This is exactly where the keywords come into play: The keywords describe the basic user activity on the GUI. The advantages are:
-* The Cucumber steps are easy to understand because they are described with standardized key words.
-* Uniform description of Cucumber steps.
+* The Cucumber steps are easy to understand because they are described with standardized keywords.
+* Uniform description of all Cucumber steps.
 * Low maintenance because the DRY principle is used consistently.
 * The maintenance is independent of individuals.
 * Clarity of the results file: This automatically includes all executed elementary test steps.
+
+The Step file of Cucumber implements the steps of the feature file. It is the technical mapping basically.
+[[Steps.java|https://github.com/Hrabovszki1023/OKW/blob/master/se/src/test/java/okw/cucumber/Steps.java]]
 
 ```java
 package okw.cucumber;
