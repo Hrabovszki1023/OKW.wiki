@@ -95,6 +95,14 @@ public class Steps
 In the following frame File defines the functional names (FN) of Calculator GUI-Objects.
 
 The `@OKW( **FN** )`- Annotation sets funtionalen names, while the GUI adapter classes including the related technical implementation.
+```java
+@OKW(FN = "Calculator")
+public class frmCalculator extends SeBrowserChild {
+  
+  @OKW( FN = "Display" )
+  public SeTextField  display = new SeTextField( "//INPUT[@name='Display']" );
+ ...
+```
 
 Here is the used example Calulator-Frame-File: [[Steps.java|https://github.com/Hrabovszki1023/OKW/blob/master/se/src/test/java/okw/gui/frames/frmCalculator/frmCalculator.java]]
 
