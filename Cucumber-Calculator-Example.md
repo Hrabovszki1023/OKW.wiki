@@ -91,6 +91,10 @@ public class Steps
 
 # Calculator Frame-File
 
+In the following frame File defines the functional names (FN) of Calculator GUI-Objects.
+
+The `@OKW( **FN** )`- Annotation sets funtionalen names, while the GUI adapter classes including the related technical implementation.
+
 Here is the used example Calulator-Frame-File: [[Steps.java|https://github.com/Hrabovszki1023/OKW/blob/master/se/src/test/java/okw/gui/frames/frmCalculator/frmCalculator.java]]
 
 
