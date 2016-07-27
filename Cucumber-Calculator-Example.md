@@ -28,6 +28,7 @@ Die Step-Datei von Cucumber implementiert die Schritte des Feature-File. Sie ist
 
 This is exactly where the keywords come into play: The keywords describe the basic user activity on the GUI. The advantages are:
 * The Cucumber steps are easy to understand because they are described with standardized key words.
+* Low maintenance because the DRY principle is used consistently.
 
 ```java
 package okw.cucumber;
