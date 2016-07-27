@@ -3,7 +3,10 @@ Here is an Example, whow to use OpenKeyword with Cucumber. OpenKeyWord and Cucum
 Let us look at the example of "Calculator":
 
 #Cucumber Feature-File
-Here is the versioned faeturefile: [[myFeature.feature|https://github.com/Hrabovszki1023/OKW/blob/master/se/src/test/resources/myFeature.feature]]
+
+This example describes a simple addition. (Note: Most of the examples in the Web describe the addition as RPN (Reverse Polish Notation) - This example is a _normal_ addition)
+
+Here is the versioned example feature-file: [[myFeature.feature|https://github.com/Hrabovszki1023/OKW/blob/master/se/src/test/resources/myFeature.feature]]
 
 ```gherkin
 Feature: This is my dummyfeature file
@@ -20,8 +23,10 @@ Feature: This is my dummyfeature file
 ```
 
 #Describe Cucumber Steps with OKW
-
+Die Step-Datei von Cucumber implementiert die Schritte des Feature-File. Sie ist im Grunde das technische Mapping.
 [[Steps.java|https://github.com/Hrabovszki1023/OKW/blob/master/se/src/test/java/okw/cucumber/Steps.java]]
+
+Genau an dieser Stelle kommen die Schlüsselwörter ins Spiel: Die Schlüsselwörter beschreiben die elementaren BenutzerAktivitäten auf der GUI. Die Vorteile sind:
 
 ```java
 package okw.cucumber;
