@@ -16,7 +16,7 @@ Keyword verifies the text-content of a GUI-Object
 
 | Keyword                   | Description  |
 | --------------------------|:-------------|
-| `""` and `${IGNORE}`      | Don´t execute the keyword. Interesting for data-driven testing |
+| `""` and `${IGNORE}`      | Don´t execute the keyword. (for data-driven-testing) |
 | `${EMPTY}`                | The Expected value is empty or "" |
 | `${_ENV_}`                | Expected value is empty or "" |
 | `${_MEMKEY_}`             | OKW Parser substitutes with the Value memorized to Key "_MEMKEY_" |
