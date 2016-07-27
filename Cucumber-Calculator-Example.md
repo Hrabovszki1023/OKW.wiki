@@ -27,6 +27,7 @@ Die Step-Datei von Cucumber implementiert die Schritte des Feature-File. Sie ist
 [[Steps.java|https://github.com/Hrabovszki1023/OKW/blob/master/se/src/test/java/okw/cucumber/Steps.java]]
 
 This is exactly where the keywords come into play: The keywords describe the basic user activity on the GUI. The advantages are:
+* The Cucumber steps are easy to understand because they are described with standardized key words.
 
 ```java
 package okw.cucumber;
