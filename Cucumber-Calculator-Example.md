@@ -9,6 +9,7 @@ Here is the versioned faeturefile: [[myFeature.feature|https://github.com/Hrabov
 
 [[Steps.java||https://github.com/Hrabovszki1023/OKW/blob/master/se/src/test/java/okw/cucumber/Steps.java]]
 
+```java
 package okw.cucumber;
 
 import okw.core.EN;
@@ -60,3 +61,4 @@ public class Steps
     EN.VerifyValue( "Display", arg1 );
   }
 }
+```
