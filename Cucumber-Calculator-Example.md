@@ -26,7 +26,7 @@ Feature: This is my dummyfeature file
 Die Step-Datei von Cucumber implementiert die Schritte des Feature-File. Sie ist im Grunde das technische Mapping.
 [[Steps.java|https://github.com/Hrabovszki1023/OKW/blob/master/se/src/test/java/okw/cucumber/Steps.java]]
 
-Genau an dieser Stelle kommen die Schlüsselwörter ins Spiel: Die Schlüsselwörter beschreiben die elementaren BenutzerAktivitäten auf der GUI. Die Vorteile sind:
+This is exactly where the keywords come into play: The keywords describe the basic user activity on the GUI. The advantages are:
 
 ```java
 package okw.cucumber;
