@@ -31,6 +31,7 @@ This is exactly where the keywords come into play: The keywords describe the bas
 * Uniform description of Cucumber steps.
 * Low maintenance because the DRY principle is used consistently.
 * The maintenance is independent of individuals.
+* Clarity of the results file: This automatically includes all executed elementary test steps.
 
 ```java
 package okw.cucumber;
