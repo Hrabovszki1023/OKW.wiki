@@ -104,6 +104,8 @@ public class frmCalculator extends SeBrowserChild {
  ...
 ```
 
+Here is the used example Calulator-Frame-File: [[Steps.java|https://github.com/Hrabovszki1023/OKW/blob/master/se/src/test/java/okw/gui/frames/frmCalculator/frmCalculator.java]]
+
 ## How does this work?
 Let's look at the testing of the display as an example: 
 
@@ -112,7 +114,5 @@ Let's look at the testing of the display as an example:
     EN.VerifyValue( "Display", arg1 );
 ```
 
-
-Here is the used example Calulator-Frame-File: [[Steps.java|https://github.com/Hrabovszki1023/OKW/blob/master/se/src/test/java/okw/gui/frames/frmCalculator/frmCalculator.java]]
-
-
+| Keyword |Description|
+|========:|:===========================|
