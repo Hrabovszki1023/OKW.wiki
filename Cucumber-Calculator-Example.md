@@ -114,5 +114,7 @@ Let's look at the testing of the display as an example:
     EN.VerifyValue( "Display", arg1 );
 ```
 
-| Keyword |Description|
-|========:|:===========================|
+| Keyword                             | Description                                   |
+|------------------------------------:|:----------------------------------------------|
+| `EN.SelectWindow( "Calculator" )`   | OKW invokes the Method frmCalculator.SelectWindow() and the context is setted on frmCalculator<br/> frmCalculator has the annotation '@OKW(FN = "Calculator")' |
+| `EN.VerifyValue( "Display", arg1 )` | OKW invokes the Method frmCalculator.display.VerifyValue()<br/>frmCalculator.display has the annotation '@OKW( FN = "Display" )` |
