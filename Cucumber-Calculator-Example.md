@@ -1,3 +1,5 @@
+<img src="https://www.openkeyword.de/images/OKW_Logos/150x78/okw_color_msoffice_nobackground.png" width="150px" height="78px" />
+
 Here is an example of how OpenKeyWord can be used with Cucumber. OpenKeyWord and Cucumber complement each other perfectly: While Cucumber is a high level description, OKW describes the elementary test steps.
 
 Let us look at the example of "Calculator":
