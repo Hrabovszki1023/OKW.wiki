@@ -30,6 +30,7 @@ This is exactly where the OpenKeyWords come into play: The keywords describe the
 * Low maintenance because the DRY principle is used consistently.
 * The maintenance is independent of individuals.
 * Clarity of the results file: This automatically includes all executed elementary test steps.
+* Fast, because the KeyWord are ready for use and there is less implementation necessary.
 
 The Step file of Cucumber implements the steps of the feature file. It is the technical mapping basically.
 
