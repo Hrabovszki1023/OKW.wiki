@@ -92,6 +92,63 @@ public class Steps
 }
 ```
 
+# Result
+
+```
+Feature: This is my dummyfeature file
+
+Start app: "Firefox"
+
+Typekey: "URL" = "http://www.schulferien.org/taschenrechner/taschenrechner.html"
+Select window: "Calculator"
+Click on: "1"
+Select window: "Calculator"
+Click on: "+"
+Click on: "2"
+Click on: "0"
+Click on: "0"
+Click on: "="
+Select window: "Calculator"
+Click on: "-"
+Click on: "2"
+Click on: "0"
+Click on: "0"
+Click on: "="
+Select window: "Calculator"
+Click on: "/"
+Click on: "5"
+Click on: "5"
+Click on: "5"
+Click on: "="
+Select window: "Calculator"
+Click on: "*"
+Click on: "5"
+Click on: "5"
+Click on: "5"
+Click on: "="
+Select window: "Calculator"
+Verify value: "Display" = "1"
+  --------------------------------------------------------------------------------
+  Pass: Size is OK!
+  --------------------------------------------------------------------------------
+  --------------------------------------------------------------------------------
+  Pass: 1 = 1
+  --------------------------------------------------------------------------------
+
+  Scenario: Calculating with the four basic arithmetic operations # /Users/zoltan/git/OKW/se/src/test/resources/myFeature.feature:3
+    Given I use the calculater                                    # Steps.i_use_the_calculater()
+    When I enter "1" into the calculator                          # Steps.i_enter_into_the_calculator(String)
+    And I add "200"                                               # Steps.i_add(String)
+    And I subtract "200"                                          # Steps.i_subtract(String)
+    And I divide by "555"                                         # Steps.i_divide_by(String)
+    And I multiply by "555"                                       # Steps.i_multiply_by(String)
+    Then the calculated result is "1"                             # Steps.the_calculated_result_is(String)
+
+1 Scenarios (1 passed)
+7 Steps (7 passed)
+0m9,432s
+```
+
 # Calculator Frame-File
 
 In the following frame File defines the functional names (FN) of Calculator GUI-Objects.
