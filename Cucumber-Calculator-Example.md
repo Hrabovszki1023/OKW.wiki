@@ -13,15 +13,14 @@ Here is the versioned example feature-file: [[myFeature.feature|https://github.c
 ```gherkin
 Feature: This is my dummyfeature file
 
-  Scenario: Add two numbers
-    Given Calculator is started
-    And The Calculator exists
-    When I enter "123" into the calculator
-    And I press "+"
-    And I enter "12" into the calculator
-    And I press "="
-    Then the Calculator displays "135"
-    And I Close Calculator
+  Scenario: Calculating with the four basic arithmetic operations
+    Given I use the calculater
+    When I enter "1" into the calculator
+    And I add "200"
+    And I subtract "200"
+    And I divide by "555"
+    And I multiply by "555"
+    Then the calculated result is "1"
 ```
 
 #Describe Cucumber Steps with OKW
