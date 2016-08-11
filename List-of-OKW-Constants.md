@@ -2,10 +2,10 @@ The following OKW constants are reserved.
 
 | OKW constants      | Description  |
 | -------------------|:-------------|
-| [[${DELETE}|List-of-OKW-Constants#delete]]    | Clears the contents of a GUI object. Example: ```TypeKey( "Name", "${DELETE}" )``` |
-| ```${IGNORE}```    | Step over the Keyword (```TypeKey( "Name" = "${IGNORE}")```)
-| ```${EMPTY}```     | für PrüfeWert: Das Objekt ist "leer" enthält also keinen/e Wert/e (= ""):                Anmerkung: Prüfen ob ein "Leer-Auswahl" bei ComboBox und DropDownList notwendig ist. 
-| ```${SEP}```       |  delimiter for values,
+| [[${DELETE}|List-of-OKW-Constants#delete]] | Clears the contents of a GUI object.|
+| [[${IGNORE}|List-of-OKW-Constants#ignore]] | Step over the Keyword (```TypeKey( "Name" = "${IGNORE}")```)
+| [[${EMPTY} |List-of-OKW-Constants#empty]]  | Das Objekt ist "leer" enthält also keinen/e Wert/e (= "") |
+| [[${SEP}   |List-of-OKW-Constants#sep]]    |  Delimiter for values |  
 | ```${VSEP}```, ```${HSEP}``` | delimiter for tables | 
 
 # ```${DELETE}```
