@@ -62,10 +62,10 @@ Das ```${IGNORE}``` selbst wird von der Methoden der Klasse OK umgesetzt. Das au
 Bei Prüfe Wert ist diese angezeigt/notwendig : 
 
 <pre>
-Verify Value( "Name", "${EMPTY}" )
+VerifyValue( "Name", "${EMPTY}" )
 </pre>
 
-Hinweis: ```PrüfeWert( "Name", "${LEER}" )``` Ignoriert die Ausführung des Schlüsselwortes. D.h. Es wird kein Wert geprüft.
+**Note:** ```VerifyValue( "Name", "" )``` ignores the execution of the keyword. In other words, nothing is checked.
 
 ## Technische Anmerkung
 
