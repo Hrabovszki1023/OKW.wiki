@@ -10,10 +10,10 @@ The following OKW constants are reserved.
 
 # ```${DELETE}```
 
-Daten des GUI Objektes wird gelöscht. Wenn ein Wert im Objekt eingetragen ist, dann ist anschließend kein Wert im Objekt enthalten.
+The value of the GUI object will be deleted/cleared.
 
 <pre>
-EN.TypeKey( "Name", "${DELETE}" )
+TypeKey( "Name", "${DELETE}" )
 </pre>
 
 Wenn mehrere Werte an ein GUI-Objekt übergeben werden sollen, dann 
