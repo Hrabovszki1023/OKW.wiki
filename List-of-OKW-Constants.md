@@ -3,8 +3,8 @@ The following OKW constants are reserved.
 | OKW constants      | Description  |
 | -------------------|:-------------|
 | [[${DELETE}|List-of-OKW-Constants#delete]] | Clears the contents of a GUI object.|
-| [[${IGNORE}|List-of-OKW-Constants#ignore]] | Step over the Keyword (```TypeKey( "Name" = "${IGNORE}")```)
-| [[${EMPTY} |List-of-OKW-Constants#empty]]  | Das Objekt ist "leer" enthält also keinen/e Wert/e (= "") |
+| [[${IGNORE}|List-of-OKW-Constants#ignore]] | Ignore or Step over the keyword.|
+| [[${EMPTY} |List-of-OKW-Constants#empty]]  | The object is "empty". |
 | [[${SEP}   |List-of-OKW-Constants#sep]]    | Delimiter for values. |  
 | [[${VSEP}, ${HSEP}|List-of-OKW-Constants#vsep]] | Delimiter for tables. | 
 
