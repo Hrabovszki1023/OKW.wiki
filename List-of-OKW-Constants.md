@@ -23,7 +23,7 @@ Select: ( "Artist", "Frank Zappa${SEP}Rex Gildo" )
 </pre>
 
 
-# Technische Anmerkung
+## Technische Anmerkung
 
 Das Löschen selbst wird von der GUI-Klasse (z.B. ```SeTextField```, ```SeListBox```) umgesetzt.
 
