@@ -5,8 +5,8 @@ The following OKW constants are reserved.
 | [[${DELETE}|List-of-OKW-Constants#delete]] | Clears the contents of a GUI object.|
 | [[${IGNORE}|List-of-OKW-Constants#ignore]] | Step over the Keyword (```TypeKey( "Name" = "${IGNORE}")```)
 | [[${EMPTY} |List-of-OKW-Constants#empty]]  | Das Objekt ist "leer" enthält also keinen/e Wert/e (= "") |
-| [[${SEP}   |List-of-OKW-Constants#sep]]    |  Delimiter for values |  
-| ```${VSEP}```, ```${HSEP}``` | delimiter for tables | 
+| [[${SEP}   |List-of-OKW-Constants#sep]]    | Delimiter for values. |  
+| ```${VSEP}```, ```${HSEP}``` | Delimiter for tables. | 
 
 # ```${DELETE}```
 
@@ -73,9 +73,9 @@ Die Verwendung erfolgt in der Klasse OK. Hier wird ```${EMPTY}``` nach ```""``` 
 Für Trennung der Werte in einem Objekt, z.B. Mehrfach-Auswahl in einer ListBox.
 
 <pre>
-WähleAus: "Künstler" = "Heino${SEP}Rex Gildo"
+Select: "Artist" = "Frank Zappa${SEP}Rex Gildo"
 </pre>
 
 ## Technische Anmerkung
 
-Die Trennung der Werte erfolgt in der Klasse OK. Die Werte werde in den GUI-Objekten als Liste weiterverarbeitet.
+Die Trennung der Werte erfolgt in der Klasse ```OK```. Die Werte werde in den GUI-Objekten als Liste weiterverarbeitet.
