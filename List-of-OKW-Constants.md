@@ -4,8 +4,8 @@ The following OKW constants are reserved.
 * ```${IGNORE}``` - Schlüsselworte nicht ausführen (```Gib ein: "Name" = "${IGNORE}"```)
 * ```${EMPTY}``` - für PrüfeWert: Das Objekt ist "leer" enthält also keinen/e Wert/e (= ""): 
                  Anmerkung: Prüfen ob ein "Leer-Auswahl" bei ComboBox und DropDownList notwendig ist. 
-* ```${SEP}``` Trenn-Zeichen,
-* ```${VSEP}```, ```${HSEP}``` Tabellen-Trennzeichen
+* ```${SEP}``` - delimiter for values,
+* ```${VSEP}```, ```${HSEP}``` delimiter for tables
 
 # ```${DELETE}```
 
