@@ -16,7 +16,7 @@ Type Key( "Name", "${DELETE}" )
 </pre>
 
 Wenn mehrere Werte an ein GUI-Objekt übergeben werden sollen, dann 
-werden ${LÖSCHEN} der erste Wert sein.
+werden ```${DELETE}``` der erste Wert sein.
 <pre>
 Select: ( "Artist", "${DELETE}" )
 Select: ( "Artist", "Frank Zappa${SEP}Rex Gildo" )
@@ -25,21 +25,21 @@ Select: ( "Artist", "Frank Zappa${SEP}Rex Gildo" )
 
 # Technische Anmerkung
 
-Das Löschen selbst wird von der GUI-Klasse (z.B. SeTextField, SeListBox) umgesetzt.
+Das Löschen selbst wird von der GUI-Klasse (z.B. ```SeTextField```, ```SeListBox```) umgesetzt.
 
-Wenn ein GUI-Element das Löschen nicht ermöglicht, z.B. Auswahlliste besitzt nicht den Zustand "${EMPTY}" dann ist die Verwendung nicht möglich, 
+Wenn ein GUI-Element das Löschen nicht ermöglicht, z.B. Auswahlliste besitzt nicht den Zustand ```${EMPTY}``` dann ist die Verwendung nicht möglich, 
 bzw. wird vom GUI-Objekt nicht umgesetzt.
 
 
-# ${IGNORE}
+# ```${IGNORE}```
 
-Das SchlüsselWort wird nicht ausgeführt. Die OKW-Konstante ist wichtig bei wiederverwendbaren Sequenzen, dadurch können bei datengetriebenen Tests die aktivitäten der Schlüsselwörter abgeschaltet werden.
+Das SchlüsselWort wird nicht ausgeführt. Die OKW-Konstante ist wichtig bei wiederverwendbaren Sequenzen, dadurch können bei datengetriebenen Tests die Aktivitäten der Schlüsselwörter abgeschaltet werden.
 
 <pre>
 Select ( "Artist", "${IGNORE}"
 </pre>
 
-Diese OKW-Konstante ist gleichwertig mit "" = string.empty. 
+Diese OKW-Konstante ist gleichwertig mit ```""```. 
 D.h. das folgende Beispiel ist gleichwertig mit dem vorherigen Beispiel.
 
 <pre>
@@ -50,24 +50,24 @@ ${IGNORIEREN} darf nicht mit anderen Werten kombiniert werde. - es wird eine Exc
 
 ## Technische Anmerkung
 
-Das IGNORIEREN selbst wird von der Methoden der Klasse OK umgesetzt. Das auslösen der Exception erfolgt von den GUI-Adapterklassen.
+Das ```${IGNORE}``` selbst wird von der Methoden der Klasse OK umgesetzt. Das auslösen der Exception erfolgt von den GUI-Adapterklassen.
 
-# ${LEER}
+# ```${EMPTY}```
 
 Bei Prüfe Wert ist diese angezeigt/notwendig : 
 
 <pre>
-PrüfeWert: "Name" = "${LEER}"
+Verify Value( "Name", "${EMPTY}" )
 </pre>
 
 Hinweis: ```PrüfeWert( "Name", "${LEER}" )``` Ignoriert die Ausführung des Schlüsselwortes. D.h. Es wird kein Wert geprüft.
 
 ## Technische Anmerkung
 
-Die Verwendung erfolgt in der Klasse OK. Hier wird ${LEER} nach sting.empty umgesetzt und mit dem aktuellen Wert des Objektes verglichen.
+Die Verwendung erfolgt in der Klasse OK. Hier wird ```${EMPTY}``` nach ```""``` umgesetzt und mit dem aktuellen Wert des Objektes verglichen.
 
 
-# ${SEP}
+# ```${SEP}```
 
 Für Trennung der Werte in einem Objekt, z.B. Mehrfach-Auswahl in einer ListBox.
 
