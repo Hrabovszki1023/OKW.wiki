@@ -5,7 +5,7 @@
 | -----------|:-------------|
 | `AN`       | Keyword parameter: **A**pplication**N**ame - Functional name of the applikation |
 | `ExpVal`   | Keyword parameter: The **Exp**ected **Val**ue in verification. |
-| Frame    | A Frame <ul><li>is a description of the GUI</li><li>which maps the FN to a GUI-Adapter</li><li>and holds the locator for the Object recognition</li></ul>  |
+| Frame    | A Frame <ul><li>is a description of the GUI</li><li>which maps the FN to a GUI-Adapter</li><li>holds the locator for the Object recognition</li><li>definition of object specific OKW-LBFs </li></ul>  |
 | `FN`       | Keyword parameter: **F**unctional**N**ame of the GUI-object, e.g. name of main-window or child-window.|
 | GUI-Adapter||
 | `MemKey`   | Keyword parameter: User defined name in `Memmorize*-keywords to save the KeyWord-specific value. ${MemKey} gets the value of saved MemKey. |
