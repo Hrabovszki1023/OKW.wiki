@@ -37,14 +37,18 @@ bzw. wird vom GUI-Objekt nicht umgesetzt.
 Das SchlüsselWort wird nicht ausgeführt. Die OKW-Konstante ist wichtig bei wiederverwendbaren Sequenzen, dadurch können bei datengetriebenen Tests die Aktivitäten der Schlüsselwörter abgeschaltet werden.
 
 <pre>
-Select ( "Artist", "${IGNORE}"
+Select ( "Artist", "${IGNORE}" )
+TypeKey ( "Artist", "${IGNORE}" )
+VerifyValue ( "Artist", "${IGNORE}" )
 </pre>
 
 Diese OKW-Konstante ist gleichwertig mit ```""```. 
 D.h. das folgende Beispiel ist gleichwertig mit dem vorherigen Beispiel.
 
 <pre>
-Select ( "Künstler",  "" )
+Select ( "Artist", "" )
+TypeKey ( "Artist", "" )
+VerifyValue ( "Artist", "" )
 </pre>
 
 ${IGNORIEREN} darf nicht mit anderen Werten kombiniert werde. - es wird eine Exception ausgelöst und ein Testlauf beendet.
