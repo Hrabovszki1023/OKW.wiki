@@ -1,13 +1,13 @@
 The following OKW constants are reserved.
 
-* ${DELETE} - Löscht den Inhalt eines GUI Objektes. Beispiel: Type Key( "Name", "${DELETE}" )
-* ${IGNORE} - Aktion des Schlüsselwortes überspringen (Gib ein: "Name" = "${IGNORE}"
-* ${EMPTY} - für PrüfeWert: Das Objekt ist "leer" enthält also keinen/e Wert/e (= ""): 
+* ```${DELETE}``` - Löscht den Inhalt eines GUI Objektes. Beispiel: ```Type Key( "Name", "${DELETE}" )```
+* ```${IGNORE}``` - Aktion des Schlüsselwortes überspringen (Gib ein: "Name" = "${IGNORE}"
+* ```${EMPTY}``` - für PrüfeWert: Das Objekt ist "leer" enthält also keinen/e Wert/e (= ""): 
                  Anmerkung: Prüfen ob ein "Leer-Auswahl" bei ComboBox und DropDownList notwendig ist. 
-* ${SEP} Trenn-Zeichen,
-* ${VSEP} ${HSEP} Tabellen-Trennzeichen
+* ```${SEP}``` Trenn-Zeichen,
+* ```${VSEP}```, ```${HSEP}``` Tabellen-Trennzeichen
 
-# ${DELETE}
+# ```${DELETE}```
 
 Daten des GUI Objektes wird gelöscht. Wenn ein Wert im Objekt eingetragen ist, dann ist anschließend kein Wert im Objekt enthalten.
 
