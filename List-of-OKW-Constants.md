@@ -6,7 +6,7 @@ The following OKW constants are reserved.
 | [[${IGNORE}|List-of-OKW-Constants#ignore]] | Step over the Keyword (```TypeKey( "Name" = "${IGNORE}")```)
 | [[${EMPTY} |List-of-OKW-Constants#empty]]  | Das Objekt ist "leer" enthält also keinen/e Wert/e (= "") |
 | [[${SEP}   |List-of-OKW-Constants#sep]]    | Delimiter for values. |  
-| ```${VSEP}```, ```${HSEP}``` | Delimiter for tables. | 
+| [[${VSEP}, ${HSEP}|List-of-OKW-Constants#vsep]] | Delimiter for tables. | 
 
 # ```${DELETE}```
 
