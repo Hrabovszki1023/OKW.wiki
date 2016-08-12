@@ -26,8 +26,7 @@ Select: ( "Artist", "${DELETE}${SEP}Frank Zappa${SEP}Rex Gildo" )
 
 Deleting the value in the GUI objects is implemented by the GUI Adapter (e.g. ```SeTextField```, ```SeListBox```).
 
-Wenn ein GUI-Element das Löschen nicht ermöglicht, z.B. Auswahlliste besitzt nicht den Zustand ```${EMPTY}``` dann ist die Verwendung nicht möglich, 
-bzw. wird vom GUI-Objekt nicht umgesetzt.
+When deleting a GUI object is not possible (for example, selection list does not have the condition $ {EMPTY}), then the GUI property of GUI adapter must be considered.
 
 
 # ```${IGNORE}```
