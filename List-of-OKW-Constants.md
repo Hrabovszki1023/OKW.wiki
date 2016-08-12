@@ -51,7 +51,7 @@ TypeKey ( "Artist", "" )
 VerifyValue ( "Artist", "" )
 </pre>
 
-${IGNORIEREN} darf nicht mit anderen Werten kombiniert werde. - es wird eine Exception ausgelöst und ein Testlauf beendet.
+$ {IGNORE} may not be combined with other values. - It will raise an exception and a test case is terminated.
 
 ## Technical Note
 
