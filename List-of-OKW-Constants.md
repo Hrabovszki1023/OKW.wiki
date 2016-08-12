@@ -51,11 +51,11 @@ TypeKey ( "Artist", "" )
 VerifyValue ( "Artist", "" )
 </pre>
 
-$ {IGNORE} may not be combined with other values. - It will raise an exception and a test case is terminated.
+```${IGNORE}``` may not be combined with other values. - It will raise an exception and a test case is terminated.
 
 ## Technical Note
 
-Das ```${IGNORE}``` selbst wird von der Methoden der Klasse OK umgesetzt. Das auslösen der Exception erfolgt von den GUI-Adapterklassen.
+```${IGNORE}``` is evaluated by the OK class. The OKW-Method of a GUI-Adapter (LFC) is not called in this case.
 
 # ```${EMPTY}```
 
