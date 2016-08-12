@@ -16,11 +16,9 @@ The value of the GUI object will be deleted/cleared.
 TypeKey( "Name", "${DELETE}" )
 </pre>
 
-Wenn mehrere Werte an ein GUI-Objekt übergeben werden sollen, dann 
-werden ```${DELETE}``` der erste Wert sein.
+**Note:** Are values already selected in a GUI object, then these can be cleared with AAA. These AAA is specified as the first value:
 <pre>
-Select: ( "Artist", "${DELETE}" )
-Select: ( "Artist", "Frank Zappa${SEP}Rex Gildo" )
+Select: ( "Artist", "${DELETE}${SEP}Frank Zappa${SEP}Rex Gildo" )
 </pre>
 
 
