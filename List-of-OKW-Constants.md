@@ -26,7 +26,7 @@ Select: ( "Artist", "Frank Zappa${SEP}Rex Gildo" )
 
 ## Technical Note
 
-Das Löschen selbst wird von der GUI-Klasse (z.B. ```SeTextField```, ```SeListBox```) umgesetzt.
+Deleting the value in the GUI objects is implemented by the GUI Adapter (e.g. ```SeTextField```, ```SeListBox```).
 
 Wenn ein GUI-Element das Löschen nicht ermöglicht, z.B. Auswahlliste besitzt nicht den Zustand ```${EMPTY}``` dann ist die Verwendung nicht möglich, 
 bzw. wird vom GUI-Objekt nicht umgesetzt.
