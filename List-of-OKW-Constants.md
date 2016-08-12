@@ -24,7 +24,7 @@ Select: ( "Artist", "Frank Zappa${SEP}Rex Gildo" )
 </pre>
 
 
-## Technische Anmerkung
+## Technical Note
 
 Das Löschen selbst wird von der GUI-Klasse (z.B. ```SeTextField```, ```SeListBox```) umgesetzt.
 
@@ -53,7 +53,7 @@ VerifyValue ( "Artist", "" )
 
 ${IGNORIEREN} darf nicht mit anderen Werten kombiniert werde. - es wird eine Exception ausgelöst und ein Testlauf beendet.
 
-## Technische Anmerkung
+## Technical Note
 
 Das ```${IGNORE}``` selbst wird von der Methoden der Klasse OK umgesetzt. Das auslösen der Exception erfolgt von den GUI-Adapterklassen.
 
@@ -67,14 +67,14 @@ VerifyValue( "Name", "${EMPTY}" )
 
 **Note:** ```VerifyValue( "Name", "" )``` ignores the execution of the keyword. In other words, nothing is checked.
 
-## Technische Anmerkung
+## Technical Note
 
-Die Verwendung erfolgt in der Klasse OK. Hier wird ```${EMPTY}``` nach ```""``` umgesetzt und mit dem aktuellen Wert des Objektes verglichen.
+Die Auswertung erfolgt in der Klasse ```OK```. Hier wird ```${EMPTY}``` nach ```""``` umgesetzt und mit dem aktuellen Wert des Objektes verglichen.
 
 
 # ```${SEP}```
 
-Für Trennung der Werte in einem Objekt, z.B. Mehrfach-Auswahl in einer ListBox.
+```${SEP}``` is used to separate values. E.g. multiple selection in a ListBox.
 
 <pre>
 Select: "Artist" = "Frank Zappa${SEP}Rex Gildo"
