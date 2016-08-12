@@ -59,7 +59,7 @@ VerifyValue ( "Artist", "" )
 
 # ```${EMPTY}```
 
-Bei Prüfe Wert ist diese angezeigt/notwendig : 
+The OKW constant ```${EMPTY}``` is necessary for the "VerifyValue"-keywords:
 
 <pre>
 VerifyValue( "Name", "${EMPTY}" )
@@ -69,7 +69,7 @@ VerifyValue( "Name", "${EMPTY}" )
 
 ## Technical Note
 
-Die Auswertung erfolgt in der Klasse ```OK```. Hier wird ```${EMPTY}``` nach ```""``` umgesetzt und mit dem aktuellen Wert des Objektes verglichen.
+The evaluation of ```${EMPTY}``` occurs in the class ```OK```: ```OK``` converts AAAA to BBBB and compares this value with the current value of the GUI object.
 
 
 # ```${SEP}```
