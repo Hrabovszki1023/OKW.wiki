@@ -34,7 +34,7 @@ bzw. wird vom GUI-Objekt nicht umgesetzt.
 
 # ```${IGNORE}```
 
-Das SchlüsselWort wird nicht ausgeführt. Die OKW-Konstante ist wichtig bei wiederverwendbaren Sequenzen, dadurch können bei datengetriebenen Tests die Aktivitäten der Schlüsselwörter abgeschaltet werden.
+A OKW-keyword is skipped when ```${IGNORE}``` is entered as a value. This constant is important when re-usable sequences. With this, the activities of the OKW-keywords can be turned off in data-driven test.
 
 <pre>
 Select ( "Artist", "${IGNORE}" )
@@ -42,8 +42,8 @@ TypeKey ( "Artist", "${IGNORE}" )
 VerifyValue ( "Artist", "${IGNORE}" )
 </pre>
 
-Diese OKW-Konstante ist gleichwertig mit ```""```. 
-D.h. das folgende Beispiel ist gleichwertig mit dem vorherigen Beispiel.
+**Important:** ```""``` (empty string) is equivalent to ```${IGNORE}```.
+The following example is equivalent to the previous example.
 
 <pre>
 Select ( "Artist", "" )
