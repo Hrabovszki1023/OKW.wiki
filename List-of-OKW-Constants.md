@@ -80,6 +80,6 @@ Die Auswertung erfolgt in der Klasse ```OK```. Hier wird ```${EMPTY}``` nach ```
 Select: "Artist" = "Frank Zappa${SEP}Rex Gildo"
 </pre>
 
-## Technische Anmerkung
+## Technical Note
 
-Die Trennung der Werte erfolgt in der Klasse ```OK```. Die Werte werde in den GUI-Objekten als Liste weiterverarbeitet.
+The separation of the values are in the ```OK``` class. The values are further processed in the GUI adapters as a list.
