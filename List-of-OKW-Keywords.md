@@ -1,6 +1,17 @@
 <img src="https://www.openkeyword.de/images/OKW_Logos/150x78/okw_color_msoffice_nobackground.png" width="150px" height="78px" />
 
 #GUI-Keywords
+
+## Testcase
+
+* `BeginTest( TN )`
+* `EndTest()`
+
+## Applikation
+
+* `StarApp( AN )`
+* `StopApp( AN )`
+
 ## User Activities
 
 * `ClickOn( FN )`
@@ -12,15 +23,15 @@
 * `SelectMenu( FN, Val )`
 * `TypeKey( FN, Val )`
 
+## Sequence
+
+* `Sequence( FN, SQN, SEQ_ID )`
+
 ## Verifying
 
 * `VerifyExists( FN, ExpVal)`
 * `VerifyHasFocus( FN, ExpVal )`
 * `VerifyIsActive( FN, ExpVal ) `
-
-## Sequence
-
-* `Sequence( FN, SQN, SEQ_ID )`
 
 ## Window specific Kewords
 
