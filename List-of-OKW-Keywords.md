@@ -2,11 +2,30 @@
 
 #GUI-Keywords
 ## User Activities
-* `TypeKey( FN, Val )`
+
+* `ClickOn( FN )`
+* `DoubleClickOn( FN )`
+* `SetFocus( FN )`
 * `SetValue( FN, Val )`
 * `Select( FN, Val )`
+* `SelectMenu( FN )`
+* `SelectMenu( FN, Val )`
+* `TypeKey( FN, Val )`
 
 ## Verifying
+
+* `VerifyExists( FN, ExpVal)`
+* `VerifyHasFocus( FN, ExpVal )`
+* `VerifyIsActive( FN, ExpVal ) `
+
+## Sequence
+
+* `Sequence( FN, SQN, SEQ_ID )`
+
+## Window specific Kewords
+
+* `SelectWindow( FN )`
+
 ### VerifyCaption
 
 * `VerifyCaption( FN, ExpVal )` use for exact match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyCaption%28-FN,-ExpVal-%29]]
