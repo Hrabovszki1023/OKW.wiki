@@ -65,4 +65,4 @@
 
 ## Memorize Values
 
-## Logging Values
+* `MemorizeValue( FN, MemKey )` use for exact match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/MemorizeValue%28-FN,-MemKey-%29]]
