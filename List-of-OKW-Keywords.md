@@ -27,15 +27,16 @@
 
 * `Sequence( FN, SQN, SEQ_ID )`
 
+## Window Specific Keywords
+
+* `SelectWindow( FN )`
+
+
 ## Verifying
 
 * `VerifyExists( FN, ExpVal)`
 * `VerifyHasFocus( FN, ExpVal )`
-* `VerifyIsActive( FN, ExpVal ) `
-
-## Window specific Kewords
-
-* `SelectWindow( FN )`
+* `VerifyIsActive( FN, ExpVal )`
 
 ### VerifyCaption
 
