@@ -1,6 +1,7 @@
 ## `VerifyCaption( FN, ExpVal )`
 
-Keyword verifies the text-content of a GUI-Object
+Keyword verifies the caption of a GUI-Object.
+The caption is e.g. the visible text of a pushbutton.
 
 * no wildcards
 * no regular expression 
