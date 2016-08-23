@@ -26,19 +26,20 @@ Keyword verifies the text-content of a GUI-Object
 ### Default Usage
 
  1. `EN.SelectWindow( "Login" )` - Set context to the Window `Login` with the ChildObject you want to verify.
- 2. **`EN.VerifyCaption( "OK", "OK" )`** - then Verify the GUI-Object with the `FN = "OK"`
+ 2. **`EN.VerifyCaption( "OK", "Ok" )`** - then Verify the GUI-Object with the `FN = "OK"` has a caption = "Ok"
 
 ### Verify an Empty GUI-object
 
-1. **`EN.VerifyCaption( "OK", "${EMPTY}" )`** - Verifyies that `OK` has an empty (= "") Caption 
+1. **`EN.VerifyCaption( "OK", "${EMPTY}" )`** - Verifyies that `OK` has an _empty _(= "") Caption 
 
 
 ### Ignore execution of Keyword
 There are two ways to ignore a Keyword: Set the Parameter `ExpVal` = `"${IGNORE}"` or simply `""` 
 
  1. `EN.SelectWindow( "Login" )`
- 2. **`EN.VerifyCaption( "User", "" )`** - This ignores the execution of this Keyword `FN = "User"`
- 3. **`EN.VerifyCaption( "Passwd", "${IGNORE}" )`** - The other way to _ignore_
+ 2. **`EN.VerifyCaption( "OK", "" )`** - This ignores the execution of this Keyword `FN = "User"`
+or  
+ 2. **`EN.VerifyCaption( "OK", "${IGNORE}" )`** - This ignores the execution of this Keyword
 
 ### Enviroment Variables
 On Windowssystems the Enviroment variable `USERNAME` returns the name of the user who is currently logged on.
