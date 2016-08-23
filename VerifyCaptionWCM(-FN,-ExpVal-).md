@@ -8,9 +8,9 @@ The caption is the visible and basicaly not changeable text of a GUI-Object: E.g
 
 ### Parameter
 
-| Parameter   | Description  |
-| ------------|:-------------|
-| `FN`        | Functionalname of the GUI-Object|
+| Parameter   | Description                            |
+| ------------|:---------------------------------------|
+| `FN`        | Functionalname of the GUI-object       |
 | `ExpVal`    | Expected value. Wildcards are possible.|
 
 ### Reserved `ExpVal` Values
