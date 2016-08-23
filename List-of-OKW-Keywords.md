@@ -14,12 +14,12 @@
 
 ## User Activities
 
-* `ClickOn( FN )`
-* `DoubleClickOn( FN )`
-* `SetFocus( FN )`
-* `SetValue( FN, Val )`
+* `ClickOn( FN )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/ClickOn%28-FN-%29]]
+* `DoubleClickOn( FN )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/DoubleClickOn%28-FN-%29]]
+* `SetFocus( FN )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/SetFocus%28-FN-%29]]
+* `SetValue( FN, Val )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/SetValue%28-FN-%29]]
 * `Select( FN, Val )`
-* `SelectMenu( FN )`
+* `SelectMenu( FN )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/SelectMenu%28-FN-%29]]
 * `SelectMenu( FN, Val )`
 * `TypeKey( FN, Val )`
 
@@ -29,7 +29,7 @@
 
 ## Window Specific Keywords
 
-* `SelectWindow( FN )`
+* `SelectWindow( FN )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/SelectWindow%28-FN-%29]]
 
 
 ## Verifying
