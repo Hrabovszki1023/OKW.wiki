@@ -19,8 +19,8 @@ The caption is the visible and basicaly not changeable text of a GUI-Object: E.g
 | --------------------------|:-------------|
 | `""` and `${IGNORE}`      | Don´t execute the keyword. Interesting for data-driven testing |
 | `${EMPTY}`                | The Expected value is empty or "" |
-| `${_ENV_}`                | Expected value is empty or "" |
-| `${_MEMKEY_}`             | OKW Parser substitutes with the Value memorized to Key "_MEMKEY_" |
+| `${`_ENV_`}`              | Expected value is empty or "" |
+| `${`_MEMKEY_`}`           | OKW Parser substitutes with the Value memorized to Key "_MEMKEY_" |
 
 ### Wildcards
 
