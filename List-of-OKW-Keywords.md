@@ -2,15 +2,15 @@
 
 #GUI-Keywords
 
-## Testcase
+## Testcase Keywords
 
-* `BeginTest( TN )`
-* `EndTest()`
+* `BeginTest( TN )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/BeginTest%28-TN-%29]]
+* `EndTest()` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/EndTest%28-TN-%29]]
 
-## Applikation
+## Applikation handling 
 
-* `StarApp( AN )`
-* `StopApp( AN )`
+* `StarApp( AN )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/StartApp%28-AN-%29]]
+* `StopApp( AN )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/StopApp%28-AN-%29]]
 
 ## User Activities
 
