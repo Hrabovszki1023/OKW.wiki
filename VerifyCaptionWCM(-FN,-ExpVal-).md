@@ -1,6 +1,7 @@
 ## `VerifyCaptionWCM( FN, ExpVal )`
 
-Keyword verifies the text-content of a GUI-Object, ( #97 )
+Keyword verifies the caption of a GUI-Object ( #97 ).
+The caption is e.g. the visible and basicaly not changeable text of a GUI-Object. Visible text of pushbutton or link.
 
 * wildcards - yes
 * ~~regular expression~~ - no
