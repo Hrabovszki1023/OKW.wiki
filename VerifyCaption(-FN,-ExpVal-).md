@@ -30,7 +30,7 @@ Keyword verifies the text-content of a GUI-Object
 
 ### Verify an Empty GUI-object
 
-1. **`EN.VerifyCaption( "OK", "${EMPTY}" )`** - Verifyies that `OK` has an _empty _(= "") Caption 
+1. **`EN.VerifyCaption( "OK", "${EMPTY}" )`** - Verifyies that `OK` has an _empty_ (= "") caption 
 
 
 ### Ignore execution of Keyword
