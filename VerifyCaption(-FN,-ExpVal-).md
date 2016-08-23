@@ -37,8 +37,7 @@ Keyword verifies the text-content of a GUI-Object
 There are two ways to ignore a Keyword: Set the Parameter `ExpVal` = `"${IGNORE}"` or simply `""` 
 
  1. `EN.SelectWindow( "Login" )`
- 2. **`EN.VerifyCaption( "OK", "" )`** - This ignores the execution of this Keyword `FN = "User"`
-** or ** 
+ 2. **`EN.VerifyCaption( "OK", "" )`** - This ignores the execution of this Keyword `FN = "User"` **or** 
  2. **`EN.VerifyCaption( "OK", "${IGNORE}" )`** - This ignores the execution of this Keyword
 
 ### Enviroment Variables
