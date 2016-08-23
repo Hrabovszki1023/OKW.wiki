@@ -43,13 +43,15 @@ or
 
 ### Enviroment Variables
 On Windowssystems the Enviroment variable `USERNAME` returns the name of the user who is currently logged on.
-OKW resolves the Enviroment variable `${USERNAME}` to the currently logged on username and uses this as expected value (ExpVal). 
+OKW resolves the Enviroment variable `${USERNAME}` to the currently logged on username and uses this as expected value (ExpVal).
+
+For this Example
 
  1. `EN.SelectWindow( "Login" )`
  2. **`EN.VerifyCaption( "User", "${USERNAME}" )`** - Matches the GUI-Object `FN = "User"` with the current logged on username?
 
 ## Late Bound Function Call
 
-| Keyword                        |<-> | Called GUI-Adapter Method  |
-| ------------------------------:|---|:---------------------------|
+| Keyword                          |<->| Called GUI-Adapter Method  |
+| --------------------------------:|---|:---------------------------|
 | `EN.VerifyCaption( FN, ExpVal )` |<->| `public ArrayList<String> VerifyCaption( )` |
