@@ -12,15 +12,16 @@
 
 # Input-Elemente zur Eingabe von Zahlen
 | type =     | Visible GUI     | OKW se* GUIAdapter |
-| -----------|:---------------:| :----------------- |
+| :-----------:|:---------------:| :----------------- |
 | "number"   | |
 | "range"    | |
 
 # sonstige Input-Elemente
-
-"hidden" (versteckte Elemente)
-"file" (Datei-Upload)
-"color" (Farbwähler)
+| type =     | Visible GUI     | OKW se* GUIAdapter |
+| :-----------:|:---------------:| :----------------- |
+| "hidden"     | | (versteckte Elemente) |
+| "file"       | | (Datei-Upload) |
+| "color"      | | (Farbwähler) |
 
      type = "date"
     type = "datetime"
