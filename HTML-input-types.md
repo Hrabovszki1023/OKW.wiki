@@ -34,12 +34,12 @@
 | "month"          | | |
 | "time"           | | |
 
-Input-Elemente zum Treffen einer Auswahl
+Input Elements For Making A Selection
 
     type = "radio" (Radio-Buttons)
     type = "checkbox" (Checkboxen) 
 
-Input-Elemente zum Auslösen von Benutzeraktionen
+Input Elements For Triggering Of User Actions
 
     type = "button"
     type = "submit"
