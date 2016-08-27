@@ -1,5 +1,5 @@
 
-# Input-Elemente zur Eingabe von Text
+# Input Elements For Entering Text
 
 | type =     | Visible GUI     | OKW se* GUIAdapter |
 | :-----------:|:---------------:| :----------------- |
@@ -10,25 +10,29 @@
 | "url"      | |
 | "email"    | |
 
-# Input-Elemente zur Eingabe von Zahlen
+# Input Elements For Entering Numbers
 | type =     | Visible GUI     | OKW se* GUIAdapter |
 | :-----------:|:---------------:| :----------------- |
 | "number"   | |
 | "range"    | |
 
-# sonstige Input-Elemente
-| type =     | Visible GUI     | OKW se* GUIAdapter |
+# Other Input Items
+| type =     | Visible GUI     | OKW `se*` GUIAdapter |
 | :-----------:|:---------------:| :----------------- |
-| "hidden"     | | (versteckte Elemente) |
-| "file"       | | (Datei-Upload) |
-| "color"      | | (Farbwähler) |
+| "hidden"     | | (hidden elements) |
+| "file"       | | (file upload) |
+| "color"      | | (color picker) |
 
-     type = "date"
-    type = "datetime"
-    type = "datetime-local"
-    type = "week"
-    type = "month"
-    type = "time" 
+# Input Elements For Entering Times
+
+#| type =     | Visible GUI     | OKW `se*` GUIAdapter |
+| :-----------:|:---------------:| :----------------- |
+| "date"           | | |
+| "datetime"       | | |
+| "datetime-local" | | |
+| "week"           | | |
+| "month"          | | |
+| "time"           | | |
 
 Input-Elemente zum Treffen einer Auswahl
 
