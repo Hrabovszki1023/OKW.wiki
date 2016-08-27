@@ -36,13 +36,16 @@
 
 Input Elements For Making A Selection
 
-    type = "radio" (Radio-Buttons)
-    type = "checkbox" (Checkboxen) 
+| type =     | Visible GUI     | OKW `se*` GUIAdapter |
+| :-----------:|:---------------:| :----------------- |
+| "radio"      | | (Radio-Buttons) |
+| "checkbox"   | | (Checkboxen) |
 
 Input Elements For Triggering Of User Actions
-
-    type = "button"
-    type = "submit"
-    type = "image"
-    type = "reset" 
+| type =     | Visible GUI     | OKW `se*` GUIAdapter |
+| :-----------:|:---------------:| :----------------- |
+| "button"     | | |
+| "submit"     | | |
+| "image"      | | |
+| "reset"      | | |
 
