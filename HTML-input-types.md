@@ -25,7 +25,7 @@
 
 # Input Elements For Entering Times
 
-#| type =     | Visible GUI     | OKW `se*` GUIAdapter |
+| type =     | Visible GUI     | OKW `se*` GUIAdapter |
 | :-----------:|:---------------:| :----------------- |
 | "date"           | | |
 | "datetime"       | | |
