@@ -34,14 +34,15 @@
 | "month"          | | |
 | "time"           | | |
 
-Input Elements For Making A Selection
+# Input Elements For Making A Selection
 
 | type =     | Visible GUI     | OKW `se*` GUIAdapter |
 | :-----------:|:---------------:| :----------------- |
 | "radio"      | | (Radio-Buttons) |
 | "checkbox"   | | (Checkboxen) |
 
-Input Elements For Triggering Of User Actions
+# Input Elements For Triggering Of User Actions
+
 | type =     | Visible GUI     | OKW `se*` GUIAdapter |
 | :-----------:|:---------------:| :----------------- |
 | "button"     | | |
