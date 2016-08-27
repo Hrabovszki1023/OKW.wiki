@@ -2,7 +2,7 @@
 # Input-Elemente zur Eingabe von Text
 
 | type =     | Visible GUI     | OKW se* GUIAdapter |
-| -----------|:---------------:| :----------------- |
+| :-----------:|:---------------:| :----------------- |
 | "text"     | |
 | "search"   | |
 | "password" | |
