@@ -39,7 +39,7 @@
 | type =     | Visible GUI     | OKW `se*` GUIAdapter |
 | :-----------:|:---------------:| :----------------- |
 | "radio"      | | (Radio-Buttons) |
-| "checkbox"   | | (Checkboxen) |
+| "checkbox"   | | [CheckBox](http://test.openkeyword.de/Checkbox/Checkbox.htm) |
 
 # Input Elements For Triggering Of User Actions
 
@@ -47,8 +47,6 @@
 | :-----------:|:---------------:| :----------------- |
 | "button"     | | |
 | "submit"     | | |
-| "image"      | | <form>
-		<input type="image" src="https://wiki.selfhtml.org/images/8/8b/M%C3%BClleimer.png"
-		alt="Mülleimer als Button"> </form>|
+| "image"      | | |
 | "reset"      | | |
 
