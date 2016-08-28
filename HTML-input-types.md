@@ -47,6 +47,8 @@
 | :-----------:|:---------------:| :----------------- |
 | "button"     | | |
 | "submit"     | | |
-| "image"      | | |
+| "image"      | | <form>
+		<input type="image" src="https://wiki.selfhtml.org/images/8/8b/M%C3%BClleimer.png"
+		alt="Mülleimer als Button"> </form>|
 | "reset"      | | |
 
