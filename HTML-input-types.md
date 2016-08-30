@@ -1,7 +1,7 @@
 
 <table>
   <tr>
-    <td colspan="4"><b>Input Elements For Entering Text</b></td>
+    <td colspan="4"><h2>Input Elements For Entering Text</h2></td>
   </tr>
   <tr>
     <th>&lt;tag&gt;</th>
@@ -46,7 +46,7 @@
     <td></td>
   </tr>
   <tr>
-    <td colspan="4"><b>Input Elements For Entering Numbers</b></td>
+    <td colspan="4"><h2>Input Elements For Entering Numbers</h2></td>
   </tr>
   <tr>
     <th>&lt;tag&gt;</th>
@@ -67,7 +67,7 @@
     <td></td>
   </tr>
   <tr>
-    <td colspan="4"><b>Other Input Items</b></td>
+    <td colspan="4"><h2>Other Input Items</h2></td>
   </tr>
   <tr>
     <th>&lt;tag&gt;</th>
