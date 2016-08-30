@@ -1,14 +1,14 @@
 
 # Input Elements For Entering Text
 
-| type =     | Visible GUI     | OKW se* GUIAdapter |
-| :-----------:|:---------------:| :----------------- |
-| "text"     | |
-| "search"   | |
-| "password" | |
-| "tel"      | |
-| "url"      | |
-| "email"    | |
+| tag | attribute  | Visible GUI     | OKW se* GUIAdapter |
+|:----|:-----------|:---------------:| :----------------- |
+| \<input> | "text"     | |
+|| "search"   | |
+|| "password" | |
+|| "tel"      | |
+|| "url"      | |
+|| "email"    | |
 
 # Input Elements For Entering Numbers
 | type =     | Visible GUI     | OKW se* GUIAdapter |
