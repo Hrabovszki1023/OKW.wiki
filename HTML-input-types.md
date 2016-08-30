@@ -156,7 +156,7 @@
     <td>&lt;input&gt;</td>
     <td>type="checkbox"</td>
     <td></td>
-    <td>[CheckBox](http://test.openkeyword.de/Checkbox/Checkbox.htm)</td>
+    <td><a href="http://test.openkeyword.de/Checkbox/Checkbox.htm">CheckBox</a></td>
   </tr>
   <tr>
     <td colspan="4"><h2>Input Elements For Triggering Of User Actions</h2></td>
