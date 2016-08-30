@@ -1,13 +1,7 @@
 
 <table>
   <tr>
-    <th>&lt;tag&gt;</th>
-    <th>attribute</th>
-    <th>Visible GUI</th>
-    <th>OKW se* GUIAdapter</th>
-  </tr>
-  <tr>
-    <th colspan="4">Input Elements For Entering Text</th>
+    <td colspan="4"><b>Input Elements For Entering Text</b></td>
   </tr>
   <tr>
     <th>&lt;tag&gt;</th>
@@ -52,7 +46,7 @@
     <td></td>
   </tr>
   <tr>
-    <td colspan="4">Input Elements For Entering Numbers</td>
+    <td colspan="4"><b>Input Elements For Entering Numbers</b></td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
