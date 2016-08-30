@@ -1,17 +1,67 @@
-
-# Input Elements For Entering Text
-
-| tag  | attribute  | Visible GUI     | OKW se* GUIAdapter |
-|:--------:|:----------------|:---------------:| :----------------- |
-| \<input> | type="text"     | | |
-| \<input> | type="search"   | | |
-| \<input> | type="password" | |
-| \<input> | type="tel"      | |
 | \<input> | type="url"      | |
 | \<input> | type="email"    | |
 |||# Input Elements For Entering Numbers
 | \<input> | type="number"   | |
 | \<input> | type="range"    | |
+
+<table>
+  <tr>
+    <th>&lt;tag&gt;</th>
+    <th>attribute</th>
+    <th>Visible GUI</th>
+    <th>OKW se* GUIAdapter</th>
+  </tr>
+  <tr>
+    <td colspan="4">Input Elements For Entering Text</td>
+  </tr>
+  <tr>
+    <td>&lt;input&gt;</td>
+    <td>type="text"</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>&lt;input&gt;</td>
+    <td>type="search"</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>&lt;input&gt;</td>
+    <td>type="password"</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>&lt;input&gt;</td>
+    <td>type="password"</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>&lt;input&gt;</td>
+    <td>type="tel"</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>&lt;input&gt;</td>
+    <td>type="url"</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>&lt;input&gt;</td>
+    <td>type="email"</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="4">Input Elements For Entering Text</td>
+  </tr>
+</table>
+Extra options...    Preview
+
 
 # Other Input Items
 | type =     | Visible GUI     | OKW `se*` GUIAdapter |
