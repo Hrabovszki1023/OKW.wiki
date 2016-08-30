@@ -1,8 +1,3 @@
-| \<input> | type="url"      | |
-| \<input> | type="email"    | |
-|||# Input Elements For Entering Numbers
-| \<input> | type="number"   | |
-| \<input> | type="range"    | |
 
 <table>
   <tr>
@@ -15,6 +10,12 @@
     <td colspan="4">Input Elements For Entering Text</td>
   </tr>
   <tr>
+    <th>&lt;tag&gt;</th>
+    <th>attribute</th>
+    <th>Visible GUI</th>
+    <th>OKW se* GUIAdapter</th>
+  </tr>
+  <tr>
     <td>&lt;input&gt;</td>
     <td>type="text"</td>
     <td></td>
@@ -23,12 +24,6 @@
   <tr>
     <td>&lt;input&gt;</td>
     <td>type="search"</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>&lt;input&gt;</td>
-    <td>type="password"</td>
     <td></td>
     <td></td>
   </tr>
@@ -57,11 +52,21 @@
     <td></td>
   </tr>
   <tr>
-    <td colspan="4">Input Elements For Entering Text</td>
+    <td colspan="4">Input Elements For Entering Numbers</td>
+  </tr>
+  <tr>
+    <td>&lt;input&gt;</td>
+    <td>type="number"</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>&lt;input&gt;</td>
+    <td>type="range"</td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
-Extra options...    Preview
-
 
 # Other Input Items
 | type =     | Visible GUI     | OKW `se*` GUIAdapter |
