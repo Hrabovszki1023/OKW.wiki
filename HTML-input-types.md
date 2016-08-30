@@ -83,13 +83,13 @@
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
-    <td>"file"</td>
+    <td>type="file"</td>
     <td>(file upload)</td>
     <td></td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
-    <td>"color"</td>
+    <td>type="color"</td>
     <td>(color picker)</td>
     <td></td>
   </tr>
@@ -104,37 +104,37 @@
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
-    <td>"date"</td>
+    <td>type="date"</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
-    <td>"datetime"</td>
+    <td>type="datetime"</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
-    <td>"datetime-local"</td>
+    <td>type="datetime-local"</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
-    <td>"week"</td>
+    <td>type="week"</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
-    <td>"month"</td>
+    <td>type="month"</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
-    <td>"time"</td>
+    <td>type="time"</td>
     <td></td>
     <td></td>
   </tr>
@@ -149,13 +149,13 @@
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
-    <td>"radio"</td>
+    <td>type="radio"</td>
     <td></td>
     <td></td>
   </tr>(Radio-Buttons) |
   <tr>
     <td>&lt;input&gt;</td>
-    <td>"checkbox"</td>
+    <td>type="checkbox"</td>
     <td></td>
     <td>[CheckBox](http://test.openkeyword.de/Checkbox/Checkbox.htm)</td>
   </tr>
@@ -170,25 +170,25 @@
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
-    <td>"button"</td>
+    <td>type="button"</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
-    <td>"submit"</td>
+    <td>type="submit"</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
-    <td>"image"</td>
+    <td>type="image"</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
-    <td>"reset"</td>
+    <td>type="reset"</td>
     <td></td>
     <td></td>
   </tr>
