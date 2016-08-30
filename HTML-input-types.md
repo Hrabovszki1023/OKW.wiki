@@ -7,7 +7,7 @@
     <th>OKW se* GUIAdapter</th>
   </tr>
   <tr>
-    <td colspan="4">Input Elements For Entering Text</td>
+    <th colspan="4">Input Elements For Entering Text</th>
   </tr>
   <tr>
     <th>&lt;tag&gt;</th>
