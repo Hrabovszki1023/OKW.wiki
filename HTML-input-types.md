@@ -94,7 +94,7 @@
     <td></td>
   </tr>
   <tr>
-    <td colspan="4"><b>Input Elements For Entering Times</b></td>
+    <td colspan="4"><h2>Input Elements For Entering Times</h2></td>
   </tr>
   <tr>
     <th>&lt;tag&gt;</th>
@@ -139,7 +139,7 @@
     <td></td>
   </tr>
   <tr>
-    <td colspan="4"><b>Input Elements For Making A Selection</b></td>
+    <td colspan="4"><h2>Input Elements For Making A Selection</h2></td>
   </tr>
   <tr>
     <th>&lt;tag&gt;</th>
@@ -160,7 +160,7 @@
     <td>[CheckBox](http://test.openkeyword.de/Checkbox/Checkbox.htm)</td>
   </tr>
   <tr>
-    <td colspan="4"><b>Input Elements For Triggering Of User Actions</b></td>
+    <td colspan="4"><h2>Input Elements For Triggering Of User Actions</h2></td>
   </tr>
   <tr>
     <th>&lt;tag&gt;</th>
