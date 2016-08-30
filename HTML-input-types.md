@@ -149,14 +149,14 @@
   <tr>
     <td>&lt;input&gt;</td>
     <td>type="radio"</td>
-    <td>(Radio-Buttons)</td>
     <td></td>
+    <td>SeInputRadioButton</td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
     <td>type="checkbox"</td>
     <td></td>
-    <td><a href="http://test.openkeyword.de/Checkbox/Checkbox.htm">CheckBox</a></td>
+    <td><a href="http://test.openkeyword.de/Checkbox/Checkbox.htm">SeInputCheckBox</a></td>
   </tr>
   <tr>
     <td colspan="4"><h2>Input Elements For Triggering Of User Actions</h2></td>
