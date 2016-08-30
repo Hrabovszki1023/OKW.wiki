@@ -1,20 +1,18 @@
 
 # Input Elements For Entering Text
 
-| tag | attribute  | Visible GUI     | OKW se* GUIAdapter |
-|:----|:-----------|:---------------:| :----------------- |
-| \<input> | "text"     | |
-|| "search"   | |
-|| "password" | |
-|| "tel"      | |
-|| "url"      | |
-|| "email"    | |
+| tag  | attribute  | Visible GUI     | OKW se* GUIAdapter |
+|:----:|:-----------|:---------------:| :----------------- |
+| \<input> | type="text"     | |
+| \<input> | type="search"   | |
+| \<input> | type="password" | |
+| \<input> | type="tel"      | |
+| \<input> | type="url"      | |
+| \<input> | type="email"    | |
 
 # Input Elements For Entering Numbers
-| type =     | Visible GUI     | OKW se* GUIAdapter |
-| :-----------:|:---------------:| :----------------- |
-| "number"   | |
-| "range"    | |
+| \<input> | type="number"   | |
+| \<input> | type="range"    | |
 
 # Other Input Items
 | type =     | Visible GUI     | OKW `se*` GUIAdapter |
@@ -25,28 +23,22 @@
 
 # Input Elements For Entering Times
 
-| type =     | Visible GUI     | OKW `se*` GUIAdapter |
-| :-----------:|:---------------:| :----------------- |
-| "date"           | | |
-| "datetime"       | | |
-| "datetime-local" | | |
-| "week"           | | |
-| "month"          | | |
-| "time"           | | |
+| \<input> | type="date"           | | |
+| \<input> | type="datetime"       | | |
+| \<input> | type="datetime-local" | | |
+| \<input> | type="week"           | | |
+| \<input> | type="month"          | | |
+| \<input> | type="time"           | | |
 
 # Input Elements For Making A Selection
 
-| type =     | Visible GUI     | OKW `se*` GUIAdapter |
-| :-----------:|:---------------:| :----------------- |
-| "radio"      | | (Radio-Buttons) |
-| "checkbox"   | | [CheckBox](http://test.openkeyword.de/Checkbox/Checkbox.htm) |
+| \<input> | type="radio"      | | (Radio-Buttons) |
+| \<input> | type="checkbox"   | | [CheckBox](http://test.openkeyword.de/Checkbox/Checkbox.htm) |
 
 # Input Elements For Triggering Of User Actions
 
-| type =     | Visible GUI     | OKW `se*` GUIAdapter |
-| :-----------:|:---------------:| :----------------- |
-| "button"     | | |
-| "submit"     | | |
-| "image"      | | |
-| "reset"      | | |
+| \<input> | type="button"     | | |
+| \<input> | type="submit"     | | |
+| \<input> | type="image"      | | |
+| \<input> | type="reset"      | | |
 
