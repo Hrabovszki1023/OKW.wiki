@@ -1,4 +1,3 @@
-
 <table>
   <tr>
     <td colspan="4"><h2>Input Elements For Entering Text</h2></td>
@@ -150,9 +149,9 @@
   <tr>
     <td>&lt;input&gt;</td>
     <td>type="radio"</td>
+    <td>(Radio-Buttons)</td>
     <td></td>
-    <td></td>
-  </tr>(Radio-Buttons) |
+  </tr>
   <tr>
     <td>&lt;input&gt;</td>
     <td>type="checkbox"</td>
