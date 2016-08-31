@@ -63,7 +63,7 @@
     <td>&lt;input&gt;</td>
     <td>type="range"</td>
     <td>slide control</td>
-    <td></td>
+    <td>SeInputRange, -> SeSlider</td>
   </tr>
   <tr>
     <td colspan="4"><h2>Other Input Items</h2></td>
