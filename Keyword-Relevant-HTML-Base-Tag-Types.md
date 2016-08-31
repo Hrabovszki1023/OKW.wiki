@@ -23,7 +23,7 @@
   <tr>
     <td>&lt;input&gt;</td>
     <td>type="password"</td>
-    <td></td>
+    <td><input type="password"></input></td>
     <td>SeInputText</td>
   </tr>
   <tr>
