@@ -12,7 +12,7 @@
     <td>&lt;input&gt;</td>
     <td>type="text"</td>
     <td></td>
-    <td></td>
+    <td>SeInputtext</td>
   </tr>
   <tr>
     <td>&lt;input&gt;&lt;datalist&gt;&lt;option&gt;</td>
