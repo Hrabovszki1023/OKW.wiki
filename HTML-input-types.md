@@ -191,4 +191,25 @@
     <td></td>
     <td></td>
   </tr>
+  <tr>
+    <td colspan="4"><h2>Button</h2></td>
+  </tr>
+  <tr>
+    <th>&lt;tag&gt;</th>
+    <th>attribute</th>
+    <th>Visible GUI</th>
+    <th>OKW se* GUIAdapter</th>
+  </tr>
+  <tr>
+    <td>&lt;button&gt;</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>&lt;button&gt;</td>
+    <td>type="button"</td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
