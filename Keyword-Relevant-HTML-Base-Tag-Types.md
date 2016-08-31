@@ -212,6 +212,9 @@
     <td></td>
     <td>SeLink</td>
   </tr>
+    <td>&lt;input&gt;</td>
+    <td>type="button"</td>
+    <td colspan="2"><a>See</a></td>
   <tr>
     <td colspan="4"><h2>Selection Lists</h2></td>
   </tr>
