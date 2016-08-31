@@ -213,13 +213,25 @@
     <td>Link</td>
   </tr>
   <tr>
-    <td colspan="4"><h2>Selectable List Elements</h2></td>
+    <td colspan="4"><h2>Selection Lists</h2></td>
   </tr>
   <tr>
     <th>&lt;tag&gt;</th>
     <th>attribute</th>
     <th>Visible GUI</th>
     <th>OKW se* GUIAdapter</th>
+  </tr>
+  <tr>
+    <td>&lt;select&gt;</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>&lt;select&gt;&lt;option&gt;</td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>&lt;select&gt;</td>
