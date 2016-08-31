@@ -235,8 +235,6 @@
   </tr>
   <tr>
     <td>&lt;select&gt;&lt;datalist&gt;&lt;option&gt;</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td colspan="3">See: <a href="https://github.com/Hrabovszki1023/OKW/wiki/HTML-input-types#input-elements-for-entering-text">Input Elements For Entering Text</a></td>
   </tr>
 </table>
