@@ -234,7 +234,7 @@
     <td></td>
   </tr>
   <tr>
-    <td>&lt;select&gt;</td>
+    <td>&lt;select&gt;&lt;datalist&gt;&lt;option&gt;</td>
     <td></td>
     <td></td>
     <td></td>
