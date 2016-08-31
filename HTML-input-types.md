@@ -24,25 +24,25 @@
     <td>&lt;input&gt;</td>
     <td>type="password"</td>
     <td></td>
-    <td></td>
+    <td>SeInputText</td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
     <td>type="tel"</td>
     <td></td>
-    <td></td>
+    <td>SeInputText</td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
     <td>type="url"</td>
     <td></td>
-    <td></td>
+    <td>SeInputText</td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
     <td>type="email"</td>
     <td></td>
-    <td></td>
+    <td>SeInputText</td>
   </tr>
   <tr>
     <td colspan="4"><h2>Input Elements For Entering Numbers</h2></td>
@@ -57,7 +57,7 @@
     <td>&lt;input&gt;</td>
     <td>type="number"</td>
     <td></td>
-    <td></td>
+    <td>SeInputText</td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
@@ -78,7 +78,7 @@
     <td>&lt;input&gt;</td>
     <td>type="hidden"</td>
     <td>(hidden elements)</td>
-    <td></td>
+    <td>??</td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
@@ -105,37 +105,37 @@
     <td>&lt;input&gt;</td>
     <td>type="date"</td>
     <td></td>
-    <td></td>
+    <td>SeInputText</td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
     <td>type="datetime"</td>
     <td></td>
-    <td></td>
+    <td>SeInputText</td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
     <td>type="datetime-local"</td>
     <td></td>
-    <td></td>
+    <td>SeInputText</td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
     <td>type="week"</td>
     <td></td>
-    <td></td>
+    <td>SeInputText</td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
     <td>type="month"</td>
     <td></td>
-    <td></td>
+    <td>SeInputText</td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
     <td>type="time"</td>
     <td></td>
-    <td></td>
+    <td>SeInputText</td>
   </tr>
   <tr>
     <td colspan="4"><h2>Input Elements For Making A Selection</h2></td>
