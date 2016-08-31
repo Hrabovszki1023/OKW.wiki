@@ -237,4 +237,25 @@
     <td>&lt;select&gt;&lt;datalist&gt;&lt;option&gt;</td>
     <td colspan="3">See: <a href="https://github.com/Hrabovszki1023/OKW/wiki/HTML-input-types#input-elements-for-entering-text">Input Elements For Entering Text</a></td>
   </tr>
+  <tr>
+    <td colspan="4"><h2>Result Output</h2></td>
+  </tr>
+  <tr>
+    <th>&lt;tag&gt;</th>
+    <th>attribute</th>
+    <th>Visible GUI</th>
+    <th>OKW se* GUIAdapter</th>
+  </tr>
+  <tr>
+    <td>&lt;progress&gt;</td>
+    <td></td>
+    <td></td>
+    <td>SeProgress</td>
+  </tr>
+  <tr>
+    <td>&lt;output&gt;</td>
+    <td></td>
+    <td></td>
+    <td>SeOutput</td>
+  </tr>
 </table>
