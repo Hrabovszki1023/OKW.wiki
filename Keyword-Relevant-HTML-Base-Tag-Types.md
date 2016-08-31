@@ -237,7 +237,7 @@
   </tr>
   <tr>
     <td>&lt;select&gt;&lt;datalist&gt;&lt;option&gt;</td>
-    <td colspan="3">See: <a href="https://github.com/Hrabovszki1023/OKW/wiki/HTML-input-types#input-elements-for-entering-text">Input Elements For Entering Text</a></td>
+    <td colspan="3">See: <a href="https://github.com/Hrabovszki1023/OKW/wiki/Keyword-Relevant-HTML-Base-Tag-Types#input-elements-for-entering-text">Input Elements For Entering Text</a></td>
   </tr>
   <tr>
     <td colspan="4"><h2>Result Output</h2></td>
