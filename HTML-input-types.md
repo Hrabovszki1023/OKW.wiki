@@ -62,7 +62,7 @@
   <tr>
     <td>&lt;input&gt;</td>
     <td>type="range"</td>
-    <td></td>
+    <td>slide control</td>
     <td></td>
   </tr>
   <tr>
