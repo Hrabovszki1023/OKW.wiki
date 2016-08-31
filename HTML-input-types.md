@@ -15,7 +15,7 @@
     <td></td>
   </tr>
   <tr>
-    <td>&lt;input&gt;</td>
+    <td>&lt;input&gt;&lt;datalist&gt;&lt;option&gt;</td>
     <td>type="search"</td>
     <td></td>
     <td></td>
