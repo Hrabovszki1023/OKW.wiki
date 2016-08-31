@@ -207,9 +207,9 @@
     <td></td>
   </tr>
   <tr>
-    <td>&lt;button&gt;</td>
-    <td>type="button"</td>
+    <td>&lt;a&gt;</td>
     <td></td>
     <td></td>
+    <td>Link</td>
   </tr>
 </table>
