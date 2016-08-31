@@ -214,7 +214,7 @@
   </tr>
     <td>&lt;input&gt;</td>
     <td>type="button"</td>
-    <td colspan="2"><a>See</a></td>
+    <td colspan="2"><a href="https://github.com/Hrabovszki1023/OKW/wiki/Keyword-Relevant-HTML-Base-Tag-Types#input-elements-for-triggering-of-user-actions">See: Input Elements For Triggering Of User Actions</a></td>
   <tr>
     <td colspan="4"><h2>Selection Lists</h2></td>
   </tr>
