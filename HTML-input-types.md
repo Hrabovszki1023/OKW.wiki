@@ -171,7 +171,7 @@
     <td>&lt;input&gt;</td>
     <td>type="button"</td>
     <td></td>
-    <td></td>
+    <td>SeInputButton</td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
@@ -183,7 +183,7 @@
     <td>&lt;input&gt;</td>
     <td>type="image"</td>
     <td></td>
-    <td></td>
+    <td>SeInputImage</td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
@@ -204,13 +204,13 @@
     <td>&lt;button&gt;</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>SeButton</td>
   </tr>
   <tr>
     <td>&lt;a&gt;</td>
     <td></td>
     <td></td>
-    <td>Link</td>
+    <td>SeLink</td>
   </tr>
   <tr>
     <td colspan="4"><h2>Selection Lists</h2></td>
@@ -225,13 +225,13 @@
     <td>&lt;select&gt;</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>SeSelect</td>
   </tr>
   <tr>
     <td>&lt;select&gt;&lt;option&gt;</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>SeSelect</td>
   </tr>
   <tr>
     <td>&lt;select&gt;&lt;datalist&gt;&lt;option&gt;</td>
