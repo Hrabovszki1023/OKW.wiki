@@ -171,7 +171,7 @@
     <td>&lt;input&gt;</td>
     <td>type="button"</td>
     <td></td>
-    <td>[SeInputButton](https://github.com/Hrabovszki1023/OKW/wiki/SeInputButton)</td>
+    <td><a href="https://github.com/Hrabovszki1023/OKW/wiki/SeInputButton">SeInputButton</a></td>
   </tr>
   <tr>
     <td>&lt;input&gt;</td>
