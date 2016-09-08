@@ -15,17 +15,17 @@
 ## User Activities
 
 * `ClickOn( FN )` - [[More...|ClickOn( FN )]]
-* `DoubleClickOn( FN )` - [[More...|DoubleClickOn%28-FN-%29]]
-* `SetFocus( FN )` - [[More...|SetFocus%28-FN-%29]]
-* `SetValue( FN, Val )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/SetValue%28-FN-%29]]
-* `Select( FN, Val )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/Select%28-FN,-Val-%29]]
-* `SelectMenu( FN )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/SelectMenu%28-FN-%29]]
-* `SelectMenu( FN, Val )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/SelectMenu%28-FN,-Val-%29]]
-* `TypeKey( FN, Val )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/TypeKey%28-FN,-Val-%29]]
+* `DoubleClickOn( FN )` - [[More...|DoubleClickOn( FN )]]
+* `SetFocus( FN )` - [[More...|SetFocus( FN )]]
+* `SetValue( FN, Val )` - [[More...|SetValue( FN, Val )]]
+* `Select( FN, Val )` - [[More...|Select( FN, Val )]]
+* `SelectMenu( FN )` - [[More...|SelectMenu( FN )]]
+* `SelectMenu( FN, Val )` - [[More...|SelectMenu( FN, Val )]]
+* `TypeKey( FN, Val )` - [[More...|TypeKey( FN, Val )]]
 
 ## Sequence
 
-* `Sequence( FN, SQN, SEQ_ID )`
+* `Sequence( FN, SQN, SEQ_ID )` - [[More...|Sequence( FN, SQN, SEQ_ID )]]
 
 ## Window Specific Keywords
 
