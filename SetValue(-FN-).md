@@ -4,8 +4,9 @@ Keyword sets the text-content of a GUI-Object to the given `Val`.
 
 **Hint:** 
 
-1. An existing value is overwritten after execution of SetValue()
-2. SetValue does not simulate Keyboardinputs. See: TypeKeys
+1. The existing value of the will be overwritten with the execution of SetValue().
+2. SetValue does not simulate the keyboard. See: TypeKeys
+
 
 
 ### Parameter
