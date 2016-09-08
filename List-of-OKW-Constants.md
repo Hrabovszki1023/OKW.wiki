@@ -12,14 +12,15 @@ The following OKW constants are reserved.
 
 The value of the GUI object will be deleted/cleared.
 
-<pre>
-TypeKey( "Name", "${DELETE}" )
-</pre>
+```java
+EN.TypeKey( "Name", "${DELETE}" )
+```
 
 **Note:** Are values already selected in a GUI object, then these can be cleared with AAA. These AAA is specified as the first value:
-<pre>
-Select: ( "Artist", "${DELETE}${SEP}Frank Zappa${SEP}Rex Gildo" )
-</pre>
+
+```java
+EN.Select( "Artist", "${DELETE}${SEP}Frank Zappa${SEP}Rex Gildo" )
+```
 
 
 ## Technical Note
@@ -33,20 +34,20 @@ When deleting a GUI object is not possible (for example, selection list does not
 
 A OKW-keyword is skipped when ```${IGNORE}``` is entered as a value. This constant is important when re-usable sequences. With this, the activities of the OKW-keywords can be turned off in data-driven test.
 
-<pre>
-Select ( "Artist", "${IGNORE}" )
-TypeKey ( "Artist", "${IGNORE}" )
-VerifyValue ( "Artist", "${IGNORE}" )
-</pre>
+```java
+EN.Select( "Artist", "${IGNORE}" )
+EN.TypeKey( "Artist", "${IGNORE}" )
+EN.VerifyValue( "Artist", "${IGNORE}" )
+```
 
 **Important:** ```""``` (empty string) is equivalent to ```${IGNORE}```.
 The following example is equivalent to the previous example.
 
-<pre>
-Select ( "Artist", "" )
-TypeKey ( "Artist", "" )
-VerifyValue ( "Artist", "" )
-</pre>
+```java
+EN.Select ( "Artist", "" )
+EN.TypeKey ( "Artist", "" )
+EN.VerifyValue ( "Artist", "" )
+```
 
 ```${IGNORE}``` may not be combined with other values. - It will raise an exception and a test case is terminated.
 
@@ -58,9 +59,9 @@ VerifyValue ( "Artist", "" )
 
 The OKW constant ```${EMPTY}``` is necessary for the "VerifyValue"-keywords:
 
-<pre>
-VerifyValue( "Name", "${EMPTY}" )
-</pre>
+```java>
+EN.VerifyValue( "Name", "${EMPTY}" )
+```
 
 **Note:** ```VerifyValue( "Name", "" )``` ignores the execution of the keyword. In other words, nothing is checked.
 
@@ -73,9 +74,9 @@ The evaluation of ```${EMPTY}``` occurs in the class ```OK```: ```OK``` converts
 
 ```${SEP}``` is used to separate values. E.g. multiple selection in a ListBox.
 
-<pre>
-Select: "Artist" = "Frank Zappa${SEP}Rex Gildo"
-</pre>
+```java
+EN.Select( "Artist" = "Frank Zappa${SEP}Rex Gildo" )
+```
 
 ## Technical Note
 
