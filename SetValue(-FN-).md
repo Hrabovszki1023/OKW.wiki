@@ -20,14 +20,22 @@ Keyword sets the text-content of a GUI-Object to the given `Val`.
 
 | Keyword                   | Description                                                    |
 | --------------------------|:---------------------------------------------------------------|
-| `""` and `${IGNORE}`      | Don´t execute the keyword. (For data-driven testing)           |
-| `${DELETE}`               | Delete the value of the GUI-object -  |
-| `${_ENV_}`                | Set the value of GUI-object to value of given enviromentvar   |
-| `${_MEMKEY_}`             | Set the value of GUI-object to the Value of memorized to Key "_MEMKEY_" |
+| `""` and `${IGNORE}`      | Don´t execute the keyword. (For data-driven testing).          |
+| `${DELETE}`               | Delete the value of the GUI-object.  |
+| `${_ENV_}`                | Set the value of GUI-object to value of given enviromentvar `_ENV_`    |
+| `${_MEMKEY_}`             | Set the value of GUI-object to the memorized value with `_MEMKEY_` Key.|
 
 ##Examples
 
 ### Normal Usage
+```java
+EN.SelectWindow( "Login" )
+  EN.SetValue( "User", "${DELETE}" )
+  EN.SetValue( "Password", "${DELETE}" )
+  EN.ClickOn( "OK" )
+```
+
+### Make a Value Empty
 ```java
 EN.SelectWindow( "Login" )
   EN.SetValue( "User", "Zoltan" )
