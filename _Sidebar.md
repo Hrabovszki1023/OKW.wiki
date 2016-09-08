@@ -1,4 +1,4 @@
-[[OKW Home|wiki]]
+[[OKW Home|]]
 
 Core
 * [[List of Keywords|List of OKW Keywords]]
