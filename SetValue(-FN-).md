@@ -18,12 +18,12 @@ Keyword sets the text-content of a GUI-Object to the given `Val`.
 
 ### Reserved `ExpVal` Values
 
-| Keyword                   | Description  |
-| --------------------------|:-------------|
-| `""` and `${IGNORE}`      | Don´t execute the keyword. Interesting for data-driven testing |
-| `${EMPTY}`                | The Expected value is empty or "" |
-| `${_ENV_}`                | Expected value is empty or "" |
-| `${_MEMKEY_}`             | OKW Parser substitutes with the Value memorized to Key "_MEMKEY_" |
+| Keyword                   | Description                                                    |
+| --------------------------|:---------------------------------------------------------------|
+| `""` and `${IGNORE}`      | Don´t execute the keyword. (For data-driven testing)           |
+| `${DELETE}`               | Delete the value of the GUI-object -  |
+| `${_ENV_}`                | Set the value of GUI-object to value of given enviromentvar   |
+| `${_MEMKEY_}`             | Set the value of GUI-object to the Value of memorized to Key "_MEMKEY_" |
 
 ##Examples
 
