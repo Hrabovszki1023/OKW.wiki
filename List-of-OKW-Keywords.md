@@ -4,13 +4,13 @@
 
 ## Testcase Keywords
 
-* `BeginTest( TN )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/BeginTest%28-TN-%29]]
-* `EndTest()` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/EndTest%28-TN-%29]]
+* `BeginTest( TN )` - [[More...|BeginTest( TN )]]
+* `EndTest()` - [[More...|EndTest( TN )]]
 
 ## Application Handling 
 
-* `StarApp( AN )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/StartApp%28-AN-%29]]
-* `StopApp( AN )` - [[More...|StopApp%28-AN-%29]]
+* `StarApp( AN )` - [[More...|StartApp( AN )]]
+* `StopApp( AN )` - [[More...|StopApp( AN )]]
 
 ## User Activities
 
