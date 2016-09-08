@@ -59,7 +59,7 @@ EN.VerifyValue ( "Artist", "" )
 
 The OKW constant ```${EMPTY}``` is necessary for the "VerifyValue"-keywords:
 
-```java>
+```java
 EN.VerifyValue( "Name", "${EMPTY}" )
 ```
 
