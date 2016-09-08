@@ -46,24 +46,24 @@
 
 ### VerifyLabel
 
-* `VerifyLabel( FN, ExpVal )` use for exact match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyLabel%28-FN,-ExpVal-%29]]
-* `VerifyLabelWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyLabelWCM%28-FN,-ExpVal-%29]]
-* `VerifyLabelREGX( FN, ExpVal )` -> Regular-expression match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyLabelREGX%28-FN,-ExpVal-%29]]
+* `VerifyLabel( FN, ExpVal )` use for exact match. [[More...|VerifyLabel( FN, ExpVal )]]
+* `VerifyLabelWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|VerifyLabelWCM( FN, ExpVal )]]
+* `VerifyLabelREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyLabelREGX( FN, ExpVal )]]
 
 
 ### VerifyTooltip
 
-* `VerifyTooltip( FN, ExpVal )` use for exact match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyTooltip%28-FN,-ExpVal-%29]]
-* `VerifyTooltipWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyTooltipWCM%28-FN,-ExpVal-%29]]
-* `VerifyTooltipREGX( FN, ExpVal )` -> Regular-expression match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyTooltipREGX%28-FN,-ExpVal-%29]]
+* `VerifyTooltip( FN, ExpVal )` use for exact match. [[More...|VerifyTooltip( FN, ExpVal )]]
+* `VerifyTooltipWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|VerifyTooltipWCM( FN, ExpVal )]]
+* `VerifyTooltipREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyTooltipREGX( FN, ExpVal )]]
 
 
 ### VerifyValue
 
-* `VerifyValue( FN, ExpVal )` use for exact match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyValue%28-FN,-ExpVal-%29]]
-* `VerifyValueWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyValueWCM%28-FN,-ExpVal-%29]]
-* `VerifyValueREGX( FN, ExpVal )` -> Regular-expression match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyValueREGX%28-FN,-ExpVal-%29]]
+* `VerifyValue( FN, ExpVal )` use for exact match. [[More...|VerifyValue( FN, ExpVal )]]
+* `VerifyValueWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|VerifyValueWCM( FN, ExpVal )]]
+* `VerifyValueREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyValueREGX( FN, ExpVal )]]
 
 ## Memorize Values
 
-* `MemorizeValue( FN, MemKey )` use for exact match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/MemorizeValue%28-FN,-MemKey-%29]]
+* `MemorizeValue( FN, MemKey )` use for exact match. [[More...|MemorizeValue( FN, MemKey )]]
