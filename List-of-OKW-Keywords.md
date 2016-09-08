@@ -29,20 +29,20 @@
 
 ## Window Specific Keywords
 
-* `SelectWindow( FN )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/SelectWindow%28-FN-%29]]
+* `SelectWindow( FN )` - [[More...|SelectWindow( FN )]]
 
 
 ## Verifying
 
-* `VerifyExists( FN, ExpVal)`
-* `VerifyHasFocus( FN, ExpVal )`
-* `VerifyIsActive( FN, ExpVal )`
+* `VerifyExists( FN, ExpVal)` - [[More...|VerifyExists( FN, ExpVal)]]
+* `VerifyHasFocus( FN, ExpVal )` - [[More...|VerifyHasFocus( FN, ExpVal )]]
+* `VerifyIsActive( FN, ExpVal )` - [[More...|VerifyIsActive( FN, ExpVal )]]
 
 ### VerifyCaption
 
-* `VerifyCaption( FN, ExpVal )` use for exact match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyCaption%28-FN,-ExpVal-%29]]
-* `VerifyCaptionWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyCaptionWCM%28-FN,-ExpVal-%29]]
-* `VerifyCaptionREGX( FN, ExpVal )` -> Regular-expression match. [[More...|https://github.com/Hrabovszki1023/OKW/wiki/VerifyCaptionREGX%28-FN,-ExpVal-%29]]
+* `VerifyCaption( FN, ExpVal )` use for exact match. [[More...|VerifyCaption( FN, ExpVal )]]
+* `VerifyCaptionWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[`VerifyCaptionWCM( FN, ExpVal )]]
+* `VerifyCaptionREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyCaptionREGX( FN, ExpVal )]]
 
 ### VerifyLabel
 
