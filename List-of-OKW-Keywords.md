@@ -41,7 +41,7 @@
 ### VerifyCaption
 
 * `VerifyCaption( FN, ExpVal )` use for exact match. [[More...|VerifyCaption( FN, ExpVal )]]
-* `VerifyCaptionWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[`VerifyCaptionWCM( FN, ExpVal )]]
+* `VerifyCaptionWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|VerifyCaptionWCM( FN, ExpVal )]]
 * `VerifyCaptionREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyCaptionREGX( FN, ExpVal )]]
 
 ### VerifyLabel
