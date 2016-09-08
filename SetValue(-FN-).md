@@ -20,8 +20,8 @@ Keyword sets the text-content of a GUI-Object to the given `Val`.
 
 | Keyword                   | Description                                                    |
 | --------------------------|:---------------------------------------------------------------|
-| `""` and `${IGNORE}`      | Don´t execute the keyword. (For data-driven testing).          |
-| `${DELETE}`               | Delete the value of the GUI-object.<br/>[See...](https://github.com/Hrabovszki1023/OKW/wiki/List-of-OKW-Constants#delete)  |
+| `""` and `${IGNORE}`      | Don´t execute the keyword. (For data-driven testing).<br/>[See List Of Consts...](https://github.com/Hrabovszki1023/OKW/wiki/List-of-OKW-Constants#ignore)          |
+| `${DELETE}`               | Delete the value of the GUI-object.<br/>[See List Of Consts...](https://github.com/Hrabovszki1023/OKW/wiki/List-of-OKW-Constants#delete)  |
 | `${_ENV_}`                | Set the value of GUI-object to value of given enviromentvar `_ENV_`    |
 | `${_MEMKEY_}`             | Set the value of GUI-object to the memorized value with `_MEMKEY_` Key.|
 
