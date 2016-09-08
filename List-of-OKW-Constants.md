@@ -16,7 +16,7 @@ The value of the GUI object will be deleted/cleared.
 EN.TypeKey( "Name", "${DELETE}" )
 ```
 
-**Note:** Are values already selected in a GUI object, then these can be cleared with AAA. These AAA is specified as the first value:
+**Note:** Are values already selected in a GUI object, then these can be cleared with `${DELETE}`. These `${DELETE}` is specified as the first value:
 
 ```java
 EN.Select( "Artist", "${DELETE}${SEP}Frank Zappa${SEP}Rex Gildo" )
