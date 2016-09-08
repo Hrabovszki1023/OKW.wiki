@@ -1,4 +1,4 @@
-[OKW Home](https://github.com/Hrabovszki1023/OKW/wiki)
+[[OKW Home|wiki]]
 
 Core
 * [[List of Keywords|List of OKW Keywords]]
