@@ -14,7 +14,7 @@
 
 ## User Activities
 
-* `ClickOn( FN )` - [[More...|ClickOn%28-FN-%29]]
+* `ClickOn( FN )` - [[More...|ClickOn( FN )]]
 * `DoubleClickOn( FN )` - [[More...|DoubleClickOn%28-FN-%29]]
 * `SetFocus( FN )` - [[More...|SetFocus%28-FN-%29]]
 * `SetValue( FN, Val )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/SetValue%28-FN-%29]]
