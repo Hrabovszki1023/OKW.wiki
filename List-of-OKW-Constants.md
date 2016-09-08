@@ -67,7 +67,7 @@ EN.VerifyValue( "Name", "${EMPTY}" )
 
 ## Technical Note
 
-The evaluation of ```${EMPTY}``` occurs in the class ```OK```: ```OK``` converts AAAA to BBBB and compares this value with the current value of the GUI object.
+The evaluation of `${EMPTY}` occurs in the class ```OK```: ```OK``` converts `${EMPTY}` to `""` and compares this with the current value of the GUI object.
 
 
 # ```${SEP}```
