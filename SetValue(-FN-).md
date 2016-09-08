@@ -27,6 +27,14 @@ Keyword sets the text-content of a GUI-Object to the given `Val`.
 
 ##Examples
 
+### Normal Usage
+```java
+EN.SelectWindow( "Login" )
+  EN.SetValue( "User", "Zoltan" )
+  EN.SetValue( "Password", "Secret!" )
+  EN.ClickOn( "OK" )
+```
+
 ### Ignoring SetValue
 ```java 
 EN.SetValue( "name", "" )
