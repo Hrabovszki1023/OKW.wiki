@@ -30,16 +30,16 @@ Keyword sets the text-content of a GUI-Object to the given `Val`.
 ### Normal Usage
 ```java
 EN.SelectWindow( "Login" )
-  EN.SetValue( "User", "${DELETE}" )
-  EN.SetValue( "Password", "${DELETE}" )
+  EN.SetValue( "User", "Zoltan" )
+  EN.SetValue( "Password", "Secret!" )
   EN.ClickOn( "OK" )
 ```
 
 ### Make a Value Empty
 ```java
 EN.SelectWindow( "Login" )
-  EN.SetValue( "User", "Zoltan" )
-  EN.SetValue( "Password", "Secret!" )
+  EN.SetValue( "User", "${DELETE}" )
+  EN.SetValue( "Password", "${DELETE}" )
   EN.ClickOn( "OK" )
 ```
 
