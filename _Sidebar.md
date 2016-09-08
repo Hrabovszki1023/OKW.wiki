@@ -2,7 +2,7 @@
 
 Core
 * [[List of Keywords|List of OKW Keywords]]
-* [List of OKW-Constants](https://github.com/Hrabovszki1023/OKW/wiki/List-of-OKW-Constants)
+* [[List of OKW Constants]]
 * [[Glossary|]]
 
 Examples
