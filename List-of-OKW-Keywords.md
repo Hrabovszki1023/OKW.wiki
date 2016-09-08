@@ -10,7 +10,7 @@
 ## Application Handling 
 
 * `StarApp( AN )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/StartApp%28-AN-%29]]
-* `StopApp( AN )` - [[More...|https://github.com/Hrabovszki1023/OKW/wiki/StopApp%28-AN-%29]]
+* `StopApp( AN )` - [[More...|StopApp%28-AN-%29]]
 
 ## User Activities
 
