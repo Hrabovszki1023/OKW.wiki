@@ -8,15 +8,15 @@ TODO: Add example from test.openkeyword.de
 [SELFHTML-Wiki input](https://wiki.selfhtml.org/wiki/Referenz:HTML/input)
 
 ## Application Specific Keywords
-| KeyWord | Implement | Descripton or Reasen |
-| -----------------|:-------------:| :---------- |
+| KeyWord                     | Implemented   | Note        |
+| ----------------------------|:-------------:| :---------- |
 | ~~StartApp( AN )~~   | NO | |
 | ~~StopApp( AN )~~  | NO | |
 
 ## User Activities
 
-| KeyWord | Implement | Descripton or Reasen |
-| -----------------------|:-------------:| :---------- |
+| KeyWord                     | Implemented   | Note        |
+| ----------------------------|:-------------:| :---------- |
 | [[ClickOn( FN )]]        | **YES** | |
 | [[DoubleClickOn( FN )]]   | **YES** |  |
 | [[SetFocus( FN )]]   | **YES** |  |
@@ -27,8 +27,8 @@ TODO: Add example from test.openkeyword.de
 | [[TypeKey( FN, Val )]]   | **YES** |  |
 
 ## Window Specific Keywords
-| OpenKeyWord | Implement | Descripton or Reasen |
-| ----------|:-------------:| :---------- |
+| KeyWord                     | Implemented   | Note        |
+| ----------------------------|:-------------:| :---------- |
 | ~~SelectWindow( FN )~~   | NO | SeLink not a window type |
 | ~~Sequence( FN, SQN, SEQ_ID )~~  | NO | SeLink not a window type |
 
@@ -36,8 +36,8 @@ TODO: Add example from test.openkeyword.de
 Group of keywords using the same GUI-Adapter Methods get*() <br/>
 (e.g.: `VerifyExists( FN, ExpVal)`, `MemorizeExists( FN, MemKey)`,`LogExists( FN )` -> `getExists()` )
 
-| OpenKeyWord(s) | Implement | Descripton or Reasen |
-| ----------|:-------------:| :---------- |
+| KeyWord                     | Implemented   | Note        |
+| ----------------------------|:-------------:| :---------- |
 | [[VerifyExists( FN, ExpVal)]], <br/> [[MemorizeExists( FN, MemKey)]], <br/>[[LogExists( FN )]]   | **YES** |  |
 | [[VerifyHasFocus( FN, ExpVal )]], <br/> [[MemorizeHasFocus( FN, MemKey)]], <br/> [[LogHasFocus( FN )]]   | **YES** |  |
 | [[VerifyIsActive( FN, ExpVal )]], <br/>[[MemorizeIsActive( FN, MemKey)]], <br/>[[LogIsActive( FN )]]  | **YES** |  |
