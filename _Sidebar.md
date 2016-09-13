@@ -9,3 +9,4 @@ Examples
 * [Cucumber Example](https://github.com/Hrabovszki1023/OKW/wiki/Cucumber-Calculator-Example)
 
 se - Selenium GUI Adapter
+* [[SeInputText]]
