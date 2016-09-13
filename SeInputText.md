@@ -13,8 +13,8 @@
 ## Application Specific Keywords
 | KeyWord | Implement | Descripton or Reasen |
 | -----------------|:-------------:| :---------- |
-| `StarApp( AN )`   | NO | |
-| `StopApp( AN )`  | NO | |
+| ~~StartApp( AN )~~   | NO | |
+| ~~StopApp( AN )~~  | NO | |
 
 ## User Activities
 
