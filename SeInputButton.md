@@ -14,16 +14,15 @@
 * [SELFHTML-Wiki input](https://wiki.selfhtml.org/wiki/Referenz:HTML/input)
 * public class [SeInputButton](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeInputButton.java) extends [SeAnyWin](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeAnyWin.java)
 
-## Application Specific Keywords
-| KeyWord | Implement | Descripton or Reasen |
-| -----------------|:-------------:| :---------- |
-| ~~StartApp( AN )~~   | NO | |
-| ~~StopApp( AN )~~  | NO | |
+| KeyWord                     | Implemented   | Note        |
+| ----------------------------|:-------------:| :---------- |
+| <tt>~~StartApp( AN )~~</tt> | NO | |
+| <tt>~~StopApp( AN )~~</tt>  | NO | |
 
 ## User Activities
 
-| KeyWord | Implement | Descripton or Reasen |
-| -----------------------|:-------------:| :---------- |
+| KeyWord                     | Implemented   | Note        |
+| ----------------------------|:-------------:| :---------- |
 | [[ClickOn( FN )]]        | **YES** | |
 | [[DoubleClickOn( FN )]]   | **YES** |  |
 | [[SetFocus( FN )]]   | **YES** |  |
@@ -34,8 +33,9 @@
 | [[TypeKey( FN, Val )]]   | **YES** |  |
 
 ## Window Specific Keywords
-| OpenKeyWord | Implement | Descripton or Reasen |
-| ----------|:-------------:| :---------- |
+
+| KeyWord                     | Implemented   | Note        |
+| ----------------------------|:-------------:| :---------- |
 | ~~SelectWindow( FN )~~   | NO | SeInputText not a window type |
 | ~~Sequence( FN, SQN, SEQ_ID )~~  | NO | SeInputText not a window type |
 
@@ -43,8 +43,8 @@
 Group of keywords using the same GUI-Adapter Methods get*() <br/>
 (e.g.: `VerifyExists( FN, ExpVal)`, `MemorizeExists( FN, MemKey)`,`LogExists( FN )` -> `getExists()` )
 
-| OpenKeyWord(s) | Implement | Descripton or Reasen |
-| ----------|:-------------:| :---------- |
+| KeyWord                     | Implemented   | Note        |
+| ----------------------------|:-------------:| :---------- |
 | [[VerifyExists( FN, ExpVal)]], <br/> [[MemorizeExists( FN, MemKey)]], <br/>[[LogExists( FN )]]   | **YES** |  |
 | [[VerifyHasFocus( FN, ExpVal )]], <br/> [[MemorizeHasFocus( FN, MemKey)]], <br/> [[LogHasFocus( FN )]]   | **YES** |  |
 | [[VerifyIsActive( FN, ExpVal )]], <br/>[[MemorizeIsActive( FN, MemKey)]], <br/>[[LogIsActive( FN )]]  | **YES** |  |
