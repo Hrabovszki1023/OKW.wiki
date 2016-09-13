@@ -35,8 +35,8 @@
 ## Window Specific Keywords
 | OpenKeyWord | Implement | Descripton or Reasen |
 | ----------|:-------------:| :---------- |
-| ~~SelectWindow( FN )~~   | NO | [[SeInputText]] not a window type |
-| ~~Sequence( FN, SQN, SEQ_ID )~~  | NO | [[SeInputText]] not a window type |
+| ~~SelectWindow( FN )~~   | NO | SeInputText not a window type |
+| ~~Sequence( FN, SQN, SEQ_ID )~~  | NO | SeInputText not a window type |
 
 ## Verifying, Memorizing, Logging Values
 Group of keywords using the same GUI-Adapter Methods get*() <br/>
