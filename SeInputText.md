@@ -20,14 +20,14 @@
 
 | KeyWord | Implement | Descripton or Reasen |
 | -----------------------|:-------------:| :---------- |
-| `ClickOn( FN )`             | **YES** | |
-| `DoubleClickOn( FN )`  | **YES** | |
-| `SetFocus( FN )`           | **YES** | |
-| `SetValue( FN, Val )`     | **YES** | |
+| [[ClickOn( FN )]]        | **YES** | |
+| [[DoubleClickOn( FN )`  | **YES** | |
+| [[SetFocus( FN )`           | **YES** | |
+| [[SetValue( FN, Val )`     | **YES** | |
 | `Select( FN, Val )`         | NO        | |
 | `SelectMenu( FN )`  | NO | |
 | `SelectMenu( FN, Val )`  | NO | |
-| `TypeKey( FN, Val )`   | **YES** | |
+| [[TypeKey( FN, Val )`   | **YES** | |
 
 ## Window Specific Keywords
 | OpenKeyWord | Implement | Descripton or Reasen |
@@ -41,8 +41,12 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 
 | OpenKeyWord(s) | Implement | Descripton or Reasen |
 | ----------|:-------------:| :---------- |
-|  `VerifyExists( FN, ExpVal)`, <br/>`MemorizeExists( FN, MemKey)`, <br/>`LogExists( FN )` |  **YES** | |
-|  `VerifyHasFocus( FN, ExpVal )`, <br/>`MemorizeHasFocus( FN, MemKey)`, <br/>`LogHasFocus( FN )`   | **YES** | TextField: Can a Link have a focus?? |
+| [[VerifyExists( FN, ExpVal)]]   | **YES** |  |
+| [[MemorizeExists( FN, MemKey)]]   | **YES** |  |
+| [[LogExists( FN )]]   | **YES** |  |
+| [[VerifyHasFocus( FN, ExpVal )]]   | **YES** |  |
+| [[MemorizeHasFocus( FN, MemKey)]]   | **YES** |  |
+| [[LogHasFocus( FN )]]   | **YES** |  |
 |  `VerifyIsActive( FN, ExpVal )`, <br/>`MemorizeIsActive( FN, MemKey)`, <br/>`LogIsActive( FN )`  | YES |  |
 | `VerifyCaption( FN, ExpVal )`, <br>`VerifyCaptionWCM( FN, ExpVal )`, <br>`VerifyCaptionREGX( FN, ExpVal )`, <br/>`MemorizeCaption( FN, ExpVal )`, <br>`LogCaption( FN, ExpVal )` | NO | - What is a the Caption of a TextField? |
 | `VerifyLabel( FN, ExpVal )`, <br>`VerifyLabelWCM( FN, ExpVal )`, <br>`VerifyLabelREGX( FN, ExpVal )`, <br/>`MemorizeLabel( FN, ExpVal )`, <br>`LogLabel( FN, ExpVal )` | **YES** | Must be binded with label... |
