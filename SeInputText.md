@@ -45,12 +45,8 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 
 | OpenKeyWord(s) | Implement | Descripton or Reasen |
 | ----------|:-------------:| :---------- |
-| [[VerifyExists( FN, ExpVal)]]   | **YES** |  |
-| [[MemorizeExists( FN, MemKey)]]   | **YES** |  |
-| [[LogExists( FN )]]   | **YES** |  |
-| [[VerifyHasFocus( FN, ExpVal )]]   | **YES** |  |
-| [[MemorizeHasFocus( FN, MemKey)]]   | **YES** |  |
-| [[LogHasFocus( FN )]]   | **YES** |  |
+| [[VerifyExists( FN, ExpVal)]], <br/> [[MemorizeExists( FN, MemKey)]], <br/>[[LogExists( FN )]]   | **YES** |  |
+| [[VerifyHasFocus( FN, ExpVal )]], <br/> [[MemorizeHasFocus( FN, MemKey)]], <br/> [[LogHasFocus( FN )]]   | **YES** |  |
 | [[VerifyIsActive( FN, ExpVal )]], <br/>[[MemorizeIsActive( FN, MemKey)]], <br/>[[LogIsActive( FN )]]  | YES |  |
 | ~~VerifyCaption( FN, ExpVal )~~, <br>~~VerifyCaptionWCM( FN, ExpVal )~~, <br>~~VerifyCaptionREGX( FN, ExpVal )~~, <br/>~~MemorizeCaption( FN, ExpVal )~~, <br>~~LogCaption( FN, ExpVal )~~ | NO | - What is a the Caption of a TextField? |
 | [[VerifyLabel( FN, ExpVal )]], <br>[[VerifyLabelWCM( FN, ExpVal )]], <br>[[VerifyLabelREGX( FN, ExpVal )]], <br/>[[MemorizeLabel( FN, ExpVal )]], <br>[[LogLabel( FN, ExpVal )]] | **YES** | Must be binded with label-tag: `<label for="ID of InputField">Vorname:</label>` |
