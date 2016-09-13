@@ -3,6 +3,8 @@
 * [[List of OKW Keywords]]
 * [[List of reserved constants|List-of-OKW-Constants]]
 * [[OKW Glossary|Glossary]]
+
+#GUI-Adapter
 * [[List of Selenium GUI Adapter]]
 
 # Examples
