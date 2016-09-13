@@ -12,8 +12,7 @@
 
 # Reference
 * [SELFHTML-Wiki input](https://wiki.selfhtml.org/wiki/Referenz:HTML/input)
-* [class SeInputButton](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeInputButton.java)
-* [dirvid from class SeAnyWin](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeAnyWin.java)
+* public class [SeInputButton](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeInputButton.java) extends [SeAnyWin](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeAnyWin.java)
 
 ## Application Specific Keywords
 | KeyWord | Implement | Descripton or Reasen |
