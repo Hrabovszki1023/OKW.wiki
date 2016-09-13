@@ -1,4 +1,4 @@
-# \<input type="text">
+# SeInputText
 
 ```html
 <p>
@@ -12,7 +12,8 @@
 ```
 
 # Reference
-[SELFHTML-Wiki input](https://wiki.selfhtml.org/wiki/Referenz:HTML/input)
+* [SELFHTML-Wiki input](https://wiki.selfhtml.org/wiki/Referenz:HTML/input)
+* public class [SeInputText](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeInputText.java) extends [SeAnyWin](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeAnyWin.java)
 
 ## Application Specific Keywords
 | KeyWord | Implement | Descripton or Reasen |
