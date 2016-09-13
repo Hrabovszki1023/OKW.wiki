@@ -23,7 +23,7 @@
 
 ## User Activities
 
-| KeyWord | Implement | Descripton or Reasen |
+| KeyWord | Implemented | Hint |
 | -----------------------|:-------------:| :---------- |
 | <tt>[[ClickOn( FN )]]</tt>     | **YES** | |
 | <tt>[[DoubleClickOn( FN )]]</tt>   | **YES** |  |
@@ -35,7 +35,7 @@
 | <tt>[[TypeKey( FN, Val )]]</tt>   | **YES** |  |
 
 ## Window Specific Keywords
-| OpenKeyWord | Implement | Descripton or Reasen |
+| KeyWord | Implemented | Hint |
 | ----------|:-------------:| :---------- |
 | <tt>~~SelectWindow( FN )~~</tt>   | NO | [[SeInputText]] not a window type |
 | <tt>~~Sequence( FN, SQN, SEQ_ID )~~</tt>  | NO | [[SeInputText]] not a window type |
@@ -44,7 +44,7 @@
 Group of keywords using the same GUI-Adapter Methods get*() <br/>
 (e.g.: `VerifyExists( FN, ExpVal)`, `MemorizeExists( FN, MemKey)`,`LogExists( FN )` -> `getExists()` )
 
-| OpenKeyWord(s) | Implement | Descripton or Reasen |
+| KeyWord | Implemented | Hint |
 | ----------|:-------------:| :---------- |
 | <tt>[[VerifyExists( FN, ExpVal)]]</tt>, <br/> <tt>[[MemorizeExists( FN, MemKey)]]</tt>, <br/><tt>[[LogExists( FN )]]</tt>   | **YES** |  |
 | <tt>[[VerifyHasFocus( FN, ExpVal )]]</tt>, <br/><tt>[[MemorizeHasFocus( FN, MemKey)]]</tt>, <br/><tt>[[LogHasFocus( FN )]]</tt>   | **YES** |  |
