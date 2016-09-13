@@ -47,8 +47,8 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | [[VerifyHasFocus( FN, ExpVal )]]   | **YES** |  |
 | [[MemorizeHasFocus( FN, MemKey)]]   | **YES** |  |
 | [[LogHasFocus( FN )]]   | **YES** |  |
-|  `VerifyIsActive( FN, ExpVal )`, <br/>`MemorizeIsActive( FN, MemKey)`, <br/>`LogIsActive( FN )`  | YES |  |
-| `VerifyCaption( FN, ExpVal )`, <br>`VerifyCaptionWCM( FN, ExpVal )`, <br>`VerifyCaptionREGX( FN, ExpVal )`, <br/>`MemorizeCaption( FN, ExpVal )`, <br>`LogCaption( FN, ExpVal )` | NO | - What is a the Caption of a TextField? |
-| `VerifyLabel( FN, ExpVal )`, <br>`VerifyLabelWCM( FN, ExpVal )`, <br>`VerifyLabelREGX( FN, ExpVal )`, <br/>`MemorizeLabel( FN, ExpVal )`, <br>`LogLabel( FN, ExpVal )` | **YES** | Must be binded with label... |
-| `VerifyTooltip( FN, ExpVal )`, <br>`VerifyTooltipWCM( FN, ExpVal )`, <br>`VerifyTooltipREGX( FN, ExpVal )`, <br/>`MemorizeTooltip( FN, ExpVal )`, <br>`LogTooltip( FN, ExpVal )` | **YES** | |
-| `VerifyValue( FN, ExpVal )`, <br>`VerifyValueWCM( FN, ExpVal )`, <br>`VerifyValueREGX( FN, ExpVal )`, <br/>`MemorizeValue( FN, ExpVal )`, <br>`LogValue( FN, ExpVal )` | **YES** | |
+| [[VerifyIsActive( FN, ExpVal )]], <br/>[[MemorizeIsActive( FN, MemKey)]], <br/>[[LogIsActive( FN )]]  | YES |  |
+| `VerifyCaption( FN, ExpVal )`, <br>'VerifyCaptionWCM( FN, ExpVal )`, <br>'VerifyCaptionREGX( FN, ExpVal )`, <br/>`MemorizeCaption( FN, ExpVal )`, <br>`LogCaption( FN, ExpVal )` | NO | - What is a the Caption of a TextField? |
+| [[VerifyLabel( FN, ExpVal )]], <br>[[VerifyLabelWCM( FN, ExpVal )]], <br>[[VerifyLabelREGX( FN, ExpVal )]], <br/>[[MemorizeLabel( FN, ExpVal )]], <br>[[LogLabel( FN, ExpVal )]] | **YES** | Must be binded with label... |
+| [[VerifyTooltip( FN, ExpVal )]], <br>[[VerifyTooltipWCM( FN, ExpVal )]], <br>[[VerifyTooltipREGX( FN, ExpVal )]], <br/>[[MemorizeTooltip( FN, ExpVal )]], <br>[[LogTooltip( FN, ExpVal )]] | **YES** | |
+| [[VerifyValue( FN, ExpVal )]], <br>[[VerifyValueWCM( FN, ExpVal )]], <br>[[VerifyValueREGX( FN, ExpVal )]], <br/>[[MemorizeValue( FN, ExpVal )]], <br>[[LogValue( FN, ExpVal )]] | **YES** | |
