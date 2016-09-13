@@ -10,3 +10,4 @@ Examples
 
 se - Selenium GUI Adapter
 * [[SeInputText]]
+* [[SeLink]]
