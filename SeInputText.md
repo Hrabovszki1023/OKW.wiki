@@ -25,14 +25,14 @@
 
 | KeyWord | Implement | Descripton or Reasen |
 | -----------------------|:-------------:| :---------- |
-| [[ClickOn( FN )]]        | **YES** | |
-| [[DoubleClickOn( FN )]]   | **YES** |  |
-| [[SetFocus( FN )]]   | **YES** |  |
-| [[SetValue( FN, Val )]]   | **YES** |  |
-| ~~Select( FN, Val )~~         | NO |  |
-| ~~SelectMenu( FN )~~  | NO | |
-| ~~SelectMenu( FN, Val )~~  | NO | |
-| [[TypeKey( FN, Val )]]   | **YES** |  |
+| <tt>[[ClickOn( FN )]]</tt>     | **YES** | |
+| <tt>[[DoubleClickOn( FN )]]</tt>   | **YES** |  |
+| <tt>[[SetFocus( FN )]]</tt>   | **YES** |  |
+| <tt>[[SetValue( FN, Val )]]</tt>   | **YES** |  |
+| <tt>~~Select( FN, Val )~~</tt>         | NO |  |
+| <tt>~~SelectMenu( FN )~~</tt>  | NO | |
+| <tt>~~SelectMenu( FN, Val )~~</tt>  | NO | |
+| <tt>[[TypeKey( FN, Val )]]</tt>   | **YES** |  |
 
 ## Window Specific Keywords
 | OpenKeyWord | Implement | Descripton or Reasen |
