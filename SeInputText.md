@@ -21,13 +21,13 @@
 | KeyWord | Implement | Descripton or Reasen |
 | -----------------------|:-------------:| :---------- |
 | [[ClickOn( FN )]]        | **YES** | |
-| [[DoubleClickOn( FN )`  | **YES** | |
-| [[SetFocus( FN )`           | **YES** | |
-| [[SetValue( FN, Val )`     | **YES** | |
+| [[DoubleClickOn( FN )]]   | **YES** |  |
+| [[SetFocus( FN )]]   | **YES** |  |
+| [[SetValue( FN, Val )]]   | **YES** |  |
 | `Select( FN, Val )`         | NO        | |
 | `SelectMenu( FN )`  | NO | |
 | `SelectMenu( FN, Val )`  | NO | |
-| [[TypeKey( FN, Val )`   | **YES** | |
+| [[TypeKey( FN, Val )]]   | **YES** |  |
 
 ## Window Specific Keywords
 | OpenKeyWord | Implement | Descripton or Reasen |
