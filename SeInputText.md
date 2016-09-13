@@ -24,16 +24,16 @@
 | [[DoubleClickOn( FN )]]   | **YES** |  |
 | [[SetFocus( FN )]]   | **YES** |  |
 | [[SetValue( FN, Val )]]   | **YES** |  |
-| `Select( FN, Val )`         | NO        | |
-| `SelectMenu( FN )`  | NO | |
-| `SelectMenu( FN, Val )`  | NO | |
+| ~~Select( FN, Val )~~         | NO |  |
+| ~~SelectMenu( FN )~~  | NO | |
+| ~~SelectMenu( FN, Val )~~  | NO | |
 | [[TypeKey( FN, Val )]]   | **YES** |  |
 
 ## Window Specific Keywords
 | OpenKeyWord | Implement | Descripton or Reasen |
 | ----------|:-------------:| :---------- |
-| `SelectWindow( FN )`   | NO | Link is not a Window |
-| `Sequence( FN, SQN, SEQ_ID )`  | NO | Link is not a Window |
+| ~~SelectWindow( FN )~~   | NO | [[SeInputText]] not a window type |
+| ~~Sequence( FN, SQN, SEQ_ID )~~  | NO | [[SeInputText]] not a window type |
 
 ## Verifying, Memorizing, Logging Values
 Group of keywords using the same GUI-Adapter Methods get*() <br/>
@@ -48,7 +48,7 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | [[MemorizeHasFocus( FN, MemKey)]]   | **YES** |  |
 | [[LogHasFocus( FN )]]   | **YES** |  |
 | [[VerifyIsActive( FN, ExpVal )]], <br/>[[MemorizeIsActive( FN, MemKey)]], <br/>[[LogIsActive( FN )]]  | YES |  |
-| `VerifyCaption( FN, ExpVal )`, <br>'VerifyCaptionWCM( FN, ExpVal )`, <br>'VerifyCaptionREGX( FN, ExpVal )`, <br/>`MemorizeCaption( FN, ExpVal )`, <br>`LogCaption( FN, ExpVal )` | NO | - What is a the Caption of a TextField? |
+| ~~VerifyCaption( FN, ExpVal )~~, <br>~~VerifyCaptionWCM( FN, ExpVal )~~, <br>~~VerifyCaptionREGX( FN, ExpVal )~~, <br/>~~MemorizeCaption( FN, ExpVal )~~, <br>~~LogCaption( FN, ExpVal )~~ | NO | - What is a the Caption of a TextField? |
 | [[VerifyLabel( FN, ExpVal )]], <br>[[VerifyLabelWCM( FN, ExpVal )]], <br>[[VerifyLabelREGX( FN, ExpVal )]], <br/>[[MemorizeLabel( FN, ExpVal )]], <br>[[LogLabel( FN, ExpVal )]] | **YES** | Must be binded with label... |
 | [[VerifyTooltip( FN, ExpVal )]], <br>[[VerifyTooltipWCM( FN, ExpVal )]], <br>[[VerifyTooltipREGX( FN, ExpVal )]], <br/>[[MemorizeTooltip( FN, ExpVal )]], <br>[[LogTooltip( FN, ExpVal )]] | **YES** | |
 | [[VerifyValue( FN, ExpVal )]], <br>[[VerifyValueWCM( FN, ExpVal )]], <br>[[VerifyValueREGX( FN, ExpVal )]], <br/>[[MemorizeValue( FN, ExpVal )]], <br>[[LogValue( FN, ExpVal )]] | **YES** | |
