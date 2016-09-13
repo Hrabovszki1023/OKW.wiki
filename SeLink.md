@@ -1,7 +1,17 @@
 # GUI-adapter SeLink
 
 ```html
-TODO: Add example from test.openkeyword.de
+<p>
+  <label for="ID_Google">Label Google:</label>
+  <a id="ID_Google" 
+     href="http://www.google.de"
+     title="Title: Google" name="Google_Link">Google...</a><br/>
+    <label for="ID_Yahoo">Label Yahoo:</label>
+  <a id="ID_Yahoo"  
+     href="http://www.yahoo.de"
+     title="Title: Yahoo"
+     name="Yahoo_Link">Yahoo...</a><br/>
+</p>
 ```
 
 # Reference
@@ -46,5 +56,3 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | [[VerifyLabel( FN, ExpVal )]], <br>[[VerifyLabelWCM( FN, ExpVal )]], <br>[[VerifyLabelREGX( FN, ExpVal )]], <br/>[[MemorizeLabel( FN, ExpVal )]], <br>[[LogLabel( FN, ExpVal )]] | **YES** | Must be binded with label-tag: `<label for="ID of InputField">Vorname:</label>` |
 | [[VerifyTooltip( FN, ExpVal )]], <br>[[VerifyTooltipWCM( FN, ExpVal )]], <br>[[VerifyTooltipREGX( FN, ExpVal )]], <br/>[[MemorizeTooltip( FN, ExpVal )]], <br>[[LogTooltip( FN, ExpVal )]] | **YES** | |
 | [[VerifyValue( FN, ExpVal )]], <br>[[VerifyValueWCM( FN, ExpVal )]], <br>[[VerifyValueREGX( FN, ExpVal )]], <br/>[[MemorizeValue( FN, ExpVal )]], <br>[[LogValue( FN, ExpVal )]] | **YES** | The Vaöue of SeLink is the attribute `href=""` |
-
-
