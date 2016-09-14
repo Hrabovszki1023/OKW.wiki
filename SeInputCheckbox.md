@@ -48,8 +48,17 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
 | <tt>[[VerifyExists( FN, ExpVal)]]</tt>, <br/> <tt>[[MemorizeExists( FN, MemKey)]]</tt>, <br/><tt>[[LogExists( FN )]]</tt>   |  |
+
+| KeyWord                     | Note        |
+| ----------------------------| :---------- |
 | <tt>[[VerifyHasFocus( FN, ExpVal )]]</tt>, <br/><tt>[[MemorizeHasFocus( FN, MemKey)]]</tt>, <br/><tt>[[LogHasFocus( FN )]]</tt>   |  |
+
+| KeyWord                     | Note        |
+| ----------------------------| :---------- |
 | <tt>[[VerifyIsActive( FN, ExpVal )]]</tt>, <br/><tt>[[MemorizeIsActive( FN, MemKey)]]</tt>, <br/><tt>[[LogIsActive( FN )]]</tt>  |  |
+
+| KeyWord                     | Note        |
+| ----------------------------| :---------- |
 | <tt>~~VerifyCaption( FN, ExpVal )~~</tt>, <br><tt>~~VerifyCaptionWCM( FN, ExpVal )~~</tt>, <br><tt>~~VerifyCaptionREGX( FN, ExpVal )~~</tt>, <br/><tt>~~MemorizeCaption( FN, ExpVal )~~</tt>, <br><tt>~~LogCaption( FN, ExpVal )~~</tt> | - What is a the Caption of a TextField? |
 | <tt>[[VerifyLabel( FN, ExpVal )]]</tt>, <br><tt>[[VerifyLabelWCM( FN, ExpVal )]]</tt>, <br><tt>[[VerifyLabelREGX( FN, ExpVal )]]</tt>, <br/><tt>[[MemorizeLabel( FN, ExpVal )]]</tt>, <br><tt>[[LogLabel( FN, ExpVal )]]</tt> | Must be binded with label-tag:<br/>`<label for="ID of InputField">Vorname:</label>` |
 | <tt>[[VerifyTooltip( FN, ExpVal )]]</tt>, <br><tt>[[VerifyTooltipWCM( FN, ExpVal )]]</tt>, <br><tt>[[VerifyTooltipREGX( FN, ExpVal )]]</tt>, <br/><tt>[[MemorizeTooltip( FN, ExpVal )]]</tt>, <br><tt>[[LogTooltip( FN, ExpVal )]]</tt> | |
