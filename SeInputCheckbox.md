@@ -1,4 +1,4 @@
-# SeInputText
+# SeInputCheckbox
 
 ```html
 <p>
