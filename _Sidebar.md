@@ -10,5 +10,6 @@ Examples
 
 se - Selenium GUI Adapter
 * [[SeInputButton]]
+* [[SeInputCheckbox]]
 * [[SeInputText]]
 * [[SeLink]]
