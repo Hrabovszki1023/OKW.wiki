@@ -49,9 +49,11 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | ----------------------------| :---------- |
 | <tt>[[VerifyExists( FN, ExpVal)]]</tt>, <br/> <tt>[[MemorizeExists( FN, MemKey)]]</tt>, <br/><tt>[[LogExists( FN )]]</tt>   |  |
 
-| KeyWord                     | Note        |
-| ----------------------------| :---------- |
-| <tt>[[VerifyHasFocus( FN, ExpVal )]]</tt>, <br/><tt>[[MemorizeHasFocus( FN, MemKey)]]</tt>, <br/><tt>[[LogHasFocus( FN )]]</tt>   |  |
+| KeyWord                                     | Note        |
+| --------------------------------------------| :---------- |
+| <tt>[[VerifyHasFocus( FN, ExpVal )]]</tt>   |  |
+| <tt>[[MemorizeHasFocus( FN, MemKey)]]</tt>  |  |
+| <tt>[[LogHasFocus( FN )]]</tt>              |  |
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
