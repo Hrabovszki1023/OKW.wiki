@@ -13,7 +13,7 @@
 
 # Reference
 * [SELFHTML-Wiki input](https://wiki.selfhtml.org/wiki/Referenz:HTML/input)
-* <tt>public class [SeCheckBox](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeInputCheckbox.java)</tt>
+* <tt>public class [SeCheckbox](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeInputCheckbox.java)</tt>
 
 ## Application Specific Keywords
 
