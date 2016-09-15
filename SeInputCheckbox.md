@@ -110,10 +110,10 @@ The Value of a Checkbox is `CHECKED` or `UNCHECKED`.
 
 >Note: The Class [[SeCheckbox]] does not use the attribute `value` for the verification!
 
-| KeyWord                     | Note        |
-| ----------------------------| :---------- |
-| <tt>[[VerifyValue( FN, ExpVal )]]</tt>   |  |
-| <tt>~~VerifyValueWCM( FN, ExpVal )~~</tt>   | The only allowed value is `CHECKED` or `UNCHECKED` |
-| <tt>~~VerifyValueREGX( FN, ExpVal )~~</tt>   | The only allowed value is `CHECKED` or `UNCHECKED` |
+| KeyWord                     | Note         |
+| ----------------------------| :----------- |
+| <tt>[[VerifyValue( FN, ExpVal )]]</tt>     |  |
+| <tt>~~VerifyValueWCM( FN, ExpVal )~~</tt>  | The only allowed values are `CHECKED` or `UNCHECKED` |
+| <tt>~~VerifyValueREGX( FN, ExpVal )~~</tt> | The only allowed values are `CHECKED` or `UNCHECKED` |
 | <tt>[[MemorizeValue( FN, ExpVal )]]</tt>   |  |
 | <tt>[[LogValue( FN, ExpVal )]]</tt> | |
