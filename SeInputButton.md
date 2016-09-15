@@ -16,8 +16,8 @@
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
-| <tt>~~StartApp( AN )~~</tt> | NO | |
-| <tt>~~StopApp( AN )~~</tt>  | NO | |
+| <tt>~~StartApp( AN )~~</tt> | NO |
+| <tt>~~StopApp( AN )~~</tt>  | NO |
 
 ## User Activities
 
