@@ -72,7 +72,7 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 
 ### Caption Keywords
 > A Checkbox has no Caption. The visible text just right from the Checkbox is the Label of a Checkbox.
-To veryfy this, use [[VerifyLabel( FN, ExpVal )]]!
+To verify this, use [[VerifyLabel( FN, ExpVal )]]!
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
@@ -85,7 +85,7 @@ To veryfy this, use [[VerifyLabel( FN, ExpVal )]]!
 ### Label Keywords
 The Label of a Checkbox is the visible text just right from the Checkbox.
 
->Note: OKW reads the text enclosed in the tag `<label>`. Otherwise the Value of labe is `${EMPTY}`!
+>Note: OKW reads the text enclosed in the tag `<label>`. <br/>Otherwise the Value of labe is `${EMPTY}`!
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
