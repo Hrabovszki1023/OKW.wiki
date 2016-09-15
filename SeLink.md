@@ -104,11 +104,12 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | <tt>[[LogTooltip( FN, ExpVal )]]            |           |
 
 ### Value Keywords
+>The Value of SeLink is the attribute `href=""` in `<a>`
 
-| KeyWord                                   | Note        |
-| ------------------------------------------| :---------- |
+| KeyWord                                   | Note      |
+| ------------------------------------------|:----------|
 | <tt>[[VerifyValue( FN, ExpVal )]]</tt>    |           |
 | <tt>[[VerifyValueWCM( FN, ExpVal )]]</tt> |           |
 | <tt>[[VerifyValueREGX( FN, ExpVal )]]</tt>|           |
 | <tt>[[MemorizeValue( FN, ExpVal )]]</tt>  |           |
-| <tt>[[LogValue( FN, ExpVal )]] </tt>      | The Value of SeLink is the attribute `href=""` |
+| <tt>[[LogValue( FN, ExpVal )]] </tt>      |           |
