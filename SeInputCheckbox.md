@@ -108,7 +108,7 @@ The Label of a Checkbox is the visible text just right from the Checkbox.
 
 The Value of a Checkbox is `CHECKED` or `UNCHECKED`.
 
->Note: The Class [[SeInputCheckbox]] does not use the attribute `value` for the verification!
+>Note: The Class [[SeInputCheckbox]] does not use the attribute `value='myValue'` for the verification!
 
 | KeyWord                     | Note         |
 | ----------------------------| :----------- |
