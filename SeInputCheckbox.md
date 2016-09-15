@@ -36,9 +36,9 @@ If your html-code use "surrounded" `<input type="checkbox">`-tags with label-tag
 | <tt>[[DoubleClickOn( FN )]]</tt>  |  |
 | <tt>[[SetFocus( FN )]]</tt>       |  |
 | <tt>[[SetValue( FN, Val )]]</tt>  |  |
-| <tt>~~Select( FN, Val )~~</tt>    |  |
-| <tt>~~SelectMenu( FN )~~</tt>     |  |
-| <tt>~~SelectMenu( FN, Val )~~</tt> |  |
+| <tt>~~Select( FN, Val )~~</tt>    | ??? |
+| <tt>~~SelectMenu( FN )~~</tt>     | NI: A Checkbox is not a menu-type. |
+| <tt>~~SelectMenu( FN, Val )~~</tt> | NI: A Checkbox is not a menu-type. |
 | <tt>[[TypeKey( FN, Val )]]</tt>   |  |
 
 ## Window Specific Keywords
