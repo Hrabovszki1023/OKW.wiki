@@ -47,9 +47,11 @@ If your html-code use "surrounded" `<input type="checkbox">`-tags with label-tag
 | <tt>~~SelectWindow( FN )~~</tt>   | [[SeInputCheckbox]] is not a window type |
 | <tt>~~Sequence( FN, SQN, SEQ_ID )~~</tt> | [[SeInputCheckbox]] is not a window type |
 
-## Verifying, Memorizing, Logging Values
+## Verifying, Memorizing, Logging
 Group of keywords using the same GUI-Adapter Methods get*() <br/>
 (e.g.: `VerifyExists( FN, ExpVal)`, `MemorizeExists( FN, MemKey)`,`LogExists( FN )` -> `getExists()` )
+
+### Exists Keywords
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
@@ -57,11 +59,15 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | <tt>[[MemorizeExists( FN, MemKey)]]</tt>   |  |
 | <tt>[[LogExists( FN )]]</tt>   |  |
 
+### HasFocus Keywords
+
 | KeyWord                                     | Note        |
 | --------------------------------------------| :---------- |
 | <tt>[[VerifyHasFocus( FN, ExpVal )]]</tt>   |  |
 | <tt>[[MemorizeHasFocus( FN, MemKey)]]</tt>  |  |
 | <tt>[[LogHasFocus( FN )]]</tt>              |  |
+
+### IsActive Keywords
 
 | KeyWord                                   | Note        |
 | ------------------------------------------| :---------- |
@@ -71,7 +77,7 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 
 ### Caption Keywords
 > A `<input type="checkbox">` has no caption. The visible text just right or left from the Checkbox is the Label of a `<input type="checkbox">`.
-To verify this, use [[VerifyLabel( FN, ExpVal )]] See subsection Label on this page!
+To verify the the label, use [[VerifyLabel( FN, ExpVal )]] See subsection _Label Keywords_ on this page!
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
@@ -93,6 +99,8 @@ The Label of a Checkbox is the visible text within a `<label>`-Tag which is boun
 | <tt>[[VerifyLabelREGX( FN, ExpVal )]]</tt>   |  |
 | <tt>[[MemorizeLabel( FN, ExpVal )]]</tt>   |  |
 | <tt>[[LogLabel( FN, ExpVal )]]</tt> |  |
+
+### Tooltip Keywords
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
