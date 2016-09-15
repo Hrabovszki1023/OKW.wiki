@@ -36,8 +36,8 @@
 
 | KeyWord                                  | Note        |
 | -----------------------------------------| :---------- |
-| <tt>~~SelectWindow( FN )~~</tt>          | SeInputText not a window type |
-| <tt>~~Sequence( FN, SQN, SEQ_ID )~~</tt> | SeInputText not a window type |
+| <tt>~~SelectWindow( FN )~~</tt>          | SeInputButton is not a window type |
+| <tt>~~Sequence( FN, SQN, SEQ_ID )~~</tt> | SeInputButton is not a window type |
 
 ## Verifying, Memorizing, Logging
 Group of keywords using the same GUI-Adapter Methods get*() <br/>
