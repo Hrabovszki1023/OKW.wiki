@@ -116,7 +116,7 @@ The Label of a Checkbox is the visible text within a `<label>`-Tag which is boun
 The "value" of a Checkbox is `CHECKED` or `UNCHECKED`.
 
 >Note: The Class [[SeInputCheckbox]] does not use the attribute `value='myValue'` for the verification!
-It uses the method ```java .isSelected()``` to get the current state of the ```html <input type="checkbox">```
+It uses the method `.isSelected()` to get the current state of the `<input type="checkbox">`
 
 | KeyWord                     | Note         |
 | ----------------------------| :----------- |
