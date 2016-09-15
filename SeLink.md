@@ -31,17 +31,19 @@
 | [[ClickOn( FN )]]           |             |
 | [[DoubleClickOn( FN )]]     |             |
 | [[SetFocus( FN )]]          |             |
-| [[SetValue( FN, Val )]]   | **YES** |  |
-| ~~Select( FN, Val )~~         | NO |  |
-| ~~SelectMenu( FN )~~  | NO | |
-| ~~SelectMenu( FN, Val )~~  | NO | |
-| [[TypeKey( FN, Val )]]   | **YES** |  |
+| [[SetValue( FN, Val )]]     |             |
+| ~~Select( FN, Val )~~       |             |
+| ~~SelectMenu( FN )~~        |             |
+| ~~SelectMenu( FN, Val )~~   |             |
+| [[TypeKey( FN, Val )]]      |             |
+
 
 ## Window Specific Keywords
-| KeyWord                     | Implemented   | Note        |
-| ----------------------------|:-------------:| :---------- |
-| ~~SelectWindow( FN )~~   | NO | SeLink not a window type |
-| ~~Sequence( FN, SQN, SEQ_ID )~~  | NO | SeLink not a window type |
+
+| KeyWord                         | Note        |
+| --------------------------------| :---------- |
+| ~~SelectWindow( FN )~~          | SeLink is not a window type |
+| ~~Sequence( FN, SQN, SEQ_ID )~~ | SeLink is not a window type |
 
 ## Verifying, Memorizing, Logging Values
 Group of keywords using the same GUI-Adapter Methods get*() <br/>
