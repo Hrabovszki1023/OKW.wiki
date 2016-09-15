@@ -101,6 +101,7 @@ The Label of a Checkbox is the visible text within a `<label>`-Tag which is boun
 | <tt>[[LogLabel( FN, ExpVal )]]</tt> |  |
 
 ### Tooltip Keywords
+> The _tooltip_ is the attribute `title` of the Checkbox.
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
