@@ -13,8 +13,8 @@
     </p>
 ```
 
->The current version supports only the `<label>`-binding with the attribute `for="my_ID"`.
-If your html-code use "surrounded" label-tags, you will get a Selenium exception!
+>The current version supports only the `<label>`-tag which is bounded with the attribute `for="my_ID"` to the `<input type="checkbox">`.
+If your html-code use "surrounded" `<input type="checkbox">`-tags with label-tags, you will get a Selenium exception!
 
 
 # Reference
@@ -70,8 +70,8 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | <tt>[[LogIsActive( FN )]]</tt>            |  |
 
 ### Caption Keywords
-> A Checkbox has no Caption. The visible text just right from the Checkbox is the Label of a Checkbox.
-To verify this, use [[VerifyLabel( FN, ExpVal )]]!
+> A `<input type="checkbox">` has no caption. The visible text just right or left from the Checkbox is the Label of a `<input type="checkbox">`.
+To verify this, use [[VerifyLabel( FN, ExpVal )]] See subsection Label on this page!
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
@@ -82,7 +82,7 @@ To verify this, use [[VerifyLabel( FN, ExpVal )]]!
 | <tt>~~LogCaption( FN, ExpVal )~~</tt> |  |
 
 ### Label Keywords
-The Label of a Checkbox is the visible text just right from the Checkbox.
+The Label of a Checkbox is the visible text within a `<label>`-Tag which is bounded with the Checkbox.
 
 >Note: OKW reads the text enclosed in the tag `<label>`. <br/>Otherwise the value of label is `${EMPTY}`!
 
