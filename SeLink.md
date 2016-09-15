@@ -19,18 +19,18 @@
 * <tt>public class [SeLink](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeLink.java) extends [SeAnyWin](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeAnyWin.java)</tt>
 
 ## Application Specific Keywords
-| KeyWord                     | Implemented   | Note        |
-| ----------------------------|:-------------:| :---------- |
-| ~~StartApp( AN )~~   | NO | |
-| ~~StopApp( AN )~~  | NO | |
+| KeyWord                     | Note        |
+| ----------------------------| :---------- |
+| ~~StartApp( AN )~~          |             |
+| ~~StopApp( AN )~~           |             |
 
 ## User Activities
 
-| KeyWord                     | Implemented   | Note        |
-| ----------------------------|:-------------:| :---------- |
-| [[ClickOn( FN )]]        | **YES** | |
-| [[DoubleClickOn( FN )]]   | **YES** |  |
-| [[SetFocus( FN )]]   | **YES** |  |
+| KeyWord                     | Note        |
+| ----------------------------| :---------- |
+| [[ClickOn( FN )]]           |             |
+| [[DoubleClickOn( FN )]]     |             |
+| [[SetFocus( FN )]]          |             |
 | [[SetValue( FN, Val )]]   | **YES** |  |
 | ~~Select( FN, Val )~~         | NO |  |
 | ~~SelectMenu( FN )~~  | NO | |
