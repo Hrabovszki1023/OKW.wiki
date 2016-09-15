@@ -19,8 +19,8 @@
 
 | KeyWord                     | Note        |
 | ----------------------------|:----------- |
-| <tt>~~StartApp( AN )~~</tt> | NO |
-| <tt>~~StopApp( AN )~~</tt>  | NO |
+| <tt>~~StartApp( AN )~~</tt> |             |
+| <tt>~~StopApp( AN )~~</tt>  |             |
 
 ## User Activities
 
@@ -47,12 +47,53 @@
 Group of keywords using the same GUI-Adapter Methods get*() <br/>
 (e.g.: `VerifyExists( FN, ExpVal)`, `MemorizeExists( FN, MemKey)`,`LogExists( FN )` -> `getExists()` )
 
-| KeyWord                     | Implemented   | Note        |
-| ----------------------------|:-------------:| :---------- |
-| <tt>[[VerifyExists( FN, ExpVal)]]</tt>, <br/> <tt>[[MemorizeExists( FN, MemKey)]]</tt>, <br/><tt>[[LogExists( FN )]]</tt>   | **YES** |  |
-| <tt>[[VerifyHasFocus( FN, ExpVal )]]</tt>, <br/><tt>[[MemorizeHasFocus( FN, MemKey)]]</tt>, <br/><tt>[[LogHasFocus( FN )]]</tt>   | **YES** |  |
-| <tt>[[VerifyIsActive( FN, ExpVal )]]</tt>, <br/><tt>[[MemorizeIsActive( FN, MemKey)]]</tt>, <br/><tt>[[LogIsActive( FN )]]</tt>  | YES |  |
-| <tt>~~VerifyCaption( FN, ExpVal )~~</tt>, <br><tt>~~VerifyCaptionWCM( FN, ExpVal )~~</tt>, <br><tt>~~VerifyCaptionREGX( FN, ExpVal )~~</tt>, <br/><tt>~~MemorizeCaption( FN, ExpVal )~~</tt>, <br><tt>~~LogCaption( FN, ExpVal )~~</tt> | NO | - What is a the Caption of a TextField? |
-| <tt>[[VerifyLabel( FN, ExpVal )]]</tt>, <br><tt>[[VerifyLabelWCM( FN, ExpVal )]]</tt>, <br><tt>[[VerifyLabelREGX( FN, ExpVal )]]</tt>, <br/><tt>[[MemorizeLabel( FN, ExpVal )]]</tt>, <br><tt>[[LogLabel( FN, ExpVal )]]</tt> | **YES** | Must be binded with label-tag:<br/>`<label for="ID of InputField">Vorname:</label>` |
-| <tt>[[VerifyTooltip( FN, ExpVal )]]</tt>, <br><tt>[[VerifyTooltipWCM( FN, ExpVal )]]</tt>, <br><tt>[[VerifyTooltipREGX( FN, ExpVal )]]</tt>, <br/><tt>[[MemorizeTooltip( FN, ExpVal )]]</tt>, <br><tt>[[LogTooltip( FN, ExpVal )]]</tt> | **YES** | |
-| <tt>[[VerifyValue( FN, ExpVal )]]</tt>, <br><tt>[[VerifyValueWCM( FN, ExpVal )]]</tt>, <br><tt>[[VerifyValueREGX( FN, ExpVal )]]</tt>, <br/><tt>[[MemorizeValue( FN, ExpVal )]]</tt>, <br><tt>[[LogValue( FN, ExpVal )]]</tt> | **YES** | |
+| KeyWord                                  | Note        |
+| -----------------------------------------|:----------- |
+| <tt>[[VerifyExists( FN, ExpVal)]]</tt>   |             |
+| <tt>[[MemorizeExists( FN, MemKey)]]</tt> |             |
+| <tt>[[LogExists( FN )]]</tt>             |             |
+
+
+| KeyWord                                  | Note        |
+| -----------------------------------------|:----------- |
+| <tt>[[VerifyHasFocus( FN, ExpVal )]]</tt>|             |
+| <tt>[[MemorizeHasFocus( FN, MemKey)]]</tt>|            |
+| <tt>[[LogHasFocus( FN )]]</tt>           |             |
+
+| KeyWord                                  | Note        |
+| -----------------------------------------|:----------- |
+| <tt>[[VerifyIsActive( FN, ExpVal )]]</tt>|             |
+| <tt>[[MemorizeIsActive( FN, MemKey)]]</tt>|            |
+| <tt>[[LogIsActive( FN )]]</tt>           |             |
+
+| KeyWord                                      | Note        |
+| ---------------------------------------------|:----------- |
+| <tt>~~VerifyCaption( FN, ExpVal )~~</tt>     |             |
+| <tt>~~VerifyCaptionWCM( FN, ExpVal )~~</tt>  |             |
+| <tt>~~VerifyCaptionREGX( FN, ExpVal )~~</tt> |             |
+| <tt>~~MemorizeCaption( FN, ExpVal )~~</tt>   |             |
+| <tt>~~LogCaption( FN, ExpVal )~~</tt>        | - What is a the Caption of a TextField? |
+
+| KeyWord                                  | Note        |
+| -----------------------------------------|:----------- |
+| <tt>[[VerifyLabel( FN, ExpVal )]]</tt>   |             |
+| <tt>[[VerifyLabelWCM( FN, ExpVal )]]</tt>|             |
+| <tt>[[VerifyLabelREGX( FN, ExpVal )]]</tt>|            |
+| <tt>[[MemorizeLabel( FN, ExpVal )]]</tt> |             |
+| <tt>[[LogLabel( FN, ExpVal )]]</tt>      |             |
+
+| KeyWord                                     | Note        |
+| --------------------------------------------|:----------- |
+| <tt>[[VerifyTooltip( FN, ExpVal )]]</tt>    |             |
+| <tt>[[VerifyTooltipWCM( FN, ExpVal )]]</tt> |             |
+| <tt>[[VerifyTooltipREGX( FN, ExpVal )]]</tt>|             |
+| <tt>[[MemorizeTooltip( FN, ExpVal )]]</tt>  |             |
+| <tt>[[LogTooltip( FN, ExpVal )]]</tt>       |             |
+
+| KeyWord                                   | Note        |
+| ------------------------------------------|:----------- |
+| <tt>[[VerifyValue( FN, ExpVal )]]</tt>    |             |
+| <tt>[[VerifyValueWCM( FN, ExpVal )]]</tt> |             |
+| <tt>[[VerifyValueREGX( FN, ExpVal )]]</tt>|             |
+| <tt>[[MemorizeValue( FN, ExpVal )]]</tt>  |             |
+| <tt>[[LogValue( FN, ExpVal )]]</tt>       |             |
