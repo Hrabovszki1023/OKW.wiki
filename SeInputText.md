@@ -17,29 +17,31 @@
 
 ## Application Specific Keywords
 
-| KeyWord                     | Implemented   | Note        |
-| ----------------------------|:-------------:| :---------- |
-| <tt>~~StartApp( AN )~~</tt> | NO | |
-| <tt>~~StopApp( AN )~~</tt>  | NO | |
+| KeyWord                     | Note        |
+| ----------------------------|:----------- |
+| <tt>~~StartApp( AN )~~</tt> | NO |
+| <tt>~~StopApp( AN )~~</tt>  | NO |
 
 ## User Activities
 
-| KeyWord                     | Implemented   | Note        |
-| ----------------------------|:-------------:| :---------- |
-| <tt>[[ClickOn( FN )]]</tt>     | **YES** | |
-| <tt>[[DoubleClickOn( FN )]]</tt>   | **YES** |  |
-| <tt>[[SetFocus( FN )]]</tt>   | **YES** |  |
-| <tt>[[SetValue( FN, Val )]]</tt>   | **YES** |  |
-| <tt>~~Select( FN, Val )~~</tt>         | NO |  |
-| <tt>~~SelectMenu( FN )~~</tt>  | NO | |
-| <tt>~~SelectMenu( FN, Val )~~</tt>  | NO | |
-| <tt>[[TypeKey( FN, Val )]]</tt>   | **YES** |  |
+| KeyWord                           | Note        |
+| ----------------------------------|:----------- |
+| <tt>[[ClickOn( FN )]]</tt>        |  |
+| <tt>[[DoubleClickOn( FN )]]</tt>  |  |
+| <tt>[[SetFocus( FN )]]</tt>       |  |
+| <tt>[[SetValue( FN, Val )]]</tt>  |  |
+| <tt>~~Select( FN, Val )~~</tt>    |  |
+| <tt>~~SelectMenu( FN )~~</tt>     |  |
+| <tt>~~SelectMenu( FN, Val )~~</tt>|  |
+| <tt>[[TypeKey( FN, Val )]]</tt>   |  |
 
 ## Window Specific Keywords
-| KeyWord                     | Implemented   | Note        |
-| ----------------------------|:-------------:| :---------- |
-| <tt>~~SelectWindow( FN )~~</tt>   | NO | [[SeInputText]] not a window type |
-| <tt>~~Sequence( FN, SQN, SEQ_ID )~~</tt>  | NO | [[SeInputText]] not a window type |
+
+| KeyWord                                  | Note        |
+| -----------------------------------------|:----------- |
+| <tt>~~SelectWindow( FN )~~</tt>          | [[SeInputText]] is not a window type |
+| <tt>~~Sequence( FN, SQN, SEQ_ID )~~</tt> | [[SeInputText]] is not a window type |
+
 
 ## Verifying, Memorizing, Logging Values
 Group of keywords using the same GUI-Adapter Methods get*() <br/>
