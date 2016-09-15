@@ -43,21 +43,23 @@
 Group of keywords using the same GUI-Adapter Methods get*() <br/>
 (e.g.: `VerifyExists( FN, ExpVal)`, `MemorizeExists( FN, MemKey)`,`LogExists( FN )` -> `getExists()` )
 
-| KeyWord                     | Note        |
-| ----------------------------| :---------- |
-| [[VerifyExists( FN, ExpVal)]], <br/> [[MemorizeExists( FN, MemKey)]], <br/>[[LogExists( FN )]]   | **YES** |  |
+| KeyWord                         | Note        |
+| --------------------------------| :---------- |
+| [[VerifyExists( FN, ExpVal)]]   |  |
+| [[MemorizeExists( FN, MemKey)]] |  |
+| [[LogExists( FN )]]             |  |
 
-| KeyWord                     | Note        |
-| ----------------------------| :---------- |
-| [[VerifyHasFocus( FN, ExpVal )]] |  |
+| KeyWord                           | Note        |
+| ----------------------------------| :---------- |
+| [[VerifyHasFocus( FN, ExpVal )]]  |  |
 | [[MemorizeHasFocus( FN, MemKey)]] |  |
-| [[LogHasFocus( FN )]]   |  |
+| [[LogHasFocus( FN )]]             |  |
 
-| KeyWord                     | Note        |
-| ----------------------------| :---------- |
-| [[VerifyIsActive( FN, ExpVal )]] |  |
+| KeyWord                           | Note        |
+| ----------------------------------| :---------- |
+| [[VerifyIsActive( FN, ExpVal )]]  |  |
 | [[MemorizeIsActive( FN, MemKey)]] |  |
-| [[LogIsActive( FN )]]  |  |
+| [[LogIsActive( FN )]]             |  |
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
