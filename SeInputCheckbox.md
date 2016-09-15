@@ -71,15 +71,21 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | <tt>[[LogIsActive( FN )]]</tt>            |  |
 
 ### Caption Keywords
-> The Caption of Checkbox is the visible text just right from the Checkbox.
+> A Checkbox has no Caption. The visible text just right from the Checkbox is the Label of a Checkbox.
+To veryfy this, use [[VerifyLabel( FN, ExpVal )]]!
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
-| <tt>[[VerifyCaption( FN, ExpVal )]]</tt>   |  |
-| <tt>[[VerifyCaptionWCM( FN, ExpVal )]]</tt>   |  |
-| <tt>[[VerifyCaptionREGX( FN, ExpVal )]]</tt>   |  |
-| <tt>[[MemorizeCaption( FN, ExpVal )]]</tt>   |  |
-| <tt>[[LogCaption( FN, ExpVal )]]</tt> |  |
+| <tt>~~VerifyCaption( FN, ExpVal )~~</tt>   |  |
+| <tt>~~VerifyCaptionWCM( FN, ExpVal )~~</tt>   |  |
+| <tt>~~VerifyCaptionREGX( FN, ExpVal )~~</tt>   |  |
+| <tt>~~MemorizeCaption( FN, ExpVal )~~</tt>   |  |
+| <tt>~~LogCaption( FN, ExpVal )~~</tt> |  |
+
+### Label Keywords
+The Label of a Checkbox is the visible text just right from the Checkbox.
+
+>Note: OKW reads the text enclosed in the tag `<label>`. Otherwise the Value of labe is `${EMPTY}`!
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
@@ -87,7 +93,7 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | <tt>[[VerifyLabelWCM( FN, ExpVal )]]</tt>   |  |
 | <tt>[[VerifyLabelREGX( FN, ExpVal )]]</tt>   |  |
 | <tt>[[MemorizeLabel( FN, ExpVal )]]</tt>   |  |
-| <tt>[[LogLabel( FN, ExpVal )]]</tt> | Must be binded with label-tag:<br/>`<label for="ID of InputField">Vorname:</label>` |
+| <tt>[[LogLabel( FN, ExpVal )]]</tt> |  |
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
