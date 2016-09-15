@@ -47,12 +47,15 @@
 Group of keywords using the same GUI-Adapter Methods get*() <br/>
 (e.g.: `VerifyExists( FN, ExpVal)`, `MemorizeExists( FN, MemKey)`,`LogExists( FN )` -> `getExists()` )
 
+### Exists Keywords
+
 | KeyWord                                  | Note        |
 | -----------------------------------------|:----------- |
 | <tt>[[VerifyExists( FN, ExpVal)]]</tt>   |             |
 | <tt>[[MemorizeExists( FN, MemKey)]]</tt> |             |
 | <tt>[[LogExists( FN )]]</tt>             |             |
 
+### HasFocus Keywords
 
 | KeyWord                                  | Note        |
 | -----------------------------------------|:----------- |
@@ -60,11 +63,15 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | <tt>[[MemorizeHasFocus( FN, MemKey)]]</tt>|            |
 | <tt>[[LogHasFocus( FN )]]</tt>           |             |
 
+### IsActive Keywords
+
 | KeyWord                                  | Note        |
 | -----------------------------------------|:----------- |
 | <tt>[[VerifyIsActive( FN, ExpVal )]]</tt>|             |
 | <tt>[[MemorizeIsActive( FN, MemKey)]]</tt>|            |
 | <tt>[[LogIsActive( FN )]]</tt>           |             |
+
+### Caption Keywords
 
 | KeyWord                                      | Note        |
 | ---------------------------------------------|:----------- |
@@ -74,6 +81,8 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | <tt>~~MemorizeCaption( FN, ExpVal )~~</tt>   |             |
 | <tt>~~LogCaption( FN, ExpVal )~~</tt>        | - What is a the Caption of a TextField? |
 
+### Label Keywords
+
 | KeyWord                                  | Note        |
 | -----------------------------------------|:----------- |
 | <tt>[[VerifyLabel( FN, ExpVal )]]</tt>   |             |
@@ -81,6 +90,8 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | <tt>[[VerifyLabelREGX( FN, ExpVal )]]</tt>|            |
 | <tt>[[MemorizeLabel( FN, ExpVal )]]</tt> |             |
 | <tt>[[LogLabel( FN, ExpVal )]]</tt>      |             |
+
+### Tooltip Keywords
 
 | KeyWord                                     | Note        |
 | --------------------------------------------|:----------- |
@@ -90,6 +101,7 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | <tt>[[MemorizeTooltip( FN, ExpVal )]]</tt>  |             |
 | <tt>[[LogTooltip( FN, ExpVal )]]</tt>       |             |
 
+### Value Keywords
 | KeyWord                                   | Note        |
 | ------------------------------------------|:----------- |
 | <tt>[[VerifyValue( FN, ExpVal )]]</tt>    |             |
