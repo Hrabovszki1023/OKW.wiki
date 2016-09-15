@@ -1,22 +1,21 @@
 # SeInputCheckbox
 
 ```html
-<p>
-  <label>
-     <input type="checkbox"
-            name="zutat"
-            value="salami"
-            title="title: Salami">Salami
-  </label>
+    <p>
+      <input type="checkbox" id="ID_Salami" name="zutat" value="salami" title="title: Salami">
+      <label for="ID_Salami">Salami</label>
       <br/>
-  <label>
-     <input type="checkbox"
-            name="zutat"
-            value="pilze"
-            title="title: Pilze">Pilze
-  </label>
-</p>
+      <input type="checkbox" id="ID_pilze" name="zutat" value="pilze" title="title: Pilze">
+      <label for="ID_pilze">Pilze</label>
+      <br/>
+      <input type="checkbox" id="ID_sardellen" name="zutat" value="sardellen" title="title: Sardellen">
+      <label for="ID_sardellen">Sardellen</label>
+    </p>
 ```
+
+>The current version supports only the `<label>`-binding with the attribute `for="my_ID"`.
+If your html-code use "surrounded" label-tags, you will get a Selenium exception!
+
 
 # Reference
 * [SELFHTML-Wiki input](https://wiki.selfhtml.org/wiki/Referenz:HTML/input)
