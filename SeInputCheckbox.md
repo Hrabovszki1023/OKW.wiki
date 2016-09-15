@@ -63,13 +63,16 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | <tt>[[MemorizeIsActive( FN, MemKey)]]</tt>|  |
 | <tt>[[LogIsActive( FN )]]</tt>            |  |
 
+### Caption Keywords
+> The Caption of Checkbox is the visible text just right from the Checkbox.
+
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
-| <tt>~~VerifyCaption( FN, ExpVal )~~</tt>   |  |
-| <tt>~~VerifyCaptionWCM( FN, ExpVal )~~</tt>   |  |
-| <tt>~~VerifyCaptionREGX( FN, ExpVal )~~</tt>   |  |
-| <tt>~~MemorizeCaption( FN, ExpVal )~~</tt>   |  |
-| <tt>~~LogCaption( FN, ExpVal )~~</tt> | - What is a the Caption of a TextField? |
+| <tt>[[VerifyCaption( FN, ExpVal )]]</tt>   |  |
+| <tt>[[VerifyCaptionWCM( FN, ExpVal )]]</tt>   |  |
+| <tt>[[VerifyCaptionREGX( FN, ExpVal )]]</tt>   |  |
+| <tt>[[MemorizeCaption( FN, ExpVal )]]</tt>   |  |
+| <tt>[[LogCaption( FN, ExpVal )]]</tt> |  |
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
