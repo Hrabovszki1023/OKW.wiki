@@ -55,30 +55,46 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | <tt>[[MemorizeExists( FN, MemKey)]]</tt>|             |
 | <tt>[[LogExists( FN )]]</tt>            |             |
 
-| KeyWord                                 | Note        |
-| ----------------------------------------| :---------- |
-| <tt>[[VerifyHasFocus( FN, ExpVal )]]</tt>|             |
+| KeyWord                                   | Note        |
+| ------------------------------------------| :---------- |
+| <tt>[[VerifyHasFocus( FN, ExpVal )]]</tt> |             |
 | <tt>[[MemorizeHasFocus( FN, MemKey)]]</tt>|             |
-| <tt>[[LogHasFocus( FN )]]</tt>|             |
+| <tt>[[LogHasFocus( FN )]]</tt>            |             |
 
-| KeyWord                                 | Note        |
-| ----------------------------------------| :---------- |
-| <tt>[[VerifyIsActive( FN, ExpVal )]]</tt>|             |
+| KeyWord                                   | Note        |
+| ------------------------------------------| :---------- |
+| <tt>[[VerifyIsActive( FN, ExpVal )]]</tt> |             |
 | <tt>[[MemorizeIsActive( FN, MemKey)]]</tt>|             |
-| <tt>[[LogIsActive( FN )]]</tt>          |             |
+| <tt>[[LogIsActive( FN )]]</tt>            |             |
 
-| KeyWord                                 | Note        |
-| ----------------------------------------| :---------- |
-| <tt>| [[VerifyCaption( FN, ExpVal )]], <br>[[VerifyCaptionWCM( FN, ExpVal )]], <br>[[VerifyCaptionREGX( FN, ExpVal )]], <br/>[[MemorizeCaption( FN, ExpVal )]], <br>[[LogCaption( FN, ExpVal )]] | **YES** | - The Caption is the Visible Text |
+| KeyWord                                     | Note        |
+| --------------------------------------------| :---------- |
+| <tt>[[VerifyCaption( FN, ExpVal )]]</tt>    |           |
+| <tt>[[VerifyCaptionWCM( FN, ExpVal )]]</tt> |           |
+| <tt>[[VerifyCaptionREGX( FN, ExpVal )]]</tt>|           |
+| <tt>[[MemorizeCaption( FN, ExpVal )]]</tt>  |           |
+| <tt>[[LogCaption( FN, ExpVal )]]</tt>       | - The Caption is the Visible Text |
 
-| KeyWord                                 | Note        |
-| ----------------------------------------| :---------- |
-| <tt>| [[VerifyLabel( FN, ExpVal )]], <br>[[VerifyLabelWCM( FN, ExpVal )]], <br>[[VerifyLabelREGX( FN, ExpVal )]], <br/>[[MemorizeLabel( FN, ExpVal )]], <br>[[LogLabel( FN, ExpVal )]] | **YES** | Must be binded with label-tag: `<label for="ID of InputField">Vorname:</label>` |
+| KeyWord                                   | Note        |
+| ------------------------------------------| :---------- |
+| <tt>[[VerifyLabel( FN, ExpVal )]]</tt>    |           |
+| <tt>[[VerifyLabelWCM( FN, ExpVal )]]</tt> |           |
+| <tt>[[VerifyLabelREGX( FN, ExpVal )]]</tt>|           |
+| <tt>[[MemorizeLabel( FN, ExpVal )]]</tt>  |           |
+| <tt>[[LogLabel( FN, ExpVal )]]</tt>       | Must be binded with label-tag: `<label for="ID of InputField">Vorname:</label>` |
 
-| KeyWord                                 | Note        |
-| ----------------------------------------| :---------- |
-| <tt>| [[VerifyTooltip( FN, ExpVal )]], <br>[[VerifyTooltipWCM( FN, ExpVal )]], <br>[[VerifyTooltipREGX( FN, ExpVal )]], <br/>[[MemorizeTooltip( FN, ExpVal )]], <br>[[LogTooltip( FN, ExpVal )]] | **YES** | |
+| KeyWord                                     | Note      |
+| --------------------------------------------|:----------|
+| <tt>[[VerifyTooltip( FN, ExpVal )]]</tt>    |           |
+| <tt>[[VerifyTooltipWCM( FN, ExpVal )]]</tt> |           |
+| <tt>[[VerifyTooltipREGX( FN, ExpVal )]]</tt>|           |
+| <tt>[[MemorizeTooltip( FN, ExpVal )]]</tt>  |           |
+| <tt>[[LogTooltip( FN, ExpVal )]]            |           |
 
-| KeyWord                                 | Note        |
-| ----------------------------------------| :---------- |
-| <tt>| [[VerifyValue( FN, ExpVal )]], <br>[[VerifyValueWCM( FN, ExpVal )]], <br>[[VerifyValueREGX( FN, ExpVal )]], <br/>[[MemorizeValue( FN, ExpVal )]], <br>[[LogValue( FN, ExpVal )]] | **YES** | The Vaöue of SeLink is the attribute `href=""` |
+| KeyWord                                   | Note        |
+| ------------------------------------------| :---------- |
+| <tt>[[VerifyValue( FN, ExpVal )]]</tt>    |           |
+| <tt>[[VerifyValueWCM( FN, ExpVal )]]</tt> |           |
+| <tt>[[VerifyValueREGX( FN, ExpVal )]]</tt>|           |
+| <tt>[[MemorizeValue( FN, ExpVal )]]</tt>  |           |
+| <tt>[[LogValue( FN, ExpVal )]] </tt>      | The Value of SeLink is the attribute `href=""` |
