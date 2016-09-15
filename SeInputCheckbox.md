@@ -2,12 +2,19 @@
 
 ```html
 <p>
-   <label for="ID_Vorname">Vorname:</label>
-   <input type="text" name="Vorname"
-                      id="ID_Vorname"
-                      title="Den Vornamen eingeben."
-                      size="30"
-                      maxlength="30">
+  <label>
+     <input type="checkbox"
+            name="zutat"
+            value="salami"
+            title="title: Salami">Salami
+  </label>
+      <br/>
+  <label>
+     <input type="checkbox"
+            name="zutat"
+            value="pilze"
+            title="title: Pilze">Pilze
+  </label>
 </p>
 ```
 
