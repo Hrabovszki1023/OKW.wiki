@@ -112,7 +112,7 @@ The Label of a Checkbox is the visible text within a `<label>`-Tag which is boun
 | <tt>[[LogTooltip( FN, ExpVal )]]</tt> | |
 
 
-### Value Keyword
+### _Value_ Keywords
 
 The "value" of a Checkbox is `CHECKED` or `UNCHECKED`.
 
