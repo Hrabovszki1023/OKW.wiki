@@ -102,6 +102,9 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | <tt>[[LogTooltip( FN, ExpVal )]]</tt>       |             |
 
 ### Value Keywords
+The Value of a SeInputField is the visible text.
+>Note: SeInputField reads the attribute `value` in a `<inptut type="text" value="My Value">`-tag
+ 
 | KeyWord                                   | Note        |
 | ------------------------------------------|:----------- |
 | <tt>[[VerifyValue( FN, ExpVal )]]</tt>    |             |
