@@ -85,7 +85,7 @@ To verify this, use [[VerifyLabel( FN, ExpVal )]]!
 ### Label Keywords
 The Label of a Checkbox is the visible text just right from the Checkbox.
 
->Note: OKW reads the text enclosed in the tag `<label>`. <br/>Otherwise the Value of labe is `${EMPTY}`!
+>Note: OKW reads the text enclosed in the tag `<label>`. <br/>Otherwise the value of label is `${EMPTY}`!
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
