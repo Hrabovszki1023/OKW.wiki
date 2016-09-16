@@ -2,23 +2,23 @@
 
 Keyword verifies the [tooltip](https://en.wikipedia.org/wiki/Tooltip) of a GUI-Object. 
 
-There are
+In the keyword `VerifyTooltip( FN, ExpVal )` are
 
 * no wildcards and
 * no regular expression 
 
-allowed-
+allowed.
 
 ### Parameter
 
 | Parameter | Description                     |
 | ----------|:--------------------------------|
 | `FN`      | Functionalname of the GUI-Object|
-| `ExpVal`  | Expected value                  |
+| `ExpVal`  | Expected value.                 |
 
-### Reserved `ExpVal` Values
+### Reserved `ExpVal` OKW-parameter
 
-| Keyword                   | Description  |
+| OKW-parameter             | Description  |
 | --------------------------|:-------------|
 | `""` and `${IGNORE}`      | Don´t execute the keyword. Interesting for data-driven testing<br/>[See List of OKW Constants...](https://github.com/Hrabovszki1023/OKW/wiki/List-of-OKW-Constants#ignore) |
 | `${EMPTY}`                | The Expected value is empty ( = "" )<br/>[See List of OKW Constants...](https://github.com/Hrabovszki1023/OKW/wiki/List-of-OKW-Constants#empty) |
