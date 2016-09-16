@@ -2,11 +2,9 @@
 
 Keyword verifies the [tooltip](https://en.wikipedia.org/wiki/Tooltip) of a GUI-Object. 
 
-* wildcards - yes
-* ~~regular expression~~ - no
-In the keyword `VerifyTooltip( FN, ExpVal )` are
+In the keyword `VerifyTooltipWCM( FN, ExpVal )` are
 
-* wildcards **allowed**
+* wildcards (`?`, `*` and `#`) **allowed**
 * but **no regular expressions** 
 
 
