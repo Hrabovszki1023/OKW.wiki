@@ -1,6 +1,6 @@
 ## `VerifyTooltip( FN, ExpVal )`
 
-Keyword verifies the tooltip of a GUI-Object. 
+Keyword verifies the [tooltip](https://en.wikipedia.org/wiki/Tooltip) of a GUI-Object. 
 
 There are
 
