@@ -22,13 +22,7 @@ Keyword verifies the text-content of a GUI-Object
 | `${_MEMKEY_}`             | OKW Parser substitutes with the Value memorized to Key "_MEMKEY_" |
 
 ### Regular Expression
-
-| Wildcard | Description  |
-| ---------|:-------------|
-| `?`      | Masks exact one character. |
-| `*`      | Masks 0-n character. |
-| `#`      | Masks exact one numeric character [0-9]. |
-
+OKW implements standard java regular language. See: (Regular expression)[https://en.wikipedia.org/wiki/Regular_expression]
 
 ##Examples
 
