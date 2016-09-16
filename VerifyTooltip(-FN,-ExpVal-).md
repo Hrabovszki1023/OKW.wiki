@@ -2,12 +2,12 @@
 
 Keyword verifies the tooltip of a GUI-Object. 
 
-There 
+There are
 
 * no wildcards and
 * no regular expression 
 
-allowed
+allowed-
 
 ### Parameter
 
@@ -41,8 +41,8 @@ allowed
 There are two ways to ignore a Keyword: Set the Parameter `ExpVal` = `"${IGNORE}"` or simply `""` 
 
  1. `EN.SelectWindow( "Login" )`
- 2. **`EN.VerifyValue( "User", "" )`** - This ignores the execution of GUI-Object `FN = "User"`
- 3. **`EN.VerifyValue( "Passwd", "${IGNORE}" )`** - The other way to _ignore_
+ 2. **`EN.VerifyTooltip( "User", "" )`** - This ignores the execution of GUI-Object `FN = "User"`
+ 3. **`EN.VerifyTooltip( "Passwd", "${IGNORE}" )`** - The other way to _ignore_
 
 ### Enviroment Variables
 On Windowssystems the Enviroment variable `USERNAME` returns the name of the user who is currently logged on.
