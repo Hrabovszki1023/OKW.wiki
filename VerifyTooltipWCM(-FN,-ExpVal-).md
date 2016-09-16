@@ -1,4 +1,4 @@
-## `VerifyValueWCM( FN ExpVal )`
+## `VerifyTooltipCM( FN ExpVal )`
 
 Keyword verifies the [tooltip](https://en.wikipedia.org/wiki/Tooltip) of a GUI-Object. 
 
@@ -38,36 +38,36 @@ In the keyword `VerifyTooltipWCM( FN, ExpVal )` are
 ### Exact match
 
  1. `EN.SelectWindow( "Login" )` - Set context to the Window `Login` with the ChildObject you want to verify.
- 2. **`EN.VerifyValue( "User", "WCM", "Zoltan" )`** - then Verify the GUI-Object with the `FN = "User"` matches exact to the given expected value.
+ 2. **`EN.VerifyTooltip( "User", "WCM", "Zoltan" )`** - then Verify the GUI-Object with the `FN = "User"` matches exact to the given expected value.
 
 ### Wildcard match
 
 `EN.SelectWindow( "Login" )` - Set context to the Window `Login` with the ChildObject you want to verify.
 
-**`EN.VerifyValue( "User", "WCM", "?oltan" )`** - True with: `Zoltan`, `ooltan` Fail with `oltan`, `oltan` and `oltann`
-**`EN.VerifyValue( "User", "WCM", "*ltan" )`** - True with: `Zoltan`, `ooltan` Fail with `tan`, `oltann
+**`EN.VerifyTooltipWCM( "User", "?oltan" )`** - True with a Tooltip: `Zoltan`, `ooltan` Fails with `oltan`, `oltan` and `oltann`
+**`EN.VerifyTooltipWCM( "User", "*ltan" )`** - True with a Tooltip: `Zoltan`, `ooltan` Fails with `tan`, `oltann
 
 
 ### Verify an Empty GUI-object
 
-1. **`EN.VerifyValue( "User", "WCM", "${EMPTY}" )`** - Verifies that `User` is empty (= "") 
+1. **`EN.VerifyTooltipWCM( "User", "${EMPTY}" )`** - Verifies that the Tooltiü of `FN=User` is empty (= "") 
 
 
 ### Ignore VerifyValue(...)
 There are two ways to ignore a Keyword: Set the Parameter `ExpVal` = `"${IGNORE}"` or simply `""` 
 
  1. `EN.SelectWindow( "Login" )`
- 2. **`EN.VerifyValue( "User", "WCM", "" )`** - Don´t Verify the GUI-Object `FN = "User"`
+ 2. **`EN.VerifyTooltipWCM( "User", "" )`** - Don´t Verify the GUI-Object `FN = "User"`
 
 ### Enviroment Variables
 On Windowssystems the Enviromentvar ´USERNAME` returns the name of the user who is currently logged on.
 OKW resolves the Enviroment var `${USERNAME}` to currently logged on username and uses this as expected value (ExpVal). 
 
  1. `EN.SelectWindow( "Login" )`
- 2. **`EN.VerifyValue( "User", "${USERNAME}" )`** - Don´t Verify the GUI-Object `FN = "User"`
+ 2. **`EN.VerifyTooltipWCM( "User", "${USERNAME}" )`** - Don´t Verify the GUI-Object `FN = "User"`
 
 ## Late Bound Function Call
 
-| Keyword                        |<->| Called GUI-Adapter Method  |
-| ------------------------------:|---|:---------------------------|
+| Keyword                           |<->| Called GUI-Adapter Method  |
+| ---------------------------------:|---|:---------------------------|
 | `EN.VerifyValueWCM( FN, ExpVal )` |<->| `public ArrayList<String> VerifyValue( )` |
