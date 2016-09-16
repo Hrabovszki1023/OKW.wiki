@@ -55,7 +55,7 @@ On Windowssystems the Enviromentvar ´USERNAME` returns the name of the user who
 OKW resolves the Enviroment var `${USERNAME}` to currently logged on username and uses this as expected value (ExpVal). 
 
  1. `EN.SelectWindow( "Login" )`
- 2. **`EN.VerifyValue( "User", "${USERNAME}" )`** - Don´t Verify the GUI-Object `FN = "User"`
+ 2. **`EN.VerifyValueREGX( "User", "${USERNAME}" )`** - Don´t Verify the GUI-Object `FN = "User"`
 
 ## Late Bound Function Call
 
