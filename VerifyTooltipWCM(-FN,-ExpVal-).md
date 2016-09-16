@@ -4,6 +4,11 @@ Keyword verifies the [tooltip](https://en.wikipedia.org/wiki/Tooltip) of a GUI-O
 
 * wildcards - yes
 * ~~regular expression~~ - no
+In the keyword `VerifyTooltip( FN, ExpVal )` are
+
+* wildcards **allowed**
+* but **no regular expressions** 
+
 
 ### Parameter
 
