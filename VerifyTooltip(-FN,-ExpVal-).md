@@ -32,7 +32,7 @@ allowed-
 1. `EN.SelectWindow( "Login" )` - Set context to the Window `Login` with the ChildObject you want to verify.
 2. **`EN.VerifyTooltip( "User", "Zoltan" )`** - then Verify the GUI-Object with the `FN = "User"`
 
-### Verify an Empty GUI-object
+### Verify the empty Tooltip of a GUI-object
 
 1. **`EN.VerifyValue( "User", "${EMPTY}" )`** - The expected value of the Tooltip is _empty_ (= "") 
 
