@@ -54,7 +54,7 @@ In the keyword `VerifyTooltipWCM( FN, ExpVal )` are
 
 
 ### Ignore VerifyValue(...)
-There are two ways to ignore a Keyword: Set the Parameter `ExpVal` = `"${IGNORE}"` or simply `""` 
+There are two ways to ignore a Keyword: Set the Parameter `ExpVal = "${IGNORE}"` or simply `""` 
 
  1. `EN.SelectWindow( "Login" )`
  2. **`EN.VerifyTooltipWCM( "User", "" )`** - Don´t Verify the GUI-Object `FN = "User"`
