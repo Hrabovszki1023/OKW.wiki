@@ -41,8 +41,8 @@ Keyword verifies the text-content of a GUI-Object
 
 `EN.SelectWindow( "Login" )` - Set context to the Window `Login` with the ChildObject you want to verify.
 
-**`EN.VerifyValueREGX( "User", "?oltan" )`** - True with: `Zoltan`, `ooltan` Fail with `oltan`, `oltan` and `oltann`
-**`EN.VerifyValueREGX( "User", "*ltan" )`** - True with: `Zoltan`, `ooltan` Fail with `tan`, `oltann
+**`EN.VerifyValueREGX( "User", ".oltan" )`** - True with: `Zoltan`, `ooltan` Fail with `oltan`, `oltan` and `oltann`
+**`EN.VerifyValueREGX( "User", ".*ltan" )`** - True with: `Zoltan`, `ooltan` Fail with `tan`, `oltann
 
 
 ### Verify an Empty GUI-object
