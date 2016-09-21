@@ -84,6 +84,7 @@ https://wiki.selfhtml.org/wiki/HTML/Formulare/Auswahllisten
 | <tt>~~LogCaption( FN, ExpVal )~~</tt> |  |
 
 ### Label Keywords
+>Must be binded with label-tag: <label for="ID_Select">Labeltext</label>
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
