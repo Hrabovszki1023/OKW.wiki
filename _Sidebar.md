@@ -8,4 +8,4 @@ Core
 Examples
 * [Cucumber Example](https://github.com/Hrabovszki1023/OKW/wiki/Cucumber-Calculator-Example)
 
-[[se - Selenium GUI Adapter|Selenum guiadapter]]
+[[se - Selenium GUI Adapter|List of Selenium GUI Adapter]]
