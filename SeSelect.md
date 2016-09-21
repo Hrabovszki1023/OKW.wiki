@@ -3,7 +3,7 @@
 ##Supported HTML-Tag
 
 ```html
-<label for="ID_select">Künstler(in):</label>
+<label for="ID_select">Artist:</label>
 <select id="ID_select" name="top5" size="5">
   <option>Heino</option>
   <option>Michael Jackson</option>
@@ -84,7 +84,11 @@ https://wiki.selfhtml.org/wiki/HTML/Formulare/Auswahllisten
 | <tt>~~LogCaption( FN, ExpVal )~~</tt> |  |
 
 ### Label Keywords
->Must be binded with label-tag: <label for="ID_Select">Labeltext</label>
+>Must be binded with label-tag:
+```html
+<label for="ID_select">Artist:</label>
+<select id="ID_select" name="top5" size="5">...
+```
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
