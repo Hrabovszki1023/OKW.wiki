@@ -3,17 +3,18 @@
 ##Supported HTML-Tag
 
 ```html
-    <label for="ID_Botton_1">Label für Button1: </label>
-    <input type="button"
-           id="ID_Botton_1"
-           name="Button 1"
-           title="Button 1 Tooltip/title"
-           value="Button 1"
-           onclick="this.form.textfeld.value='Button 1 und rückwärts seltsam geschrieben ich bin.'">
+  <label for="ID_select">Künstler(in):</label>
+    <select id="ID_select" name="top5" size="5">
+      <option>Heino</option>
+      <option>Michael Jackson</option>
+      <option>Tom Waits</option>
+      <option>Nina Hagen</option>
+      <option>Marianne Rosenberg</option>
+    </select>
 ```
 
 # Reference
-
+https://wiki.selfhtml.org/wiki/HTML/Formulare/Auswahllisten
 
 # Implemented Keywords
 
