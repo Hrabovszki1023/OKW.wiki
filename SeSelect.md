@@ -35,8 +35,8 @@ https://wiki.selfhtml.org/wiki/HTML/Formulare/Auswahllisten
 | <tt>[[SetFocus( FN )]]</tt>          |             |
 | <tt>[[SetValue( FN, Val )]]</tt>     |             |
 | <tt>[[Select( FN, Val )]]</tt>       |             |
-| <tt>[[SelectMenu( FN )]]</tt>        |             |
-| <tt>[[SelectMenu( FN, Val )]]</tt>   |             |
+| <tt>~~SelectMenu( FN )~~</tt>        |             |
+| <tt>~~SelectMenu( FN, Val )~~</tt>   |             |
 | <tt>[[TypeKey( FN, Val )]]</tt>      |             |
 
 ## Window Specific Keywords
