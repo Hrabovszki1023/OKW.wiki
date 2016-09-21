@@ -73,6 +73,7 @@ https://wiki.selfhtml.org/wiki/HTML/Formulare/Auswahllisten
 | <tt>[[LogIsActive( FN )]]</tt>             |  |
 
 ### Caption Keywords
+>Select-Lists don´t have captions.
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
@@ -80,7 +81,7 @@ https://wiki.selfhtml.org/wiki/HTML/Formulare/Auswahllisten
 | <tt>~~VerifyCaptionWCM( FN, ExpVal )~~</tt> |  |
 | <tt>~~VerifyCaptionREGX( FN, ExpVal )~~</tt> |  |
 | <tt>~~MemorizeCaption( FN, ExpVal )~~</tt> |  |
-| <tt>~~LogCaption( FN, ExpVal )~~</tt> | What is a the Caption of a TextField? |
+| <tt>~~LogCaption( FN, ExpVal )~~</tt> |  |
 
 ### Label Keywords
 
