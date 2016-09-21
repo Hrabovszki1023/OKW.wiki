@@ -3,14 +3,14 @@
 ##Supported HTML-Tag
 
 ```html
-  <label for="ID_select">Künstler(in):</label>
-    <select id="ID_select" name="top5" size="5">
-      <option>Heino</option>
-      <option>Michael Jackson</option>
-      <option>Tom Waits</option>
-      <option>Nina Hagen</option>
-      <option>Marianne Rosenberg</option>
-    </select>
+<label for="ID_select">Künstler(in):</label>
+<select id="ID_select" name="top5" size="5">
+  <option>Heino</option>
+  <option>Michael Jackson</option>
+  <option>Tom Waits</option>
+  <option>Nina Hagen</option>
+  <option>Marianne Rosenberg</option>
+</select>
 ```
 
 # Reference
