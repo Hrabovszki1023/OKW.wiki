@@ -96,7 +96,7 @@ https://wiki.selfhtml.org/wiki/HTML/Formulare/Auswahllisten
 | <tt>[[VerifyLabelWCM( FN, ExpVal )]]</tt>  |  |
 | <tt>[[VerifyLabelREGX( FN, ExpVal )]]</tt> |  |
 | <tt>[[MemorizeLabel( FN, ExpVal )]]</tt>   |  |
-| <tt>[[LogLabel( FN, ExpVal )]]</tt> | Must be binded with label-tag: `<label for="ID of InputField">Vorname:</label>` |
+| <tt>[[LogLabel( FN, ExpVal )]]</tt> |  |
 
 ### Tooltip Keywords
 
