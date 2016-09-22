@@ -13,13 +13,13 @@ The following OKW constants are reserved.
 The value of the GUI object will be deleted/cleared.
 
 ```java
-EN.TypeKey( "Name", "${DELETE}"
-EN.TypeKey( "Name", "${DELETE}"
+EN.TypeKey( "Name", "${DELETE}" )
+EN.TypeKey( "Name", "${DELETE}${SEP}Second Value" )
 
-EN.SetValue( "Name", "${DELETE}"
-EN.SetValue( "Name", "${DELETE}"
+EN.SetValue( "Name", "${DELETE}" )
+EN.SetValue( "Name", "${DELETE}${SEP}Second Value" )
 
-EN.Select( "Artist", "${DELETE}"
+EN.Select( "Artist", "${DELETE}" )
 EN.Select( "Artist", "${DELETE}${SEP}Frank Zappa${SEP}Rex Gildo" )
 ```
 
