@@ -1,11 +1,12 @@
 ## `Select( FN, Val )`
 
-Keyword selects the given values of a GUI-Object to the given `Val`.
+Keyword selects the given values of a GUI-Object. 
+Select is mostly Used with List-Objects to slect one or more possible options.
 
 **Hint:** 
-
-1. The existing value of the will be overwritten with the execution of SetValue().
-2. SetValue does not simulate the keyboard. See: TypeKeys
+1. If there is an allready selcted option, then the select-keyword will _add_ the given values to current sekection. 
+To delete the current select first use `${INPUT}` as first value.
+2. Select does not simulate the keyboardinput. See: TypeKeys
 
 
 
@@ -28,11 +29,19 @@ Keyword selects the given values of a GUI-Object to the given `Val`.
 ##Examples
 
 ### Normal Usage
+Add one value to the current selection:
+
 ```java
-EN.SelectWindow( "Login" )
-  EN.SetValue( "User", "Zoltan" )
-  EN.SetValue( "Password", "Secret!" )
-  EN.ClickOn( "OK" )
+EN.SelectWindow( "Select" )
+EN.SetValue( "Artist", "Frank Zappa" )
+```
+
+### Normal Usage with multiple values
+Add three values to the current selection:
+
+```java
+EN.SelectWindow( "Select" )
+EN.SetValue( "Artist", "Frank Zappa${SEP}Michael Jackson${SEP}Patti Smith" )
 ```
 
 ### Delete the Value of a GUI-Object
