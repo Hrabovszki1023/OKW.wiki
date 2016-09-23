@@ -16,11 +16,11 @@ Keyword sets the text-content of a GUI-Object to the given `Val`.
 | `FN`      | Functionalname of the GUI-Object|
 | `Val`     | Value to be entered.            |
 
-### Reserved `ExpVal` Values
+### Reserved `Val` Values
 
 | Keyword                   | Description                                                    |
 | --------------------------|:---------------------------------------------------------------|
-| `""` and `${IGNORE}`      | Don´t execute the keyword. (For data-driven testing).<br/>[See List of OKW Constants...](https://github.com/Hrabovszki1023/OKW/wiki/List-of-OKW-Constants#ignore)          |
+| `""` and `${IGNORE}`      | Don´t execute the keyword! (For data-driven testing).<br/>[See List of OKW Constants...](https://github.com/Hrabovszki1023/OKW/wiki/List-of-OKW-Constants#ignore)          |
 | `${DELETE}`               | Delete the value of the GUI-object.<br/>[See List of OKW Constants...](https://github.com/Hrabovszki1023/OKW/wiki/List-of-OKW-Constants#delete)  |
 | `${_ENV_}`                | Set the value of GUI-object to value of given enviromentvar `_ENV_`    |
 | `${_MEMKEY_}`             | Set the value of GUI-object to the memorized value with `_MEMKEY_` Key.|
@@ -35,7 +35,7 @@ EN.SelectWindow( "Login" )
   EN.ClickOn( "OK" )
 ```
 
-### Make a Value Empty
+### Delete the Value of an GUI-Object
 ```java
 EN.SelectWindow( "Login" )
   EN.SetValue( "User", "${DELETE}" )
