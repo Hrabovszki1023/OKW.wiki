@@ -12,3 +12,9 @@ Keyword executes a `single left-click` on the GUI-Object with the functional nam
 
 ### Default Usage
 
+```html
+EN.SelectWindow( "Login" )
+  EN.SetValue( "User"... )
+  EN.SetValue( "Password"... )
+  EN.ClickOn( "OK" )
+```
