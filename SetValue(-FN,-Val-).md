@@ -35,7 +35,7 @@ EN.SelectWindow( "Login" )
   EN.ClickOn( "OK" )
 ```
 
-### Delete the Value of an GUI-Object
+### Delete the Value of a GUI-Object
 ```java
 EN.SelectWindow( "Login" )
   EN.SetValue( "User", "${DELETE}" )
