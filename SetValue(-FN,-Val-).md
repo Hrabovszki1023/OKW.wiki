@@ -18,7 +18,7 @@ Keyword sets the text-content of a GUI-Object to the given `Val`.
 
 ### Reserved `Val` Values
 
-| Keyword                   | Description                                                    |
+| ```Val```                 | Description                                                    |
 | --------------------------|:---------------------------------------------------------------|
 | `""` and `${IGNORE}`      | Don´t execute the keyword! (For data-driven testing).<br/>[See List of OKW Constants...](https://github.com/Hrabovszki1023/OKW/wiki/List-of-OKW-Constants#ignore)          |
 | `${DELETE}`               | Delete the value of the GUI-object.<br/>[See List of OKW Constants...](https://github.com/Hrabovszki1023/OKW/wiki/List-of-OKW-Constants#delete)  |
