@@ -41,7 +41,7 @@ Add three values to the current selection:
 
 ```java
 EN.SelectWindow( "Select" )
-EN.SetValue( "Artist", "Frank Zappa${SEP}Michael Jackson${SEP}Patti Smith" )
+EN.Select( "Artist", "Frank Zappa${SEP}Michael Jackson${SEP}Patti Smith" )
 ```
 
 ### Normal Usage With Multiple Values
@@ -49,20 +49,18 @@ Delete the Current Selction and add three values to the current selection:
 
 ```java
 EN.SelectWindow( "Select" )
-EN.SetValue( "Artist", "${DELETE}Frank Zappa${SEP}Michael Jackson${SEP}Patti Smith" )
+EN.Select( "Artist", "${DELETE}Frank Zappa${SEP}Michael Jackson${SEP}Patti Smith" )
 ```
 
 
 ### Delete the Value of a GUI-Object
 ```java
-EN.SelectWindow( "Login" )
-  EN.SetValue( "User", "${DELETE}" )
-  EN.SetValue( "Password", "${DELETE}" )
-  EN.ClickOn( "OK" )
+EN.SelectWindow( "Select" )
+EN.Select( "User", "${DELETE}" )
 ```
 
 ### Ignoring SetValue
 ```java 
-EN.SetValue( "name", "" )
-EN.SetValue( "first name", "${IGNORE}" )
+EN.Select( "Artist", "" )
+EN.Select( "Artist", "${IGNORE}" )
 ```
