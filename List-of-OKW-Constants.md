@@ -4,7 +4,7 @@ The following OKW constants are reserved.
 | -------------------|:-------------|
 | [[${DELETE}|List-of-OKW-Constants#delete]] | Clears the contents of a GUI object.|
 | [[${IGNORE}|List-of-OKW-Constants#ignore]] | Ignore or Step over the keyword.|
-| [[${EMPTY} |List-of-OKW-Constants#empty]]  | The object is "empty". This constans is Alloed in Verify*-Keywords.|
+| [[${EMPTY} |List-of-OKW-Constants#empty]]  | The object is "empty". This constans is allowed in Verify*-Keywords.|
 | [[${SEP}   |List-of-OKW-Constants#sep]]    | Delimiter for values. |  
 | [[${VSEP}, ${HSEP}|List-of-OKW-Constants#vsep]] | Delimiter for tables. | 
 
