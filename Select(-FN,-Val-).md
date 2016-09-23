@@ -3,10 +3,11 @@
 Keyword selects the given values of a GUI-Object. 
 Select is mostly Used with List-Objects to slect one or more possible options.
 
-**Hint:** 
-1. If there is an allready selected option, then the select-keyword will _add_ the given values to current sekection. 
+>**Hint:** 
+
+>1. If there is an allready selected option, then the select-keyword will _add_ the given values to current sekection. 
 To delete the current select first use `${INPUT}` as first value.
-2. Select does not simulate the keyboardinput. See: TypeKeys
+2. Select does not simulate the keyboard input. See: TypeKeys
 
 
 
