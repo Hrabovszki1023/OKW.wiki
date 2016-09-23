@@ -1,6 +1,6 @@
 ## `DoubleClickOn( FN )`
 
-Keyword executes a `double left-click` on the GUI-Object with the functional name `FN`
+Keyword executes a _double left-click_ on the GUI-Object with the functional name `FN`.
 
 ### Parameter
 
@@ -12,3 +12,21 @@ Keyword executes a `double left-click` on the GUI-Object with the functional nam
 
 ### Default Usage
 
+## `ClickOn( FN )`
+
+Keyword executes a _single left-click_ on the GUI-Object with the functional name `FN`.
+
+### Parameter
+
+| Parameter | Description  |
+| ----------|:-------------|
+| `FN`      | Functionalname of the GUI-Object|
+
+##Examples
+
+### Default Usage
+
+```java
+EN.SelectWindow( "Login" )
+EN.ClickOn( "OK" )
+```
