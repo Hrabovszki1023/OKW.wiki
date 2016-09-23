@@ -12,7 +12,7 @@ Keyword executes a `single left-click` on the GUI-Object with the functional nam
 
 ### Default Usage
 
-```html
+```java
 EN.SelectWindow( "Login" )
   EN.SetValue( "User"... )
   EN.SetValue( "Password"... )
