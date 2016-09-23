@@ -44,8 +44,8 @@ EN.SelectWindow( "Select" )
 EN.Select( "Artist", "Frank Zappa${SEP}Michael Jackson${SEP}Patti Smith" )
 ```
 
-### Normal Usage With Multiple Values
-Delete the Current Selction and add three values to the current selection:
+### Delete Current Selection And Select Multiple Values
+First Delete the current selection and than add three _new_ values as selection:
 
 ```java
 EN.SelectWindow( "Select" )
