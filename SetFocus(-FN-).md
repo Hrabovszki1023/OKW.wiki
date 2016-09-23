@@ -28,5 +28,5 @@ Keyword executes a _single left-click_ on the GUI-Object with the functional nam
 
 ```java
 EN.SelectWindow( "Login" )
-EN.SetFocus( "User"... )
+EN.SetFocus( "User" )
 ```
