@@ -36,13 +36,22 @@ EN.SelectWindow( "Select" )
 EN.SetValue( "Artist", "Frank Zappa" )
 ```
 
-### Normal Usage with multiple values
+### Normal Usage With Multiple Values
 Add three values to the current selection:
 
 ```java
 EN.SelectWindow( "Select" )
 EN.SetValue( "Artist", "Frank Zappa${SEP}Michael Jackson${SEP}Patti Smith" )
 ```
+
+### Normal Usage With Multiple Values
+Delete the Current Selction and add three values to the current selection:
+
+```java
+EN.SelectWindow( "Select" )
+EN.SetValue( "Artist", "${DELETE}Frank Zappa${SEP}Michael Jackson${SEP}Patti Smith" )
+```
+
 
 ### Delete the Value of a GUI-Object
 ```java
