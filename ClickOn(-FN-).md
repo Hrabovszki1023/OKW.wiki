@@ -1,6 +1,6 @@
 ## `ClickOn( FN )`
 
-Keyword executes a _single left-click_ on the GUI-Object with the functional name `FN`
+Keyword executes a _single left-click_ on the GUI-Object with the functional name `FN`.
 
 ### Parameter
 
