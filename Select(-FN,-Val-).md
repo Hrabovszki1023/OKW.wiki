@@ -50,7 +50,7 @@ First Delete the current selection and than add three _new_ values as selection:
 
 ```java
 EN.SelectWindow( "Select" )
-EN.Select( "Artist", "${DELETE}Frank Zappa${SEP}Michael Jackson${SEP}Patti Smith" )
+EN.Select( "Artist", "${DELETE}${SEP}Frank Zappa${SEP}Michael Jackson${SEP}Patti Smith" )
 ```
 
 
