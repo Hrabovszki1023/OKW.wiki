@@ -24,7 +24,7 @@ If you went to delete the current selection: Use `${DELETE}` as the first value.
 | --------------------------|:---------------------------------------------------------------|
 | `""` and `${IGNORE}`      | Don´t execute the keyword! (For data-driven testing).<br/>[See List of OKW Constants...](https://github.com/Hrabovszki1023/OKW/wiki/List-of-OKW-Constants#ignore)          |
 | `${DELETE}`               | Delete the value of the GUI-object.<br/>[See List of OKW Constants...](https://github.com/Hrabovszki1023/OKW/wiki/List-of-OKW-Constants#delete)  |
-| `${EMPTY}`                | Is a not allowed value. This will rase a   |
+| `${EMPTY}`                | Is a not allowed value. This will raise a ```OKWNotAllowedValueException``` exception  |
 | `${_ENV_}`                | Set the value of GUI-object to value of given enviromentvar `_ENV_`    |
 | `${_MEMKEY_}`             | Set the value of GUI-object to the memorized value with `_MEMKEY_` Key.|
 
