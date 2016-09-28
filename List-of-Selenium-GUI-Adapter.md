@@ -3,3 +3,4 @@
 * [[SeInputText]]
 * [[SeLink]]
 * [[SeSelect]]
+* [[SeTextarea]]
