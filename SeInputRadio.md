@@ -1,4 +1,4 @@
-```
+```html
 <form action="input_radio.htm">
   <fieldset title="fieldset-title">
     <legend>Pay:</legend>
