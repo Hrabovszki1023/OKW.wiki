@@ -73,7 +73,7 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | <tt>[[LogIsActive( FN )]]</tt>            |  |
 
 ### Caption Keywords
-> The Caption of a SeRadioList-Class is the TextContent of the `<legend>`-tag within the `<fieldset>'-tag.<br/>
+> The Caption of a SeRadioList-Class is the TextContent of the `<legend>`-tag within the `<fieldset>`-tag.<br/>
 The visible text just right or left from the RadioButton is the Label of a `<input type="radio">`.
 To verify the the label, use [[VerifyLabel( FN, ExpVal )]] See subsection _Label Keywords_ on this page!
 
