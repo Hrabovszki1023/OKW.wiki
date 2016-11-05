@@ -1,14 +1,14 @@
 ```html
 <form action="input_radio.htm">
   <fieldset title="fieldset-title">
-    <legend>Pay:</legend>
-    <input type="radio" id='id_mastercard' name="Zahlmethode" value="Mastercard" title="Mastercard">
+    <legend>Pay with:</legend>
+    <input type="radio" id='id_mastercard' name="PaymentMethod" value="Mastercard" title="Mastercard">
     <label for="id_mastercard">Label Mastercard</label><br/>
   
-    <input type="radio" id='id_visa' name="Zahlmethode" value="Visa" title="Visa">
+    <input type="radio" id='id_visa' name="PaymentMethod" value="Visa" title="Visa">
     <label for="id_visa">Label Visa</label><br/>
         
-    <input type="radio" id='id_amarican_express' name="Zahlmethode" value="AmericanExpress" title="American Express">
+    <input type="radio" id='id_amarican_express' name="PaymentMethod" value="AmericanExpress" title="American Express">
     <label for="id_amarican_express">Label American Express</label>
   </fieldset>
 </form>
@@ -32,11 +32,11 @@
 | <tt>[[ClickOn( FN )]]</tt>         |  |
 | <tt>[[DoubleClickOn( FN )]]</tt>   |  |
 | <tt>[[SetFocus( FN )]]</tt>        |  |
-| <tt>[[SetValue( FN, Val )]]</tt>   |  |
-| <tt>[[Select( FN, Val )]]</tt>     | ??? |
+| <tt>[[SetValue( FN, Val )]]</tt>   |                                      |
+| <tt>[[Select( FN, Val )]]</tt>     | EN.Select("Pay method", "Visa")      |
 | <tt>~~SelectMenu( FN )~~</tt>      | NI: A RadionList is not a menu-type. |
 | <tt>~~SelectMenu( FN, Val )~~</tt> | NI: A RadionList is not a menu-type. |
-| <tt>[[TypeKey( FN, Val )]]</tt>    |  |
+| <tt>[[TypeKey( FN, Val )]]</tt>    |                                      |
 
 ## Window Specific Keywords
 | KeyWord                                  | Note        |
@@ -78,9 +78,9 @@ To verify the the label, use [[VerifyLabel( FN, ExpVal )]] See subsection _Label
 
 | KeyWord                                      | Note        |
 | ---------------------------------------------| :---------- |
-| <tt>~~VerifyCaption( FN, ExpVal )~~</tt>     |  |
-| <tt>~~VerifyCaptionWCM( FN, ExpVal )~~</tt>  |  |
-| <tt>~~VerifyCaptionREGX( FN, ExpVal )~~</tt> |  |
+| <tt>~~VerifyCaption( FN, ExpVal )~~</tt>     | EN.VerifyCaption("Pay method", "Pay with:") |
+| <tt>~~VerifyCaptionWCM( FN, ExpVal )~~</tt>  | EN.VerifyCaptionWCM("Pay method", "Pay with?") |
+| <tt>~~VerifyCaptionREGX( FN, ExpVal )~~</tt> | EN.VerifyCaptionREGX("Pay method", "Pay with.") |
 | <tt>~~MemorizeCaption( FN, ExpVal )~~</tt>   |  |
 | <tt>~~LogCaption( FN, ExpVal )~~</tt>        |  |
 
