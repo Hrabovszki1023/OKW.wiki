@@ -33,7 +33,7 @@
 | <tt>[[DoubleClickOn( FN )]]</tt>   |  |
 | <tt>[[SetFocus( FN )]]</tt>        |  |
 | <tt>[[SetValue( FN, Val )]]</tt>   |                                      |
-| <tt>[[Select( FN, Val )]]</tt>     | EN.Select("Pay method", "Visa")      |
+| <tt>[[Select( FN, Val )]]</tt>     | '''java EN.Select("Pay method", "Visa")'''      |
 | <tt>~~SelectMenu( FN )~~</tt>      | NI: A RadionList is not a menu-type. |
 | <tt>~~SelectMenu( FN, Val )~~</tt> | NI: A RadionList is not a menu-type. |
 | <tt>[[TypeKey( FN, Val )]]</tt>    |                                      |
