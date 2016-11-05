@@ -33,7 +33,7 @@
 | <tt>[[DoubleClickOn( FN )]]</tt>   |  |
 | <tt>[[SetFocus( FN )]]</tt>        |  |
 | <tt>[[SetValue( FN, Val )]]</tt>   |                                      |
-| <tt>[[Select( FN, Val )]]</tt>     | ```java EN.Select("Pay method", "Visa")```    |
+| <tt>[[Select( FN, Val )]]</tt>     | `EN.Select("Pay method", "Visa")`    |
 | <tt>~~SelectMenu( FN )~~</tt>      | NI: A RadionList is not a menu-type. |
 | <tt>~~SelectMenu( FN, Val )~~</tt> | NI: A RadionList is not a menu-type. |
 | <tt>[[TypeKey( FN, Val )]]</tt>    |                                      |
@@ -78,9 +78,9 @@ To verify the the label, use [[VerifyLabel( FN, ExpVal )]] See subsection _Label
 
 | KeyWord                                      | Note        |
 | ---------------------------------------------| :---------- |
-| <tt>~~VerifyCaption( FN, ExpVal )~~</tt>     | EN.VerifyCaption("Pay method", "Pay with:") |
-| <tt>~~VerifyCaptionWCM( FN, ExpVal )~~</tt>  | EN.VerifyCaptionWCM("Pay method", "Pay with?") |
-| <tt>~~VerifyCaptionREGX( FN, ExpVal )~~</tt> | EN.VerifyCaptionREGX("Pay method", "Pay with.") |
+| <tt>~~VerifyCaption( FN, ExpVal )~~</tt>     | `EN.VerifyCaption("Pay method", "Pay with:")` |
+| <tt>~~VerifyCaptionWCM( FN, ExpVal )~~</tt>  | `EN.VerifyCaptionWCM("Pay method", "Pay with?")` |
+| <tt>~~VerifyCaptionREGX( FN, ExpVal )~~</tt> | `EN.VerifyCaptionREGX("Pay method", "Pay with.")` |
 | <tt>~~MemorizeCaption( FN, ExpVal )~~</tt>   |  |
 | <tt>~~LogCaption( FN, ExpVal )~~</tt>        |  |
 
