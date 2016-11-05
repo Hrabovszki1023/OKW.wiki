@@ -73,19 +73,20 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 | <tt>[[LogIsActive( FN )]]</tt>            |  |
 
 ### Caption Keywords
-> A `<input type="checkbox">` has no caption. The visible text just right or left from the Checkbox is the Label of a `<input type="checkbox">`.
+> The Caption of a SeRadioList-Class is the TextContent of the `<legend>`-tag within the `<fieldset>'-tag.<br/>
+The visible text just right or left from the RadioButton is the Label of a `<input type="radio">`.
 To verify the the label, use [[VerifyLabel( FN, ExpVal )]] See subsection _Label Keywords_ on this page!
 
 | KeyWord                                      | Note        |
 | ---------------------------------------------| :---------- |
-| <tt>~~VerifyCaption( FN, ExpVal )~~</tt>     | `EN.VerifyCaption("Pay method", "Pay with:")` |
-| <tt>~~VerifyCaptionWCM( FN, ExpVal )~~</tt>  | `EN.VerifyCaptionWCM("Pay method", "Pay with?")` |
-| <tt>~~VerifyCaptionREGX( FN, ExpVal )~~</tt> | `EN.VerifyCaptionREGX("Pay method", "Pay with.")` |
-| <tt>~~MemorizeCaption( FN, ExpVal )~~</tt>   |  |
-| <tt>~~LogCaption( FN, ExpVal )~~</tt>        |  |
+| <tt>VerifyCaption( FN, ExpVal )</tt>     | `EN.VerifyCaption("Pay method", "Pay with:")` |
+| <tt>VerifyCaptionWCM( FN, ExpVal )</tt>  | `EN.VerifyCaptionWCM("Pay method", "Pay with?")` |
+| <tt>VerifyCaptionREGX( FN, ExpVal )</tt> | `EN.VerifyCaptionREGX("Pay method", "Pay with.")` |
+| <tt>MemorizeCaption( FN, ExpVal )</tt>   |  |
+| <tt>LogCaption( FN, ExpVal )</tt>        |  |
 
 ### Label Keywords
-The Label of a RadioList is the visible text within a `<label>`-Tags which is bounded with the RaidoButtons.
+The Label of a RadioList is the visible text within a `<label>`-Tags which is bounded with the RadioButtons.
 
 >Note: OKW reads the text enclosed in the tag `<label>`. <br/>Otherwise the value of label is `${EMPTY}`!
 
