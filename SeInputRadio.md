@@ -3,13 +3,130 @@
   <fieldset title="fieldset-title">
     <legend>Pay:</legend>
     <input type="radio" id='id_mastercard' name="Zahlmethode" value="Mastercard" title="Mastercard">
-    <label for="id_mastercard">Mastercard</label><br/>
+    <label for="id_mastercard">Label Mastercard</label><br/>
   
     <input type="radio" id='id_visa' name="Zahlmethode" value="Visa" title="Visa">
-    <label for="id_visa">Visa</label><br/>
+    <label for="id_visa">Label Visa</label><br/>
         
     <input type="radio" id='id_amarican_express' name="Zahlmethode" value="AmericanExpress" title="American Express">
-    <label for="id_amarican_express">American Express</label>
+    <label for="id_amarican_express">Label American Express</label>
   </fieldset>
 </form>
 ```
+
+# Reference
+* [SELFHTML-Wiki input](https://wiki.selfhtml.org/wiki/Referenz:HTML/input)
+* <tt>public class [SeCheckbox](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeInputCheckbox.java)</tt>
+
+## Application Specific Keywords
+
+| KeyWord                     | Note        |
+| ----------------------------| :---------- |
+| <tt>~~StartApp( AN )~~</tt> | |
+| <tt>~~StopApp( AN )~~</tt>  | |
+
+## User Activities
+
+| KeyWord                            | Note        |
+| -----------------------------------| :---------- |
+| <tt>[[ClickOn( FN )]]</tt>         |  |
+| <tt>[[DoubleClickOn( FN )]]</tt>   |  |
+| <tt>[[SetFocus( FN )]]</tt>        |  |
+| <tt>[[SetValue( FN, Val )]]</tt>   |  |
+| <tt>[[Select( FN, Val )]]</tt>     | ??? |
+| <tt>~~SelectMenu( FN )~~</tt>      | NI: A RadionList is not a menu-type. |
+| <tt>~~SelectMenu( FN, Val )~~</tt> | NI: A RadionList is not a menu-type. |
+| <tt>[[TypeKey( FN, Val )]]</tt>    |  |
+
+## Window Specific Keywords
+| KeyWord                                  | Note        |
+| -----------------------------------------| :---------- |
+| <tt>~~SelectWindow( FN )~~</tt>          | [[RadionList]] is not a window type |
+| <tt>~~Sequence( FN, SQN, SEQ_ID )~~</tt> | [[RadionList]] is not a window type |
+
+## Verifying, Memorizing, Logging
+Group of keywords using the same GUI-Adapter Methods get*() <br/>
+(e.g.: `VerifyExists( FN, ExpVal)`, `MemorizeExists( FN, MemKey)`,`LogExists( FN )` -> `getExists()` )
+
+### Exists Keywords
+
+| KeyWord                                  | Note        |
+| -----------------------------------------| :---------- |
+| <tt>[[VerifyExists( FN, ExpVal)]]</tt>   |  |
+| <tt>[[MemorizeExists( FN, MemKey)]]</tt> |  |
+| <tt>[[LogExists( FN )]]</tt>             |  |
+
+### HasFocus Keywords
+
+| KeyWord                                     | Note        |
+| --------------------------------------------| :---------- |
+| <tt>[[VerifyHasFocus( FN, ExpVal )]]</tt>   |  |
+| <tt>[[MemorizeHasFocus( FN, MemKey)]]</tt>  |  |
+| <tt>[[LogHasFocus( FN )]]</tt>              |  |
+
+### IsActive Keywords
+
+| KeyWord                                   | Note        |
+| ------------------------------------------| :---------- |
+| <tt>[[VerifyIsActive( FN, ExpVal )]]</tt> |  |
+| <tt>[[MemorizeIsActive( FN, MemKey)]]</tt>|  |
+| <tt>[[LogIsActive( FN )]]</tt>            |  |
+
+### Caption Keywords
+> A `<input type="checkbox">` has no caption. The visible text just right or left from the Checkbox is the Label of a `<input type="checkbox">`.
+To verify the the label, use [[VerifyLabel( FN, ExpVal )]] See subsection _Label Keywords_ on this page!
+
+| KeyWord                                      | Note        |
+| ---------------------------------------------| :---------- |
+| <tt>~~VerifyCaption( FN, ExpVal )~~</tt>     |  |
+| <tt>~~VerifyCaptionWCM( FN, ExpVal )~~</tt>  |  |
+| <tt>~~VerifyCaptionREGX( FN, ExpVal )~~</tt> |  |
+| <tt>~~MemorizeCaption( FN, ExpVal )~~</tt>   |  |
+| <tt>~~LogCaption( FN, ExpVal )~~</tt>        |  |
+
+### Label Keywords
+The Label of a RadioList is the visible text within a `<label>`-Tags which is bounded with the RaidoButtons.
+
+>Note: OKW reads the text enclosed in the tag `<label>`. <br/>Otherwise the value of label is `${EMPTY}`!
+
+>A radio list consists of at least two buttons. The labels of the individual buttons are expected as a list:
+'''
+[Mastercard]Label Mastercard
+[Visa]Label Visa
+[AmericanExpress]Label American Express
+'''
+
+| KeyWord                     | Note        |
+| ----------------------------| :---------- |
+| <tt>[[VerifyLabel( FN, ExpVal )]]</tt>   |  |
+| <tt>[[VerifyLabelWCM( FN, ExpVal )]]</tt>   |  |
+| <tt>[[VerifyLabelREGX( FN, ExpVal )]]</tt>   |  |
+| <tt>[[MemorizeLabel( FN, ExpVal )]]</tt>   |  |
+| <tt>[[LogLabel( FN, ExpVal )]]</tt> |  |
+
+### Tooltip Keywords
+> The _tooltip_ is the attribute `title` of the Checkbox.
+
+| KeyWord                     | Note        |
+| ----------------------------| :---------- |
+| <tt>[[VerifyTooltip( FN, ExpVal )]]</tt>   |  |
+| <tt>[[VerifyTooltipWCM( FN, ExpVal )]]</tt>   |  |
+| <tt>[[VerifyTooltipREGX( FN, ExpVal )]]</tt>   |  |
+| <tt>[[MemorizeTooltip( FN, ExpVal )]]</tt>   |  |
+| <tt>[[LogTooltip( FN, ExpVal )]]</tt> | |
+
+
+### _Value_ Keywords
+
+The "value" of a Checkbox is `CHECKED` or `UNCHECKED`.
+
+>Note: The Class [[SeInputCheckbox]] does not use the attribute `value='myValue'` for the verification!
+It uses the method `.isSelected()` to get the current state of the `<input type="checkbox">`
+
+| KeyWord                                    | Note         |
+| -------------------------------------------| :----------- |
+| <tt>[[VerifyValue( FN, ExpVal )]]</tt>     |  |
+| <tt>~~VerifyValueWCM( FN, ExpVal )~~</tt>  | The only allowed values are `CHECKED` or `UNCHECKED` |
+| <tt>~~VerifyValueREGX( FN, ExpVal )~~</tt> | The only allowed values are `CHECKED` or `UNCHECKED` |
+| <tt>[[MemorizeValue( FN, ExpVal )]]</tt>   |  |
+| <tt>[[LogValue( FN, ExpVal )]]</tt>        |               |
