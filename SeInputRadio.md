@@ -30,7 +30,7 @@
 | <tt>[[ClickOn( FN )]]</tt>         | A RadionList is not Clickable. Use Select or SetValue. |
 | <tt>[[DoubleClickOn( FN )]]</tt>   | A RadionList is not DoubleClickable. |
 | <tt>[[SetFocus( FN )]]</tt>        |                                      |
-| <tt>[[SetValue( FN, Val )]]</tt>   | `EN.SetValeu("Pay method", "Visa")`  |
+| <tt>[[SetValue( FN, Val )]]</tt>   | `EN.SetValue("Pay method", "Visa")`  |
 | <tt>[[Select( FN, Val )]]</tt>     | `EN.Select("Pay method", "Visa")`    |
 | <tt>~~SelectMenu( FN )~~</tt>      | SeRadionList is not a menu-type.     |
 | <tt>~~SelectMenu( FN, Val )~~</tt> | SeRadionList is not a menu-type.     |
@@ -39,14 +39,16 @@
 ## Window Specific Keywords
 | KeyWord                                  | Note        |
 | -----------------------------------------| :---------- |
-| <tt>~~SelectWindow( FN )~~</tt>          | [[RadionList]] is not a window type |
-| <tt>~~Sequence( FN, SQN, SEQ_ID )~~</tt> | [[RadionList]] is not a window type |
+| <tt>~~SelectWindow( FN )~~</tt>          | A RadioList is not a window type |
+| <tt>~~Sequence( FN, SQN, SEQ_ID )~~</tt> | A RadioList is not a window type |
 
 ## Verifying, Memorizing, Logging
 Group of keywords using the same GUI-Adapter Methods get*() <br/>
 (e.g.: `VerifyExists( FN, ExpVal)`, `MemorizeExists( FN, MemKey)`,`LogExists( FN )` -> `getExists()` )
 
 ### Exists Keywords
+>In this case, we are talking about the existence of the whole RadioList and not about a single RadioButton!
+
 
 | KeyWord                                  | Note        |
 | -----------------------------------------| :---------- |
