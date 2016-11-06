@@ -20,20 +20,20 @@
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
-| <tt>~~StartApp( AN )~~</tt> | |
+| <tt>~~StartApp( AN )~~</tt> | SeRadionList is not a menu-type. |
 | <tt>~~StopApp( AN )~~</tt>  | |
 
 ## User Activities
 
 | KeyWord                            | Note        |
 | -----------------------------------| :---------- |
-| <tt>[[ClickOn( FN )]]</tt>         |  |
-| <tt>[[DoubleClickOn( FN )]]</tt>   |  |
-| <tt>[[SetFocus( FN )]]</tt>        |  |
-| <tt>[[SetValue( FN, Val )]]</tt>   |                                      |
+| <tt>[[ClickOn( FN )]]</tt>         | A RadionList is not Clickable. Use Select or SetValue. |
+| <tt>[[DoubleClickOn( FN )]]</tt>   | A RadionList is not DoubleClickable. |
+| <tt>[[SetFocus( FN )]]</tt>        |                                      |
+| <tt>[[SetValue( FN, Val )]]</tt>   | `EN.SetValeu("Pay method", "Visa")`  |
 | <tt>[[Select( FN, Val )]]</tt>     | `EN.Select("Pay method", "Visa")`    |
-| <tt>~~SelectMenu( FN )~~</tt>      | NI: A RadionList is not a menu-type. |
-| <tt>~~SelectMenu( FN, Val )~~</tt> | NI: A RadionList is not a menu-type. |
+| <tt>~~SelectMenu( FN )~~</tt>      | SeRadionList is not a menu-type.     |
+| <tt>~~SelectMenu( FN, Val )~~</tt> | SeRadionList is not a menu-type.     |
 | <tt>[[TypeKey( FN, Val )]]</tt>    |                                      |
 
 ## Window Specific Keywords
