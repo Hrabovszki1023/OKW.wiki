@@ -1,17 +1,15 @@
 ```html
-<form action="input_radio.htm">
-  <fieldset title="fieldset-title">
-    <legend>Pay with:</legend>
-    <input type="radio" id='id_mastercard' name="PaymentMethod" value="Mastercard" title="Mastercard">
-    <label for="id_mastercard">Label Mastercard</label><br/>
-  
-    <input type="radio" id='id_visa' name="PaymentMethod" value="Visa" title="Visa">
-    <label for="id_visa">Label Visa</label><br/>
+<fieldset title="fieldset-title">
+  <legend>Pay with:</legend>
+  <input type="radio" id='id_mastercard' name="PayMethode" value="Mastercard" title="title-Mastercard">
+  <label for="id_mastercard">Mastercard</label><br/>
         
-    <input type="radio" id='id_amarican_express' name="PaymentMethod" value="AmericanExpress" title="American Express">
-    <label for="id_amarican_express">Label American Express</label>
-  </fieldset>
-</form>
+  <input type="radio" id='id_visa' name="PayMethode" value="Visa" title="title-Visa">
+  <label for="id_visa">Visa</label><br/>
+        
+  <input type="radio" id='id_amarican_express' name="PayMethode" value="AmericanExpress" title="titel-American Express">
+  <label for="id_amarican_express">American Express</label>
+</fieldset>
 ```
 
 # Reference
@@ -117,7 +115,7 @@ The Label of a RadioList is the visible text within a `<label>`-Tags which is bo
 | <tt>[[LogTooltip( FN, ExpVal )]]</tt> | |
 
 
-### _Value_ Keywords
+### Value Keywords
 
 The "value" of a Checkbox is `CHECKED` or `UNCHECKED`.
 
@@ -127,7 +125,7 @@ It uses the method `.isSelected()` to get the current state of the `<input type=
 | KeyWord                                    | Note         |
 | -------------------------------------------| :----------- |
 | <tt>[[VerifyValue( FN, ExpVal )]]</tt>     |  |
-| <tt>~~VerifyValueWCM( FN, ExpVal )~~</tt>  | The only allowed values are `CHECKED` or `UNCHECKED` |
-| <tt>~~VerifyValueREGX( FN, ExpVal )~~</tt> | The only allowed values are `CHECKED` or `UNCHECKED` |
+| <tt>[[VerifyValueWCM( FN, ExpVal )]]</tt>  | The only allowed values are `CHECKED` or `UNCHECKED` |
+| <tt>[[VerifyValueREGX( FN, ExpVal )]]</tt> | The only allowed values are `CHECKED` or `UNCHECKED` |
 | <tt>[[MemorizeValue( FN, ExpVal )]]</tt>   |  |
 | <tt>[[LogValue( FN, ExpVal )]]</tt>        |               |
