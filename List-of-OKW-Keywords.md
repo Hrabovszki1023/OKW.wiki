@@ -4,8 +4,8 @@
 
 ## Testcase Keywords
 
-* `BeginTest( TN )` - [[More...|BeginTest( TN )]]
-* `EndTest()` - [[More...|EndTest( TN )]]
+* `BeginTest( TCN )` - [[More...|BeginTest( TCN )]]
+* `EndTest()` - [[More...|EndTest( )]]
 
 ## Application Handling 
 
