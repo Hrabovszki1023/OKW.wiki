@@ -90,3 +90,14 @@ EN.Select( "Artist" = "Frank Zappa${SEP}Rex Gildo" )
 ## Technical Note
 
 The separation of the values are in the ```OK``` class. The values are further processed in the GUI adapters as a list.
+
+# ```${TCS}```
+
+```${TCS}``` holds the current test case name.
+
+```java
+EN.TestBegin( "This is my first test case" ); // The KeyWord TestBegin() sets TCN="This is my first test case" 
+EN.SelectWindow( "MyWindow" );
+EN.SetValue( "Comment", "${TCS}" ); // GUI-Object with FN="Comment" is set to "This is my first test case"
+EN.VerifyValue( "Comment", "This is my first test case" )
+```
