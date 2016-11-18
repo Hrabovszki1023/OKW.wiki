@@ -7,6 +7,8 @@ The following OKW constants are reserved.
 | [[${EMPTY} |List-of-OKW-Constants#empty]]  | The object is "empty". This constans is allowed in Verify*-Keywords.|
 | [[${SEP}   |List-of-OKW-Constants#sep]]    | Delimiter for values. |  
 | [[${VSEP}, ${HSEP}|List-of-OKW-Constants#vsep]] | Delimiter for tables. | 
+| -------------------|:-------------|
+| [[${CURRENTTESTCASE}|List-of-OKW-Constants#currenttestcase]] | Insert the current Testcase.|
 
 # ```${DELETE}```
 
