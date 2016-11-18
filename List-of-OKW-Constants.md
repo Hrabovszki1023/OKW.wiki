@@ -8,7 +8,7 @@ The following OKW constants are reserved.
 | [[${SEP}   |List-of-OKW-Constants#sep]]    | Delimiter for values. |  
 | [[${VSEP}, ${HSEP}|List-of-OKW-Constants#vsep]] | Delimiter for tables. | 
 | -------------------|:-------------|
-| [[${CURRENTTESTCASE}|List-of-OKW-Constants#currenttestcase]] | Insert the current Testcase.|
+| [[${TCN}|List-of-OKW-Constants#tcn]] | Insert the current Test-Case-Name. Value is set by EN.BeginTest( )|
 
 # ```${DELETE}```
 
