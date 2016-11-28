@@ -1,5 +1,5 @@
 ## <input>-Tag
-* [[SeInputButton]]
+* [[SeInputButton]] `<input type='button'>`
 * [[SeInputCheckbox]]
 * [[SeInputText]]
 * [[SeInputRadio]]
