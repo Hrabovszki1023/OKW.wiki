@@ -1,6 +1,6 @@
 ## <input>-Tag
-* [[SeInputButton]] `<input type='button'>`
-* [[SeInputCheckbox]]
+* [[SeInputButton]] for `<input type='button'>` tags
+* [[SeInputCheckbox]] for `<input type='checkbox'>` tags
 * [[SeInputText]]
 * [[SeInputRadio]]
 * [[SeInputRange]]
