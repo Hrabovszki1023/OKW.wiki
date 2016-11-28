@@ -1,9 +1,11 @@
 ## `<input>`-Tag
 
-| [[SeInputButton]]   | for `<input type='button'>` tags | 
-| [[SeInputCheckbox]] | for `<input type='checkbox'>` tags | 
-| [[SeInputText]]     | for `<input type="text">` tags | 
-| [[SeInputRadio]]    | for `<input type="radio">` tags | 
+| OKW GUI-Adapter    | `<tag>`-Type  |
+| -------------------|:--------------|
+| [[SeInputButton]]   | `<input type='button'>`   | 
+| [[SeInputCheckbox]] | `<input type='checkbox'>` | 
+| [[SeInputText]]     | `<input type="text">`     | 
+| [[SeInputRadio]]    | `<input type="radio">`    | 
 | [[SeInputRange]]    | | 
 
 
