@@ -16,6 +16,9 @@
 * [SELFHTML-Wiki input/Radio-Buttons und Checkboxen](https://wiki.selfhtml.org/wiki/HTML/Formulare/input/Radio-Buttons_und_Checkboxen)
 * <tt>public class [SeRadioList](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeInputCheckbox.java)</tt>
 
+# See also
+vZo7XCDvvr4cVu
+
 ## Application Specific Keywords
 
 | KeyWord                     | Note        |
@@ -27,14 +30,14 @@
 
 | KeyWord                            | Note        |
 | -----------------------------------| :---------- |
-| <tt>[[ClickOn( FN )]]</tt>         | A RadionList is not Clickable. Use Select or SetValue. |
-| <tt>[[DoubleClickOn( FN )]]</tt>   | A RadionList is not DoubleClickable. |
+| <tt>[[ClickOn( FN )]]</tt>         |             |
+| <tt>[[DoubleClickOn( FN )]]</tt>   | A RadionButton is not DoubleClickable. |
 | <tt>[[SetFocus( FN )]]</tt>        |                                      |
 | <tt>[[SetValue( FN, Val )]]</tt>   | `EN.SetValue("Pay method", "Visa")`  |
 | <tt>[[Select( FN, Val )]]</tt>     | `EN.Select("Pay method", "Visa")`    |
-| <tt>~~SelectMenu( FN )~~</tt>      | SeRadionList is not a menu-type.     |
-| <tt>~~SelectMenu( FN, Val )~~</tt> | SeRadionList is not a menu-type.     |
-| <tt>[[TypeKey( FN, Val )]]</tt>    |                                      |
+| <tt>~~SelectMenu( FN )~~</tt>      | <tt>SeInputRadio</tt> is not a menu-type.     |
+| <tt>~~SelectMenu( FN, Val )~~</tt> | <tt>SeInputRadio</tt> is not a menu-type.     |
+| <tt>[[TypeKey( FN, Val )]]</tt>    | <tt>SeInputRadio</tt> toggle Selction with blank |
 
 ## Window Specific Keywords
 | KeyWord                                  | Note        |
