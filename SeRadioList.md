@@ -1,3 +1,19 @@
+```html
+<fieldset title="fieldset-title">
+  <legend>Pay with:</legend>
+  <input type="radio" id='id_mastercard' name="PayMethode" value="Mastercard" title="title-Mastercard">
+  <label for="id_mastercard">Mastercard</label><br/>
+        
+  <input type="radio" id='id_visa' name="PayMethode" value="Visa" title="title-Visa">
+  <label for="id_visa">Visa</label><br/>
+        
+  <input type="radio" id='id_amarican_express' name="PayMethode" value="AmericanExpress" title="titel-American Express">
+  <label for="id_amarican_express">American Express</label>
+</fieldset>
+```
+
+# Frame
+ 
 ```java
 @OKW(FN="Pay Method") // FN of the SeRadioList
 public PayMethod mySeRadioList = this.new PayMethod( "//fieldset[@title='fieldset-title']" );
