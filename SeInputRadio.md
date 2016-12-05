@@ -17,7 +17,9 @@
 * <tt>public class [SeRadioList](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeInputCheckbox.java)</tt>
 
 # See also
-<tt>[[SeRadioList]]</tt>  
+**Important:** The <tt>[[SeRadioList]]</tt> works together with the <tt>SeInputRadio</tt> as child object.
+
+# Frame
 
 ## Application Specific Keywords
 
