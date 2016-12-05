@@ -14,7 +14,7 @@
 
 # Reference
 * [SELFHTML-Wiki input/Radio-Buttons und Checkboxen](https://wiki.selfhtml.org/wiki/HTML/Formulare/input/Radio-Buttons_und_Checkboxen)
-* <tt>public class [SeRadioList](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeInputCheckbox.java)</tt>
+* <tt>public class [SeRadioList](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeInputRadio.java)</tt>
 
 # See also
 **Important:** The <tt>[[SeRadioList]]</tt> works together with the <tt>SeInputRadio</tt> as child object.
