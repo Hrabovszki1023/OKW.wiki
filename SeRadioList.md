@@ -12,7 +12,7 @@
 </fieldset>
 ```
 
-# Frame
+# Frame At A Glance
  
 ```java
 @OKW(FN="Pay Method") // FN of the SeRadioList
