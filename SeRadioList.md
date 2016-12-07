@@ -38,7 +38,7 @@ public class PayMethod extends SeRadioList
 >Several radio buttons form a radio list.
 This requires:
 
-1. A SeRadiol is applied as a staple.
+>1. A SeRadiol is applied as a staple.
 2. the Radiolist provided a technical name (FN).
 3. for each RadioButton to be selected (selectable option of the list) a SeInputField as child object the Radiolist
 4. All radio buttons (SeInputField) have their own functional name. It is important that the functional names of the RadioButtons ("Pay Method.Mastercard") start with the functional name of the RadioList ("Pay Method"). These must be separated by a dot.
