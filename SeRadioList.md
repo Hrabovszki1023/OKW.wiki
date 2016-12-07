@@ -37,7 +37,7 @@ public class PayMethod extends SeRadioList
 ```
 > Mehrerer RadioButtons bilden eine RadioListe. 
 Dazu muss:
-1 . eine SeRadiolist als Klammer angelegt werden. 
-2. die Radiolist einen Fachlichen Name (FN) erhelten. 
-3. je auszuwählender RadioButton (wählbare Option der Liste) ein SeInputField als Kindobjekt der Radiolist angelegt werden
-4. Alle RadioButtons (SeInputField) erhalten einen eigenen funktionalen Namen. Dabei ist es wichtig, dass die funktionalen Namen der RadioButtons ("Pay Method.Mastercard") mit dem funktionalen Namen der RadioList ("Pay Method") beginnen. Diese müssen durch einen Punkt getrennt werden.
+1. eine SeRadiolist als Klammer angelegt werden. 
+1. die Radiolist einen Fachlichen Name (FN) erhelten. 
+1. je auszuwählender RadioButton (wählbare Option der Liste) ein SeInputField als Kindobjekt der Radiolist angelegt werden
+1. Alle RadioButtons (SeInputField) erhalten einen eigenen funktionalen Namen. Dabei ist es wichtig, dass die funktionalen Namen der RadioButtons ("Pay Method.Mastercard") mit dem funktionalen Namen der RadioList ("Pay Method") beginnen. Diese müssen durch einen Punkt getrennt werden.
