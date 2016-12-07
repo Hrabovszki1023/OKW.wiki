@@ -37,6 +37,7 @@ public class PayMethod extends SeRadioList
 ```
 Mehrerer RadioButtons bilden eine RadioListe. 
 Dazu muss:
+
 1. eine SeRadiolist als Klammer angelegt werden. 
 1. die Radiolist einen Fachlichen Name (FN) erhelten. 
 1. je auszuwählender RadioButton (wählbare Option der Liste) ein SeInputField als Kindobjekt der Radiolist angelegt werden
