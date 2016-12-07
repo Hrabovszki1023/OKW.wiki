@@ -35,7 +35,7 @@ public class PayMethod extends SeRadioList
     public SeInputRadio myMastercard      = new SeInputRadio( "%1$s//input[@id='id_mastercard']", this.getLOCATOR() );
 };
 ```
-> Mehrerer RadioButtons bilden eine RadioListe. 
+Mehrerer RadioButtons bilden eine RadioListe. 
 Dazu muss:
 1. eine SeRadiolist als Klammer angelegt werden. 
 1. die Radiolist einen Fachlichen Name (FN) erhelten. 
