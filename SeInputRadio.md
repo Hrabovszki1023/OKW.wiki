@@ -59,7 +59,8 @@ Group of keywords using the same GUI-Adapter Methods get*() <br/>
 (e.g.: `VerifyExists( FN, ExpVal)`, `MemorizeExists( FN, MemKey)`,`LogExists( FN )` -> `getExists()` )
 
 ### Exists Keywords
->In this case, we are talking about the existence of the whole RadioList and not about a single RadioButton!
+>In this case, we are talking about the existence of a single `SeInputRadio`.
+To verify the existence of complete RadioList please see [[SeRadioList]].
 
 
 | KeyWord                                  | Note        |
