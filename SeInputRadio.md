@@ -20,9 +20,9 @@
 **Important:** The <tt>[[SeRadioList]]</tt> works together with the <tt>SeInputRadio</tt> as child object.
 
 # Frame
-```html
-  <input type="radio" id='id_mastercard' name="PayMethode" value="Mastercard" title="title-Mastercard">
-  <label for="id_mastercard">Mastercard</label><br/>
+```java
+@OKW( FN = "Visa" ) // Set Functionalname of the RadioButton
+public SeInputRadio myVisa = new SeInputRadio( "//input[@id='id_visa']" );
 ```
 
 ## Application Specific Keywords
