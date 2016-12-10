@@ -42,17 +42,17 @@ public SeInputRadio myVisa = new SeInputRadio( "//input[@id='id_visa']" );
 | <tt>[[ClickOn( FN )]]</tt>         |             |
 | <tt>[[DoubleClickOn( FN )]]</tt>   | A <tt>SeInputRadio</tt> is not DoubleClickable. |
 | <tt>[[SetFocus( FN )]]</tt>        | ??                                     |
-| <tt>[[SetValue( FN, Val )]]</tt>   | `EN.SetValue("Pay method", "Visa")`  |
-| <tt>[[Select( FN, Val )]]</tt>     | `EN.Select("Pay method", "Visa")`    |
+| <tt>[[SetValue( FN, Val )]]</tt>   | See SetVaue on [[SeRadioList]]   |
+| <tt>[[Select( FN, Val )]]</tt>     | See Select on [[SeRadioList]]   |
 | <tt>~~SelectMenu( FN )~~</tt>      | <tt>SeInputRadio</tt> is not a menu-type.     |
 | <tt>~~SelectMenu( FN, Val )~~</tt> | <tt>SeInputRadio</tt> is not a menu-type.     |
-| <tt>[[TypeKey( FN, Val )]]</tt>    | <tt>SeInputRadio</tt> toggle Selction with blank |
+| <tt>[[TypeKey( FN, Val )]]</tt>    | <tt>SeInputRadio</tt> toggles the selection with a blank |
 
 ## Window Specific Keywords
 | KeyWord                                  | Note        |
 | -----------------------------------------| :---------- |
-| <tt>~~SelectWindow( FN )~~</tt>          | A RadioList is not a window type |
-| <tt>~~Sequence( FN, SQN, SEQ_ID )~~</tt> | A RadioList is not a window type |
+| <tt>~~SelectWindow( FN )~~</tt>          | <tt>SeInputRadio</tt> is not a window type |
+| <tt>~~Sequence( FN, SQN, SEQ_ID )~~</tt> | <tt>SeInputRadio</tt> is not a window type |
 
 ## Verifying, Memorizing, Logging
 Group of keywords using the same GUI-Adapter Methods get*() <br/>
