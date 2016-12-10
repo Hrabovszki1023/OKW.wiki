@@ -20,7 +20,7 @@
 **Important:** The <tt>[[SeRadioList]]</tt> works together with the <tt>SeInputRadio</tt> as child object.
 
 # Frame
-You can use SeInputRadio as undependent GUI-Object without an `SeRadioList` as Parant object:
+Here we discribe how a SeInputRadio is used as an independent GUI-Object. (Without an `SeRadioList` as parent object)
 
 ```java
 @OKW( FN = "Visa" ) // Set Functionalname of the RadioButton
@@ -32,16 +32,16 @@ public SeInputRadio myVisa = new SeInputRadio( "//input[@id='id_visa']" );
 
 | KeyWord                     | Note        |
 | ----------------------------| :---------- |
-| <tt>~~StartApp( AN )~~</tt> | SeRadionList is not a menu-type. |
-| <tt>~~StopApp( AN )~~</tt>  | |
+| <tt>~~StartApp( AN )~~</tt> | <tt>SeInputRadio</tt> is not a app-type. |
+| <tt>~~StopApp( AN )~~</tt>  | <tt>SeInputRadio</tt> is not a app-type. |
 
 ## User Activities
 
 | KeyWord                            | Note        |
 | -----------------------------------| :---------- |
 | <tt>[[ClickOn( FN )]]</tt>         |             |
-| <tt>[[DoubleClickOn( FN )]]</tt>   | A RadionButton is not DoubleClickable. |
-| <tt>[[SetFocus( FN )]]</tt>        |                                      |
+| <tt>[[DoubleClickOn( FN )]]</tt>   | A <tt>SeInputRadio</tt> is not DoubleClickable. |
+| <tt>[[SetFocus( FN )]]</tt>        | ??                                     |
 | <tt>[[SetValue( FN, Val )]]</tt>   | `EN.SetValue("Pay method", "Visa")`  |
 | <tt>[[Select( FN, Val )]]</tt>     | `EN.Select("Pay method", "Visa")`    |
 | <tt>~~SelectMenu( FN )~~</tt>      | <tt>SeInputRadio</tt> is not a menu-type.     |
