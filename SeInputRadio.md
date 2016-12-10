@@ -20,10 +20,13 @@
 **Important:** The <tt>[[SeRadioList]]</tt> works together with the <tt>SeInputRadio</tt> as child object.
 
 # Frame
+You can use SeInputRadio as undependent GUI-Object without an `SeRadioList` as Parant object:
+
 ```java
 @OKW( FN = "Visa" ) // Set Functionalname of the RadioButton
 public SeInputRadio myVisa = new SeInputRadio( "//input[@id='id_visa']" );
 ```
+
 
 ## Application Specific Keywords
 
