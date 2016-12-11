@@ -86,17 +86,17 @@ To verify the existence of complete RadioList please see [[SeRadioList]].
 | <tt>[[LogIsActive( FN )]]</tt>            |  |
 
 ### Caption Keywords
-> The Caption of a SeRadioList-Class is the TextContent of the `<legend>`-tag within the `<fieldset>`-tag.<br/>
-The visible text just right or left from the RadioButton is the Label of a `<input type="radio">`.
-To verify the the label, use [[VerifyLabel( FN, ExpVal )]] See subsection _Label Keywords_ on this page!
+A Radiobutton has no caption. The Caption-Keyword will cause a OKWFrameObjectMethodNotImplemented exception.
+
+>To verify the label (=text left or right to a Radiobutton), use [[VerifyLabel( FN, ExpVal )]] See subsection _Label Keywords_ on this page!
 
 | KeyWord                                      | Note        |
 | ---------------------------------------------| :---------- |
-| <tt>VerifyCaption( FN, ExpVal )</tt>     | `EN.VerifyCaption("Pay method", "Pay with:")` |
-| <tt>VerifyCaptionWCM( FN, ExpVal )</tt>  | `EN.VerifyCaptionWCM("Pay method", "Pay with?")` |
-| <tt>VerifyCaptionREGX( FN, ExpVal )</tt> | `EN.VerifyCaptionREGX("Pay method", "Pay with.")` |
-| <tt>MemorizeCaption( FN, ExpVal )</tt>   |  |
-| <tt>LogCaption( FN, ExpVal )</tt>        |  |
+| <tt>VerifyCaption( FN, ExpVal )</tt>     | -> `OKWFrameObjectMethodNotImplemented` |
+| <tt>VerifyCaptionWCM( FN, ExpVal )</tt>  | -> `OKWFrameObjectMethodNotImplemented` |
+| <tt>VerifyCaptionREGX( FN, ExpVal )</tt> | -> `OKWFrameObjectMethodNotImplemented` |
+| <tt>MemorizeCaption( FN, ExpVal )</tt>   | -> `OKWFrameObjectMethodNotImplemented` |
+| <tt>LogCaption( FN, ExpVal )</tt>        | -> `OKWFrameObjectMethodNotImplemented` |
 
 ### Label Keywords
 The the _Label_ of a Radiobutton is the visible text within a `<label>`-Tags (`Mastercard` in the example below) which is bounded (see: `for="id_mastercard"` below) to the Radiobutton.
