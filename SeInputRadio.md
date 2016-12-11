@@ -99,9 +99,14 @@ To verify the the label, use [[VerifyLabel( FN, ExpVal )]] See subsection _Label
 | <tt>LogCaption( FN, ExpVal )</tt>        |  |
 
 ### Label Keywords
-The Label of a RadioList is the visible text within a `<label>`-Tags which is bounded with the RadioButtons.
+The the _Label_ of a Radiobutton is the visible text within a `<label>`-Tags (`Mastercard` in the example below) which is bounded (see: `for="id_mastercard"` below) to the Radiobutton.
 
->Note: OKW reads the text enclosed in the tag `<label>`. <br/>Otherwise the value of label is `${EMPTY}`!
+```html
+<input type="radio" id='id_mastercard' name="PayMethode" value="Mastercard" title="title-Mastercard">
+<label for="id_mastercard">Mastercard</label><br/>
+```
+
+Note: OKW reads the text enclosed in the tag `<label>`. <br/>Otherwise the value of label is `${EMPTY}`!
 
 >A radio list consists of at least two buttons. The labels of the individual buttons are expected as a list:
 '''
