@@ -17,7 +17,7 @@
 * <tt>public class [SeRadioList](https://github.com/Hrabovszki1023/OKW/blob/master/se/src/main/java/okw/gui/adapter/selenium/SeInputRadio.java)</tt>
 
 # See also
-**Important:** The <tt>[[SeRadioList]]</tt> works together with the <tt>SeInputRadio</tt> as child object.
+**Important:** <tt>[[SeRadioList]]</tt> works together with <tt>[[SeInputRadio]]</tt> as child object.
 
 # Frame
 Here we discribe how a SeInputRadio is used as an independent GUI-Object. (Without an `SeRadioList` as parent object)
