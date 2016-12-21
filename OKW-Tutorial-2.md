@@ -2,7 +2,7 @@
  
 1. Junit Test-Class anlegen. + Testcase-methode anlegen.
 2. Testfall am Beispiel Taschenrechner-Addition "1 + 1 = 2" in Schlüsselwort-Notation aufschreiben.
-´´´java
+```java
    EN.TestcaseBegin( "Addition" );
    EN.StartApp( "Firefox" );
    EN.TypeKey( "URL", "http://Taschenrechner" );
@@ -14,7 +14,7 @@
    EN.ClickOn( "=" );
  
    EN VerifyValue( "Display", "2" )
-´´´
+```
 3. Testfall funktioniert nicht da die Objekt-Erkennung fehlt -> Frame erstellen:
    Testclasse im Package okw.frame anlegen.
  
