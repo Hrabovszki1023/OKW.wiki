@@ -1,5 +1,3 @@
-# Drehbuch
-
 # OpenKeyWord Testprojekt mit Maven anlegen: "Hello Test" - Teil 1
  
 ## Vorraussetzung:
