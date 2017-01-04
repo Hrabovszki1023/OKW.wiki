@@ -2,21 +2,31 @@
  
 ## Vorraussetzung:
 
-1. Maven (M2) ist auf dem Rechner installiert
-2. Eclipse ist installiert.
+1. Java 1.8 ist auf der Maschine installiert.
+2. Maven (M2) ist auf dem Rechner installiert.
+3. Eclipse ist installiert.
  
-> In der Beschreibung Referenz auf andere Youtube Videos verweisen die zeigen,
-wie Maven und/für Eclipse installiert wird.
+> In der Beschreibung Referenz auf andere Youtube Videos verweisen, die zeigen,
+wie Maven und/oder/für Eclipse installiert wird.
  
-Unter den gegeben Voraussetzungen:
+## Projekt um OKW erweitern:
  
 1. Ein neues Maven Projekt anlegen.
+```java
+ StartApp("Eclipse");
+ SelectWindow("Eclipse")
+ SelectMenu("File->New->Project...");
+
+ SelectWindow("New Project");
+ Select( "Project Type", "Maven/Maven Project");
+ ClickOn( "Next");
+´´´
 2. Die entstandene pom.xml-Datei anpassen:
-   2.1 Java version im Mavencompilerplugin Prügfenund ggf einstellen.
-   2.2 OKW dependancy eingeben
-    Anmerkung: nur "selenium" einbinden rest wird automatisch eingebunden.
-   2.3 JUnit dependancy eingeben.
+2.1 Java Version im Maven compiler plugin Prüfen und ggf. einstellen.
+2.2 OKW dependency eingeben
+> Anmerkung: nur "selenium" einbinden rest wird automatisch eingebunden.
+2.3 JUnit dependency eingeben.
 3. Update Projekt
-4. Maven Dependeci zeigen: Benütigte Bibliotheken sind automatisch von Maven geladen worden.
+4. Maven Dependency zeigen: Benötigte Bibliotheken sind automatisch von Maven geladen worden.
  
 > Projekt ist für die Erstellung von OKW-Testfälle vorbereitet.
