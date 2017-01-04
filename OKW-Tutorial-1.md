@@ -20,7 +20,7 @@ wie Maven und/oder/für Eclipse installiert wird.
  SelectWindow("New Project");
  Select( "Project Type", "Maven/Maven Project");
  ClickOn( "Next");
-´´´
+```
 2. Die entstandene pom.xml-Datei anpassen:
 2.1 Java Version im Maven compiler plugin Prüfen und ggf. einstellen.
 2.2 OKW dependency eingeben
