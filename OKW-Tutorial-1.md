@@ -38,6 +38,20 @@ wie Maven und/oder/für Eclipse installiert wird.
 
 2. Die entstandene pom.xml-Datei anpassen:
 2.1 Java Version im Maven compiler plugin Prüfen und ggf. einstellen.
+```xml
+	<build>
+		<plugins>  
+  			<plugin>
+				<artifactId>maven-compiler-plugin</artifactId>
+				<version>3.2</version>
+				<configuration>
+					<source>1.8</source>
+					<target>1.8</target>
+				</configuration>
+			</plugin>
+		</plugins>
+	</build>
+```
 2.2 OKW dependency eingeben
 > Anmerkung: nur "selenium" einbinden rest wird automatisch eingebunden.
 2.3 JUnit dependency eingeben.
