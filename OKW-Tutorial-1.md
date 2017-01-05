@@ -54,7 +54,21 @@ wie Maven und/oder/für Eclipse installiert wird.
 ```
 2.2 OKW dependency eingeben
 > Anmerkung: nur "selenium" einbinden rest wird automatisch eingebunden.
-2.3 JUnit dependency eingeben.
+```xml
+  	<dependency>
+  		<groupId>de.openkeyword</groupId>
+  		<artifactId>se</artifactId>
+  		<version>0.0.16</version>
+  	</dependency>
+```
+2.3 JUnit dependency eingeben. Folgende Werte auf dem Tab Dependencies im pom-Editor eingeben:
+```xml		<dependency>
+			<groupId>junit</groupId>
+			<artifactId>junit</artifactId>
+			<version>4.12</version>
+			<scope>test</scope>
+		</dependency>
+```
 3. Update Projekt
 4. Maven Dependency zeigen: Benötigte Bibliotheken sind automatisch von Maven geladen worden.
  
