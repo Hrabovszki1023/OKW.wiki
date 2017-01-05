@@ -9,8 +9,8 @@
 > In der Beschreibung Referenz auf andere Youtube Videos verweisen, die zeigen,
 wie Maven und/oder/für Eclipse installiert wird.
  
-## Projekt um OKW erweitern:
- 
+## Reines OKW Testprojekt anlegen
+
 1. Ein neues Maven Projekt anlegen.
 ```java
  StartApp("Eclipse");
@@ -20,7 +20,22 @@ wie Maven und/oder/für Eclipse installiert wird.
  SelectWindow("New Project");
  Select( "Project Type", "Maven/Maven Project");
  ClickOn( "Next");
+
+ Select("Create a Simple Project", "CHECKED");
+ Select("Use default" Workspace set, "CHECKED");
+ ClickOn( "Next");
+
+ SetValue("Group Id", "org.example");
+ SetValue("Artifact Id", "Demo1");
+ SetValue("Version", "${IGNORE}")
+
+ // optional
+ SetValue("Name", "Add here Artifact Name");
+ SetValue("Description", "Add here your Artifact Description");
+
+ ClickOn( "Next"); 
 ```
+
 2. Die entstandene pom.xml-Datei anpassen:
 2.1 Java Version im Maven compiler plugin Prüfen und ggf. einstellen.
 2.2 OKW dependency eingeben
