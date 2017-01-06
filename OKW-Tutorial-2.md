@@ -1,10 +1,8 @@
-# Einen Testfall mit OKW erstellen: "Hello Test" - Teil 2
+# Einen Testfall mit OKW in JUnit erstellen: "Hello Test" - Teil 2
  
 1. JUnit TestKlass anlegen. + Testcase-methode anlegen.
 ```java
-import org.junit.After;
 import org.junit.AfterClass;
-import org.junit.Before;
 import org.junit.BeforeClass;
 import org.junit.Rule;
 import org.junit.Test;
@@ -38,16 +36,6 @@ public class LoginTest{
 	public static void tearDownAfterClass() throws Exception
 	{
 		myLog2html.Result2HTML("target/LoginTest.html");
-	}
-
-	@Before
-	public void setUp() throws Exception
-	{
-	}
-
-	@After
-	public void tearDown() throws Exception
-	{
 	}
 
 	@Test
