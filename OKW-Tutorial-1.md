@@ -38,11 +38,12 @@ wie Maven und/oder/für Eclipse installiert wird.
  ClickOn( "Next"); 
 ```
 
-2. Die entstandene pom.xml-Datei anpassen. Dazu im Project Explorer die `pom.xml` öffnen:
+2. Die entstandene pom.xml-Datei anpassen. Dazu im `Project Explorer` die `pom.xml` öffnen:
 ```java
-	EN.DoubleClick("Project Explorer", "OKW_Tutorial/pom.xml)
+	DoubleClickOn("Project Explorer", "OKW_Tutorial/pom.xml)
 ```
-2.1 Die Java Version im ```maven-compiler-plugin``` Prüfen und ggf. einstellen. Wir benötigen Java 1.8. wegen der Selenium 3 Driver.
+2.1 Die Java Version im ```maven-compiler-plugin``` Prüfen und ggf. einstellen. - Wir benötigen Java 1.8.
+Im pom-Editor unten den Reiter `pom.xml` auswählen. Wenn das Projekt frisch angelegt wurde, dann sollte der folgende Abschnitt nach `project/description>` eingefügt werden. (einfach kopieren und unter `<description>` einfügen)
 ```xml
 <build>
 	<plugins>
