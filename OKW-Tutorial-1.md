@@ -1,4 +1,4 @@
-# OpenKeyWord Testprojekt mit Maven anlegen: "Hello Test" - Teil 1
+# OpenKeyWord `OKW_Tutorial`-Project mit Maven anlegen: "Hello Test" - Teil 1
  
 ## Vorraussetzung:
 
@@ -27,9 +27,9 @@ wie Maven und/oder/für Eclipse installiert wird.
  Select("Use default" Workspace set, "CHECKED");
  ClickOn( "Next");
 
- SetValue("Group Id", "org.example");
- SetValue("Artifact Id", "Demo1");
- SetValue("Version", "${IGNORE}")
+ SetValue("Group Id", "de.openkeyword");
+ SetValue("Artifact Id", "OKW_Tutorial");
+ SetValue("Version", "${IGNORE}") // => den "*Snapshot"-wert übernehmen
 
  // optional
  SetValue("Name", "Add here Artifact Name");
@@ -38,21 +38,24 @@ wie Maven und/oder/für Eclipse installiert wird.
  ClickOn( "Next"); 
 ```
 
-2. Die entstandene pom.xml-Datei anpassen:
-2.1 Java Version im Maven compiler plugin Prüfen und ggf. einstellen.
+2. Die entstandene pom.xml-Datei anpassen. Dazu im Project Explorer die `pom.xml` öffnen:
+```java
+	EN.DoubleClick("Project Explorer", "OKW_Tutorial/pom.xml)
+```
+2.1 Die Java Version im ```maven-compiler-plugin``` Prüfen und ggf. einstellen. Wir benötigen Java 1.8. wegen der Selenium 3 Driver.
 ```xml
-	<build>
-		<plugins>  
-  			<plugin>
-				<artifactId>maven-compiler-plugin</artifactId>
-				<version>3.2</version>
-				<configuration>
-					<source>1.8</source>
-					<target>1.8</target>
-				</configuration>
-			</plugin>
-		</plugins>
-	</build>
+<build>
+	<plugins>
+		<plugin>
+			<artifactId>maven-compiler-plugin</artifactId>
+			<version>3.2</version>
+			<configuration>
+				<source>1.8</source>
+				<target>1.8</target>
+			</configuration>
+		</plugin>
+	</plugins>
+</build>
 ```
 2.2 OKW dependency eingeben
 > Anmerkung: nur "selenium" einbinden rest wird automatisch eingebunden.
