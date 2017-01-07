@@ -72,28 +72,31 @@ SetValue( "Group Id", "de.openkeyword" )
 SetValue( "Artifact Id", "se" )
 SetValue( "Version", "0.0.23" )
 
-SetValue( "Classifier", "${IGNORE}" )
-SetValue( "Type", "${IGNORE}" )
-SetValue( "Scope", "${IGNORE}" )
-SetValue( "System Path", "${IGNORE}" )
-SetValue( "Optional", "${IGNORE}" )
+// Alle anderen Werte werden nicht verändert.
+// SetValue( "Classifier", "${IGNORE}" )
+// SetValue( "Type", "${IGNORE}" )
+// SetValue( "Scope", "${IGNORE}" )
+// SetValue( "System Path", "${IGNORE}" )
+// SetValue( "Optional", "${IGNORE}" )
 ```
+> **Anmerkung 1:** `Version` ggf. anpassen.
 
-> **Anmerkung:** Um OKW mit HTML/Selenium zu verwenden muss lediglich `se` eingebunden werden.
-D.h. OKW `core` wird automatisch durch maven mit eingebunden.
+> **Anmerkung 2:** Um OKW mit HTML/Selenium zu verwenden muss lediglich `se` eingebunden werden.
+D.h. OKW `core` wird automatisch durch Maven miteingebunden.
 
+Alternativ kann der Folgende block im Reiter `pom.xml` unter `dependencies` eingefügt werden:
 ```xml
 	<dependency>
 		<groupId>de.openkeyword</groupId>
 		<artifactId>se</artifactId>
-		<version>0.0.16</version>
+		<version>0.0.23</version>
 	</dependency>
 ```
 
 eingeben.
 
 #### JUnit 
-Junit wird wie OKW `se` eingebunden: Dazu müssen folgende Werte auf dem Tab Dependencies im pom-Editor eingeben:
+JUnit wird wie OKW `se` eingebunden: Dazu müssen folgende Werte auf dem Tab Dependencies im pom-Editor eingeben:
 Wie bei OKW ggf. die Versions Nummer aktualisieren:
 
 ```xml
@@ -104,7 +107,10 @@ Wie bei OKW ggf. die Versions Nummer aktualisieren:
 		<scope>test</scope>
 	</dependency>
 ```
-5 Update Projekt
-6 Maven Dependency zeigen: Benötigte Bibliotheken sind automatisch von Maven geladen worden.
+### Update Projekt
+```java
+SelectContextMenu( "Project Explorer", "OKW_Tutorial", "Maven->Update Project..." )
+```
+> @momobee Maven Dependency zeigen: Benötigte Bibliotheken sind automatisch von Maven geladen worden.
  
 > Projekt ist für die Erstellung von OKW-Testfälle vorbereitet.
