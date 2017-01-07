@@ -7,13 +7,13 @@
 3. Eclipse ist installiert.
 
 > **Tip:** Das Eclipse Paket "Neon.2 Eclipse IDE for Java Developers" enthält bereits alle benötigten Plugin´s wie Maven und einen Git-client. Dieses Paket kann von https://eclipse.org/downloads/eclipse-packages/ geladen werden.
- 
-> In der Beschreibung Referenz auf andere Youtube Videos verweisen, die zeigen,
+
+> **momobee:** Idee in der Beschreibung eventuell Referenz auf andere Youtube Videos verweisen, die zeigen,
 wie Maven und/oder/für Eclipse installiert wird.
  
 ## Reines OKW Testprojekt anlegen
 
-1. Ein neues Maven Projekt anlegen.
+### Ein neues Maven Projekt anlegen.
 ```java
  StartApp("Eclipse");
  SelectWindow("Eclipse")
@@ -38,11 +38,15 @@ wie Maven und/oder/für Eclipse installiert wird.
  ClickOn( "Next"); 
 ```
 
-2. Die entstandene pom.xml-Datei anpassen. Dazu im `Project Explorer` die `pom.xml` öffnen:
+### Die entstandene pom.xml-Datei anpassen.
+
+Dazu im `Project Explorer` die `pom.xml` öffnen:
 ```java
 	DoubleClickOn("Project Explorer", "OKW_Tutorial/pom.xml)
 ```
-2.1 Die Java Version im ```maven-compiler-plugin``` Prüfen und ggf. einstellen. - Wir benötigen Java 1.8.
+
+#### Java 8 einstellen
+Die Java Version im ```maven-compiler-plugin``` Prüfen und ggf. einstellen. - Wir benötigen Java 1.8.
 Im pom-Editor unten den Reiter `pom.xml` auswählen. Wenn das Projekt frisch angelegt wurde, dann sollte der folgende Abschnitt nach `project/description>` eingefügt werden. (einfach kopieren und unter `<description>` einfügen)
 ```xml
 <build>
@@ -58,25 +62,34 @@ Im pom-Editor unten den Reiter `pom.xml` auswählen. Wenn das Projekt frisch ang
 	</plugins>
 </build>
 ```
-2.2 OKW dependency eingeben
-> Anmerkung: nur "selenium" einbinden rest wird automatisch eingebunden.
+
+#### OKW dependency eingeben
+Nun im auf der Reiter `Dependencies` gehen und dort
+
+> **Anmerkung:** Um OKW mit HTML/Selenium zu verwenden muss lediglich `se` eingebunden werden.
+D.h. OKW `core` wird automatisch durch maven mit eingebunden.
+
 ```xml
-  	<dependency>
-  		<groupId>de.openkeyword</groupId>
-  		<artifactId>se</artifactId>
-  		<version>0.0.16</version>
-  	</dependency>
+	<dependency>
+		<groupId>de.openkeyword</groupId>
+		<artifactId>se</artifactId>
+		<version>0.0.16</version>
+	</dependency>
 ```
-2.3 JUnit dependency eingeben. Folgende Werte auf dem Tab Dependencies im pom-Editor eingeben:
+
+#### JUnit 
+Junit wird wie OKW `se` eingebunden: Dazu müssen folgende Werte auf dem Tab Dependencies im pom-Editor eingeben:
+Wie bei OKW ggf. die Versions Nummer aktualisieren:
+
 ```xml
-<dependency>
-	<groupId>junit</groupId>
-	<artifactId>junit</artifactId>
-	<version>4.12</version>
-	<scope>test</scope>
-</dependency>
+	<dependency>
+		<groupId>junit</groupId>
+		<artifactId>junit</artifactId>
+		<version>4.12</version>
+		<scope>test</scope>
+	</dependency>
 ```
-3. Update Projekt
-4. Maven Dependency zeigen: Benötigte Bibliotheken sind automatisch von Maven geladen worden.
+5 Update Projekt
+6 Maven Dependency zeigen: Benötigte Bibliotheken sind automatisch von Maven geladen worden.
  
 > Projekt ist für die Erstellung von OKW-Testfälle vorbereitet.
