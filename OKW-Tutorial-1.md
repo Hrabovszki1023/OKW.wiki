@@ -64,7 +64,20 @@ Im pom-Editor unten den Reiter `pom.xml` auswählen. Wenn das Projekt frisch ang
 ```
 
 #### OKW dependency eingeben
-Nun im auf der Reiter `Dependencies` gehen und dort
+Nun auf den Reiter `Dependencies` gehen und dort
+
+```java
+SelectWindow("Dependency Properties")
+SetValue( "Group Id", "de.openkeyword" )
+SetValue( "Artifact Id", "se" )
+SetValue( "Version", "0.0.23" )
+
+SetValue( "Classifier", "${IGNORE}" )
+SetValue( "Type", "${IGNORE}" )
+SetValue( "Scope", "${IGNORE}" )
+SetValue( "System Path", "${IGNORE}" )
+SetValue( "Optional", "${IGNORE}" )
+```
 
 > **Anmerkung:** Um OKW mit HTML/Selenium zu verwenden muss lediglich `se` eingebunden werden.
 D.h. OKW `core` wird automatisch durch maven mit eingebunden.
@@ -76,6 +89,8 @@ D.h. OKW `core` wird automatisch durch maven mit eingebunden.
 		<version>0.0.16</version>
 	</dependency>
 ```
+
+eingeben.
 
 #### JUnit 
 Junit wird wie OKW `se` eingebunden: Dazu müssen folgende Werte auf dem Tab Dependencies im pom-Editor eingeben:
