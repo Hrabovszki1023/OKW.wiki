@@ -35,7 +35,7 @@ wie Maven und/oder/für Eclipse installiert wird.
  SetValue("Name", "Add here Artifact Name");
  SetValue("Description", "Add here your Artifact Description");
 
- ClickOn( "Next"); 
+ ClickOn( "Finish"); 
 ```
 
 ### Die entstandene pom.xml-Datei anpassen.
