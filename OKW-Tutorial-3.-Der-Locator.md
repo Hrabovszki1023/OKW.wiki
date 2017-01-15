@@ -19,7 +19,7 @@ meist nicht mit einfach zu definierenden `id`'s abgetan werden kann. - In vielen
 **Wie das funktioniert ist Gegenstand dieses und der der folgenden Tutorials.** 
 
 > Die 'okw.gui.OKWLocator' Klasse ist für die Verkettung von 'String'-Werten entworfen worden.
-D.h. sie nicht ausschliesslich für _XPATH_ für Entworfen worden.   
+D.h. sie **nicht** ausschliesslich nur für _XPATH_ geeignet, sonder sie kann für _beliebig andere Locatoren, die auf String-Werten basieren_ verwendet werden.   
 
 ## Definition eines _einfachen_ Locators
 Der Locator für ein GUI-Objekt wird jeweils im Frame (für Fortgeschrittene: und im GUI-Container) eines GUI-Objektes definiert.
