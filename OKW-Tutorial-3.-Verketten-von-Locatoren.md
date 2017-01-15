@@ -29,8 +29,9 @@ Die Methode `getLOCATOR()` holt die Referenz auf den Locator werden.
 
 >**Hinweis:** Jede GUI-Adapter Klasse im paket "se" besitzt intern ein Field vom type OKWLocator!
 
-### Die Methoden 'getLOCATOR()' und 'getLocator()'
-Die Methode 'getLOCATOR()' holt die _Referenz_ auf dieses Field.
+### Die Methoden `getLOCATOR()` und `getLocator()`
+Wie schon erwähnt, die Methode `getLOCATOR()` holt die _Referenz_ auf dieses Field.
+
 Daneben existiert die Methode 'getLocator()' (man beachte die GROSS und klein Schreibung!), die den vollständig rekursiv aufgelösten aktuellen Locator Wert zurückgibt.
 
 get
