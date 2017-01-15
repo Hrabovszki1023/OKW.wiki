@@ -9,7 +9,7 @@ Nun könnte ohne Verkettung jedes Kind-Objekt einfach die Erkennungseigenschaft 
 Eine Lösung ist die Verkettung, wie hierin diesem Tutorial gezeigt wird.
 
 ## Verkettung von Fenster-Locator und Kind-Objekt Locator
-Wie nehmen das bekannt Beispiel aus dem Tutorial 3 [`Locatoren´]() 
+Wie nehmen das Beispiel aus dem Tutorial 3 [`Locatoren´]() 
 
 Wir lassen den Locator des Fenster Objektes (`wp_login`) unverändert.
 Dieser ist im Konstruktor des Klasse definiert:
@@ -24,7 +24,8 @@ public wp_login()
 der Entscheidende Term ist `super("//body/div[@id='login']/..");`. Hiermit wird in der _XPATH_ Wert
 `"//body/div[@id='login']/.."` im LOCATOR-Feld des Fenster abegelgt.
 
-Mit `this.getLOCATOR` kann die Referenz auf denLocator geholt werden.
+
+Mit `this.getLOCATOR()` kann die Referenz auf denLocator geholt werden.
 
 >
 
