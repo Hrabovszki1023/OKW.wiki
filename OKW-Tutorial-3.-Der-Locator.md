@@ -11,13 +11,13 @@ Der Locator für die OKW Se-Klassen wird als _XPATH_ angegeben.
 In OKW existiert eine eigenen Klasse, die Klasse 'okw.gui.OKWLocator' für die Definition von Locatoren.
 Die Locatoren können hierarchisch über GUI-Adapter hinweg miteinander verkettet werden. Dabei definieren die GUI-Adapter jeweils nur ihren Teil eines Loacator
 
-**Wie da funktioniert ist Gegenstand des dieses under der folgenden Tutorials.** 
+**Wie da funktioniert ist Gegenstand dieses und der der folgenden Tutorials.** 
 
 > Die 'okw.gui.OKWLocator' Klasse ist für die Verkettung von 'String'-Werten entworfen worden.
 D.h. sie nicht ausschliesslich für _XPATH_ für Entworfen worden.   
 
 
-## Definition des Locators
+## Definition eines _einfachen_ Locators
 Der Locator für ein GUI-Objekt wird jeweils im Frame (für Fortgeschrittene: und im GUI-Container) eines GUI-Objektes definiert.
 
 Der Locator wird im Konstruktor eines GUI-Adapters als Parameter festgelegt.
@@ -25,9 +25,21 @@ Der Locator wird im Konstruktor eines GUI-Adapters als Parameter festgelegt.
 **Beispiel:**
 ```java
 @OKW (FN="Username") // FN des GUI-Objektes
-public SeInputText Username = new SeInputText("//*[@id='user_login']" );
+public SeInputText Username = new SeInputText( "//*[@id='user_login']" );
+```
+
+Entscheidend ist in diesem Beispiel der Ausdruck '"//*[@id='user_login']"'.
+
+Das ist der einfachste falle eines Locators. Das Feld 'User' wird anhand des Attributes 'id' eindeutig erkannt.
+
+Hinweis: Die _XPATH_ Angaben erläutern wir hier nicht, weil das für die OKWLocator-Klasse nicht relevant ist. Wichtig ist lediglich, dass das Feld _User_ mit der _XPATH_-Angaben eindeutig erkannt wird.
+
+Das ganze Frame für _WP-Login_ (Wordpress-Login) sieht wie folg aus:
+
+```java
+@OKW (FN="Username") // FN des GUI-Objektes
+public SeInputText Username = new SeInputText( "//*[@id='user_login']" );
 ```
 
 
-
-
+ 
