@@ -24,12 +24,12 @@ D.h. sie **nicht** ausschliesslich nur f체r _XPATH_ geeignet, sonder sie kann f�
 ## Definition eines _einfachen_ Locators
 Der Locator f체r ein GUI-Objekt wird jeweils im Frame (f체r Fortgeschrittene: und im GUI-Container) eines GUI-Objektes definiert.
 
-Wir fangen mit dem einfachten fall an. Als Beispiel verwenden wir das Login Fenster von Word-Press.
-In diesem speziellen Fall haben wir Gl체ck (Puhh!) und die elemente besitzen eine Eindeutige `id` als Attribute.
+Wir fangen mit dem einfachsten Fall an. Als Beispiel verwenden wir das Login Fenster von Word-Press.
+In diesem speziellen Fall haben die Elemente jeweils eine Eindeutige `id` als Attribute.
 
-D.h. wir finden _jedes_ GUI-Object nach dem Prinzip: "Suche das Element mit der 'id', die einen bestimmten Wert" hat.
+D.h. wir finden _jedes_ GUI-Object im WP-Login nach dem Prinzip: "Suche das Element mit der 'id', die einen bestimmten Wert" hat.
 
-**Wichtig:** Dieser Wert ist 체ber alle Releases = const.
+>**Hinweis:** Wichtig:** Dieser Wert ist 체ber alle Releases = const.
 
 ###Konkretes Beispiel `Username`
 
