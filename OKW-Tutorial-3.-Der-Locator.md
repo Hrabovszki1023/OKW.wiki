@@ -8,7 +8,7 @@ Der Locator für die OKW Se-Klassen wird als _XPATH_ angegeben.
 2. Der Locator eines GUI-Objektes wird genau an einer Stelle in einem Frame definiert und gepflegt. - **DRY-Prinzip**
 
 ## Die Klasse 'OKWLocator'
-In OKW existiert eine eigenen Klasse, die Klasse 'okw.gui.OKWLocator' für die Definition von Locatoren.
+In OKW existiert eine eigenen Klasse, die Klasse `okw.gui.OKWLocator` für die Definition von Locatoren.
 Die Locatoren können hierarchisch über GUI-Adapter hinweg miteinander verkettet werden. Dabei definieren die GUI-Adapter jeweils nur ihren Teil eines Loacator
 
 **Wie da funktioniert ist Gegenstand dieses und der der folgenden Tutorials.** 
