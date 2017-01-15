@@ -18,7 +18,6 @@ meist nicht mit einfach zu definierenden `id`'s abgetan werden kann. - In vielen
 
 **Wie das funktioniert ist Gegenstand dieses und der der folgenden Tutorials.** 
 
-
 > Die 'okw.gui.OKWLocator' Klasse ist für die Verkettung von 'String'-Werten entworfen worden.
 D.h. sie nicht ausschliesslich für _XPATH_ für Entworfen worden.   
 
@@ -51,8 +50,41 @@ Hinweis: Die _XPATH_ Angaben erläutern wir hier nicht, weil das für die OKWLoc
 Das ganze Frame für _WP-Login_ (Wordpress-Login) sieht wie folg aus:
 
 ```java
-@OKW (FN="Username") // FN des GUI-Objektes
-public SeInputText Username = new SeInputText( "//*[@id='user_login']" );
+package okw.gui.frames;
+
+import okw.OKW;
+import okw.gui.adapter.selenium.*;
+
+@OKW(FN="WP-Login")
+public class wp_login extends SeBrowserChild
+{
+
+    @OKW (FN="Username")
+    public SeInputText Username = new SeInputText("%1$s//*[@id='user_login']", this.getLOCATOR() );
+    
+    @OKW (FN="Password")
+    public SeInputText Password = new SeInputText("%1$s//*[@id='user_pass']", this.getLOCATOR() );
+    
+    @OKW (FN="Remember Me")
+    public SeInputCheckbox Remember_Me = new SeInputCheckbox("%1$s//*[@id='rememberme']", this.getLOCATOR() );;
+
+	@OKW( FN = "Log In")
+	public SeInputButton Log_In = new SeInputButton( "%1$s//*[@id='wp-submit']", this.getLOCATOR() );;
+
+    @OKW( FN = "Lost your password")
+    public SeLink LostPasswd = new SeLink( "%1$s//p[@id='nav']/a", this.getLOCATOR() );
+
+    @OKW( FN = "Back")
+    public SeLink Back = new SeLink( "%1$s//p[@id='backoblog']/a", this.getLOCATOR() );
+	
+    @OKW( FN = "Login Error")
+    public SeAnyWin LogError = new SeAnyWin( "%1$s//div[@id='login_error']", this.getLOCATOR() );
+
+    public wp_login()
+    {
+    	super("//body/div[@id='login']/..");
+    }
+}
 ```
 
 
