@@ -41,7 +41,7 @@ Der Locator wird im Konstruktor eines GUI-Adapters als Parameter wie folgt festg
 public SeInputText Username = new SeInputText( "//*[@id='user_login']" );
 ```
 
-Entscheidend ist in diesem Beispiel der Ausdruck '"//*[@id='user_login']"'.
+Entscheidend ist in diesem Beispiel der Ausdruck `"//*[@id='user_login']"`.
 
 Das ist der einfachste falle eines Locators. Das Feld 'User' wird anhand des Attributes 'id' eindeutig erkannt.
 
