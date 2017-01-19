@@ -36,9 +36,11 @@ EN.SetValue("tearAfter", "UNCHEKED");
 
 Die beiden Schlüsselwörter bedeuten:
 
-* `EN.BeginTest( "Hello Test" );` - Initialisiert OKW: Wenn mehrere Testfälle hintereinander ausgeführt werden und einer der Testfälle schlägt fehl (z.B. wegen einer Abweichung oder Exception), dann wird mit BeginTest OKW wieder in den Initialzustand versetzt. 
+* `EN.BeginTest( "Hello Test" );` - Initialisiert OKW: Wenn mehrere Testfälle hintereinander ausgeführt werden und einer der Testfälle schlägt fehl (z.B. wegen einer Abweichung oder Exception), dann wird mit BeginTest OKW wieder in den Initialzustand versetzt. Technisch wechselt ggf. OKW vom Zustand NOK nach OK.  
  
-* `EN.EndTest();` - Löst aufräumaktionen aus, sofern 
+* `EN.EndTest();` - Löst Aufräum-Aktionen aus, sofern diese definiert worden sind und es wird dem Logging mit geteilt das nun der Testfall beendet ist.
+
+> Das Verschachteln von BeginTest/EndTest ist nicht erlaubt.
 
 
 Alles zusammen sollte etwa so aussehen:
@@ -59,6 +61,7 @@ public class Hello_OKW{
     }
 }
 ```
+
 Damit ist schon ein minimal JUnit-Rahmen für die Erstellung und Ausführung von Testfällen mit OKW fertig.
 
 ### 3. Testfall `tcHello_OKW` ausführen
@@ -70,6 +73,8 @@ EN.SelectMenu("Run->Run As->JUnit Test");
 ```
 
 ## Result
+Das Ergebniss ist etwas länger, so wird eine Liste der gefundenen Frames ausgegeben, aber die ent scheidende Ausgabe ist am ende zu finden:
+
 
 ```
 -------------------------------------------------------------------------
@@ -79,7 +84,9 @@ Testcase: "Hello Test"
 -------------------------------------------------------------------------
 ```
 
+Damit haben wir den ersten OKW Testfall erstellt.
 
+Im nächsten Tutorial werden wir einen einfachen aber längeren Testfall in OKW Schlüsselwort notation erstellen.
 
 2. Testfall am Beispiel Taschenrechner-Addition "1 + 1 = 2" in Schlüsselwort-Notation aufschreiben.
 
