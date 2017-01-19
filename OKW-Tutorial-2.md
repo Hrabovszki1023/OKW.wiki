@@ -24,6 +24,10 @@ EN.SetValue("tearAfter", "UNCHEKED");
 
 ### 2. Eine Testcase-Methode einfügen.
 
+Nachdem Anlegen sollte die erzeugte Klasse bzw. die Datei in Eclipse geöffnet und angezeigt werden.
+
+Als Testfall legen wir `tcHello_OKW()` an.
+
 ```java
     @Test
     public void tcHello_OKW() throws Exception
@@ -42,6 +46,13 @@ Die beiden Schlüsselwörter bedeuten:
 
 > Das Verschachteln von BeginTest/EndTest ist nicht erlaubt.
 
+
+Nun wird der java-compiler `EN` anmeckern, weil wir OKW noch nicht der Klasse "vorgestellt" haben:
+Dazu vor oder nach (wie´s gefällt) `import org.junit.Test;` folgende Zeile einfügen:
+
+```java
+import okw.core.EN;
+```
 
 Alles zusammen sollte etwa so aussehen:
 
