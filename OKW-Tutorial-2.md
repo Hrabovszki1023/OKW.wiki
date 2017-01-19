@@ -2,6 +2,8 @@
  
 ### 1. JUnit TestKlasse anlegen.
 
+Eine JUnit Klasse wird folgender maßen angelegt:
+
 ```java
 EN.SelectWindow("EcLipse");
 EN.SelectMenu("File->New->JUnit Test Case");
@@ -21,6 +23,25 @@ EN.SetValue("tearAfter", "UNCHEKED");
 ```
 
 ### 2. Eine Testcase-Methode einfügen.
+
+```java
+    @Test
+    public void tcHello_OKW() throws Exception
+    {
+        EN.BeginTest( "Hello Test" );
+        // Add test steps here...	
+        EN.EndTest();
+    }
+```
+
+Die beiden Schlüsselwörter bedeuten:
+
+* `EN.BeginTest( "Hello Test" );` - Initialisiert OKW: Wenn mehrere Testfälle hintereinander ausgeführt werden und einer der Testfälle schlägt fehl (z.B. wegen einer Abweichung oder Exception), dann wird mit BeginTest OKW wieder in den Initialzustand versetzt. 
+ 
+* `EN.EndTest();` - Löst aufräumaktionen aus, sofern 
+
+
+Alles zusammen sollte etwa so aussehen:
 
 ```java
 import org.junit.Test;
