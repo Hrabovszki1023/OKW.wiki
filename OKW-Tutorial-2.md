@@ -1,6 +1,6 @@
-# Einen Testfall mit OKW in JUnit erstellen: "Hello Test" - Teil 2
+## Einen Testfall mit OKW in JUnit erstellen: "Hello Test" - Teil 2
  
-1. JUnit TestKlasse anlegen.
+### 1. JUnit TestKlasse anlegen.
 
 ```java
 EN.SelectWindow("EcLipse");
@@ -20,7 +20,7 @@ EN.SetValue("tearDownAfterClass", "UNCHEKED");
 EN.SetValue("tearAfter", "UNCHEKED");
 ```
 
-2. Eine Testcase-Methode einfügen.
+### 2. Eine Testcase-Methode einfügen.
 
 ```java
 import org.junit.Test;
@@ -40,7 +40,7 @@ public class Hello_OKW{
 ```
 Damit ist schon ein minimal JUnit-Rahmen für die Erstellung und Ausführung von Testfällen mit OKW fertig.
 
-## Testfall `tcHello_OKW` ausführen
+### 3. Testfall `tcHello_OKW` ausführen
 
 ```java
 EN.SelectWindow("EcLipse");
