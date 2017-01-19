@@ -1,54 +1,45 @@
 # Einen Testfall mit OKW in JUnit erstellen: "Hello Test" - Teil 2
  
-1. JUnit TestKlass anlegen. + Testcase-methode anlegen.
+1. JUnit TestKlasse anlegen.
+
 ```java
-import org.junit.AfterClass;
-import org.junit.BeforeClass;
-import org.junit.Rule;
+EN.SelectWindow("EcLipse");
+EN.SelectMenu("File->New->JUnit Test Case");
+
+EN.SelectWindow("New JUnit Test Case");
+EN.SetValue("New JUnit 4 test")
+EN.SetValue("Source Folder", "OKW_Tutorial/src/test/java")
+
+EN.SetValue("Package", "${IGNORE}")
+EN.SetValue("Name", "Hello_OKW")
+```
+
+2. Eine Testcase-Methode einfügen.
+
+```java
 import org.junit.Test;
-import org.junit.rules.TestName;
 
 import okw.core.EN;
-import okw.log.Logger_Sngltn;
-import okw.log.log2html.Log2HTML;
 
-public class LoginTest{
+public class Hello_OKW{
 
-    static Log2HTML myLog2html;
-
-	@Rule
-	public TestName tcname = new TestName();
-		
-	@BeforeClass
-	public static void setUpBeforeClass() throws Exception
-	{
-        Logger_Sngltn myLogger = Logger_Sngltn.getInstance();
-        myLog2html = new Log2HTML();
-
-        // Reset/init the Logger
-        Logger_Sngltn.Init();
-        myLogger.AddLogger(myLog2html);
-
-        myLogger.setDebugMode(false);
-	}
-
-	@AfterClass
-	public static void tearDownAfterClass() throws Exception
-	{
-		myLog2html.Result2HTML("target/LoginTest.html");
-	}
-
-	@Test
-	public void Hello_OKW() throws Exception
-	{
-		EN.BeginTest(tcname.getMethodName());
-		// Add Teststeps...	
-		EN.EndTest();
-	}
+    @Test
+    public void Hello_OKW() throws Exception
+    {
+        EN.BeginTest( "Hello Test" );
+        // Add test steps here...	
+        EN.EndTest();
+    }
 }
 ```
 
+Damit ist schon ein minimal JUnit-Rahmen für die Erstellung und Ausführung von Testfällen mit OKW fertig.
+
+
+
+
 2. Testfall am Beispiel Taschenrechner-Addition "1 + 1 = 2" in Schlüsselwort-Notation aufschreiben.
+
 ```java
    EN.TestcaseBegin( "Addition" );
    EN.StartApp( "Firefox" );
@@ -62,7 +53,7 @@ public class LoginTest{
  
    EN VerifyValue( "Display", "2" )
 ```
-3. Testfall funktioniert nicht da die Objekt-Erkennung fehlt -> Frame erstellen:
+3. Testfall funktioniert nicht: Die Objekt-Erkennung fehlt -> Frame erstellen:
    Testclasse im Package okw.frame anlegen.
  
    mit den Klassen
