@@ -73,8 +73,7 @@ EN.SelectMenu("Run->Run As->JUnit Test");
 ```
 
 ## Result
-Das Ergebniss ist etwas länger, so wird eine Liste der gefundenen Frames ausgegeben, aber die ent scheidende Ausgabe ist am ende zu finden:
-
+Das Result-Log von OKW ist etwas länger, so wird u.a. eine Liste der gefundenen Frames ausgegeben, aber die ent scheidende Ausgabe ist am Ende zu finden:
 
 ```
 -------------------------------------------------------------------------
@@ -84,9 +83,12 @@ Testcase: "Hello Test"
 -------------------------------------------------------------------------
 ```
 
+> Die beiden Zeilen unter `Testcase: "Hello Test"` zeigen an, das OKW sich den Testfall-Namen gemerkt hat.
+mit `${TCN}` kann dieser in Schlüsselwörtern verwendet werden.
+
 Damit haben wir den ersten OKW Testfall erstellt.
 
-Im nächsten Tutorial werden wir einen einfachen aber längeren Testfall in OKW Schlüsselwort notation erstellen.
+Im nächsten Tutorial werden wir einen einfachen aber längeren Testfall in OKW Schlüsselwort-Notation erstellen.
 
 2. Testfall am Beispiel Taschenrechner-Addition "1 + 1 = 2" in Schlüsselwort-Notation aufschreiben.
 
