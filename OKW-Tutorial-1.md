@@ -1,6 +1,6 @@
-# OpenKeyWord `OKW_Tutorial`-Project mit Maven anlegen: "Hello Test" - Teil 1
+## OpenKeyWord `OKW_Tutorial`-Project mit Maven anlegen: "Hello Test" - Teil 1
  
-## Vorraussetzung:
+### Vorraussetzung:
 
 1. Java 1.8 ist auf der Maschine installiert.
 2. Maven (M2) ist auf dem Rechner installiert.
@@ -11,9 +11,9 @@
 > **momobee:** Idee in der Beschreibung eventuell Referenz auf andere Youtube Videos verweisen, die zeigen,
 wie Maven und/oder/für Eclipse installiert wird.
  
-## Reines OKW Testprojekt anlegen
+### Reines OKW Testprojekt anlegen
 
-### Ein neues Maven Projekt anlegen.
+#### Ein neues Maven Projekt anlegen.
 ```java
  StartApp("Eclipse");
  SelectWindow("Eclipse")
@@ -38,14 +38,14 @@ wie Maven und/oder/für Eclipse installiert wird.
  ClickOn( "Finish"); 
 ```
 
-### Die entstandene pom.xml-Datei anpassen.
+#### Entstandene pom.xml-Datei anpassen.
 
 Dazu im `Project Explorer` die `pom.xml` öffnen:
 ```java
 	DoubleClickOn("Project Explorer", "OKW_Tutorial/pom.xml)
 ```
 
-#### Java 8 einstellen
+##### 1. Java 8 einstellen
 Die Java Version im ```maven-compiler-plugin``` Prüfen und ggf. einstellen. - Wir benötigen Java 1.8.
 Im pom-Editor unten den Reiter `pom.xml` auswählen. Wenn das Projekt frisch angelegt wurde, dann sollte der folgende Abschnitt nach `project/description>` eingefügt werden. (einfach kopieren und unter `<description>` einfügen)
 ```xml
@@ -63,7 +63,7 @@ Im pom-Editor unten den Reiter `pom.xml` auswählen. Wenn das Projekt frisch ang
 </build>
 ```
 
-#### OKW dependency eingeben
+##### 2. OKW dependency eingeben
 Nun auf den Reiter `Dependencies` gehen und dort
 
 ```java
@@ -95,7 +95,7 @@ Alternativ kann der Folgende block im Reiter `pom.xml` unter `dependencies` eing
 
 eingeben.
 
-#### JUnit 
+##### 3. JUnit 
 JUnit wird wie OKW `se` eingebunden: Dazu müssen folgende Werte auf dem Tab Dependencies im pom-Editor eingeben:
 Wie bei OKW ggf. die Versions Nummer aktualisieren:
 
