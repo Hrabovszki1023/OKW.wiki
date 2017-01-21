@@ -14,12 +14,12 @@ Wir nehmen das Beispiel aus dem [[OKW Tutorial 3: Der Locator|OKW-Tutorial-3:--D
 
 ### Ziel
 
-Das ziel ist hier, dass der Locator des Eltern-Objektes `wp_login` dem der Locator des Kind-Objektes `User` vorangestellt wird:
+Das Ziel ist hier, dass der Locator des Eltern-Objektes `wp_login` dem der Locator des Kind-Objektes `User` vorangestellt wird:
 
 * Eltern-Object Locator: `"//body/div[@id='login']/.."`
 * Kind-Object Locator: `"//*[@id='user_login']"`
 
-* Username.getLocator() soll "//body/div[@id='login']/..//*[@id='user_login']"
+* `Username.getLocator()` soll `"//body/div[@id='login']/..//*[@id='user_login']"` ergeben
 
 ### Eltern-Objekt Locator
 Wir lassen den Locator des Eltern-Objektes (`wp_login`) unverändert.
@@ -39,14 +39,19 @@ Entscheidend ist hier `super("//body/div[@id='login']/..");`. Hiermit wird in de
 
 Die Methode `getLOCATOR()` holt die Referenz auf den Locator werden.
 
->**Hinweis:** Jede GUI-Adapter Klasse im paket "se" besitzt intern ein Field vom type OKWLocator!
+>**Hinweis:** Jede GUI-Adapter Klasse im Paket "se" besitzt ein Field vom Typ `OKWLocator`.
 
 Daneben existiert die Methode 'getLocator()' (man beachte die GROSS und klein Schreibung!), die (ggf. den vollständig rekursiv aufgelösten) aktuellen Wert des Locators (hier als XPath) zurückgibt.
 
-
-Wir erweitern die Kind-Objekt um den Locator des Eltern-Objektes. Der XPath des Eltern-Objektes soll dem des Kind-Objektes vorangestellt werden. 
+### Kind-Objekt Locator
+Wir erweitern nun den Locator des Kind-Objektes um den Locator des Eltern-Objektes:
 
 `public SeInputText Username = new SeInputText("%1$s//*[@id='user_login']", this.getLOCATOR() );`
+
+* Die _Referenz_ des Eltern-Objekt Locators wird im Konstruktor des Kind-Objektes übergeben.
+* `%1$s` gibt an, an welcher Stelle, der _Wert_ des Eltern-Objekt Locators ein gesetzt werden soll. 
+
+Das Ganze im Überblick:
 
 ```java
 @OKW(FN="WP-Login")
@@ -62,3 +67,10 @@ public class wp_login extends SeBrowserChild
     }
 }
 ```
+
+
+Das war´s auch schon prinzipiell: Wenn der Locator der Klasse `wp-login"` geändert wird, dann bekommen die _Verketteten_ Kind-Objekte automatisch die Änderung mit.
+
+>Hinweis: Dem Konstruktor können mehrer (prinzipiell beliebig viele) Locatoren mitgegeben werden.
+
+Damit sind wir mit diesem Tutorial auch schon fertig.
