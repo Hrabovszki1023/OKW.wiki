@@ -12,6 +12,16 @@ Dem DRY-Prinzip gemäß, liegt eine/die Lösung in der Verkettung von Locatoren.
 ## Verkettung von Eltern-Objekt Locator und Kind-Objekt Locator
 Wir nehmen das Beispiel aus dem [[OKW Tutorial 3: Der Locator|OKW-Tutorial-3:--Der-Locator]] und verketten die Locatoren von _Eltern-Objekt_ und _Kind-Objekt_.
 
+### Ziel
+
+Das ziel ist hier, dass der Locator des Eltern-Objektes `wp_login` dem der Locator des Kind-Objektes `User` vorangestellt wird:
+
+* Eltern-Object Locator: `"//body/div[@id='login']/.."`
+* Kind-Object Locator: `"//*[@id='user_login']"`
+
+* Username.getLocator() soll "//body/div[@id='login']/..//*[@id='user_login']"
+
+### Eltern-Objekt Locator
 Wir lassen den Locator des Eltern-Objektes (`wp_login`) unverändert.
 Dieser wird im Konstruktor des Klasse definiert:
 
