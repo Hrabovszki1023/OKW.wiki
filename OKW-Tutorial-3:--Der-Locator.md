@@ -60,25 +60,25 @@ public class wp_login extends SeBrowserChild
 {
 
     @OKW (FN="Username")
-    public SeInputText Username = new SeInputText("%1$s//*[@id='user_login']", this.getLOCATOR() );
+    public SeInputText Username = new SeInputText("//*[@id='user_login']" );
     
     @OKW (FN="Password")
-    public SeInputText Password = new SeInputText("%1$s//*[@id='user_pass']", this.getLOCATOR() );
+    public SeInputText Password = new SeInputText("//*[@id='user_pass']" );
     
     @OKW (FN="Remember Me")
-    public SeInputCheckbox Remember_Me = new SeInputCheckbox("%1$s//*[@id='rememberme']", this.getLOCATOR() );;
+    public SeInputCheckbox Remember_Me = new SeInputCheckbox("//*[@id='rememberme']" );
 
-	@OKW( FN = "Log In")
-	public SeInputButton Log_In = new SeInputButton( "%1$s//*[@id='wp-submit']", this.getLOCATOR() );;
+    @OKW( FN = "Log In")
+    public SeInputButton Log_In = new SeInputButton( "//*[@id='wp-submit']" );
 
     @OKW( FN = "Lost your password")
-    public SeLink LostPasswd = new SeLink( "%1$s//p[@id='nav']/a", this.getLOCATOR() );
+    public SeLink LostPasswd = new SeLink( "//p[@id='nav']/a" );
 
     @OKW( FN = "Back")
-    public SeLink Back = new SeLink( "%1$s//p[@id='backoblog']/a", this.getLOCATOR() );
+    public SeLink Back = new SeLink( "//p[@id='backoblog']/a" );
 	
     @OKW( FN = "Login Error")
-    public SeAnyWin LogError = new SeAnyWin( "%1$s//div[@id='login_error']", this.getLOCATOR() );
+    public SeAnyWin LogError = new SeAnyWin( "//div[@id='login_error']" );
 
     public wp_login()
     {
