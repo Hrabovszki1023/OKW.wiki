@@ -1,8 +1,9 @@
 ## Wieso die Verkettung von Lokatoren?
 
-Das häufigste Verkettung ist die Verkettung der Locatoren von Fenster- und Kind-Objekten.
+Die häufigste Verkettung ist die von Fenster- und Kind-Objekt Locatoren.
 
-Mit dieser wird sichergestellt, das ein Kind-Objekt sich im erwarteten Elternobjekt befindet. Ein Eingabefeld wie `User` aus dem Beispiel in Tutorial 3, kann in vielen Fenster vorkommen und der Locator des `User` Eingabefeldes kann überall gleich sein.
+Mit eine solchen Verkettung wird sichergestellt, das ein Kind-Objekt sich im erwarteten Elternobjekt befindet. 
+Ein Eingabefeld wie `User` aus dem Beispiel in Tutorial 3, kann in vielen Fenster vorkommen und der Locator des `User` Eingabefeldes kann überall gleich sein.
 
 Nun könnte ohne Verkettung jedes Kind-Objekt einfach die Erkennungseigenschaft des Eltern Objektes mit eingebaut bekommen.
 Das ist jedoch immer dann von Nachteil, wenn sich die Objekt-Erkennungseigenschaft des Eltern Objektes ändert. Dann müssen alle Kind-Objekte angepasst werden, die eine Objekt-Erkennungseigenschaft des Elternobjektes besitzen. - Eine Solche Anpassung kann aufwendig sein, weil Fehler in der Objekt-Erkennungseigenschaft sich erst während der Ausführung der Test offenbaren werden.
@@ -10,9 +11,9 @@ Das ist jedoch immer dann von Nachteil, wenn sich die Objekt-Erkennungseigenscha
 Dem DRY-Prinzip gemäß, liegt die Lösung in der Verkettung von Locatoren. Das wird in diesem Tutorial gezeigt.
 
 ## Verkettung von Fenster-Locator und Kind-Objekt Locator
-Wie nehmen das Beispiel aus dem Tutorial 3 [`Locatoren´]() 
+Wie nehmen das Beispiel aus dem [`Tutorial 3 Locatoren´]() und verketten das Eltern-Objekt und mit den Kindobjekten.
 
-Wir lassen den Locator des Fenster Objektes (`wp_login`) unverändert.
+Wir lassen den Locator des Eltern-Objektes (`wp_login`) unverändert.
 Dieser wird im Konstruktor des Klasse definiert:
 
 ```java
@@ -25,14 +26,13 @@ public wp_login()
 der Entscheidende Term ist `super("//body/div[@id='login']/..");`. Hiermit wird in der _XPATH_ Wert
 `"//body/div[@id='login']/.."` in der Locator Klasse des Fensters abgelegt.
 
+### Die Methoden `getLOCATOR()` und `getLocator()`
+
 Die Methode `getLOCATOR()` holt die Referenz auf den Locator werden.
 
 >**Hinweis:** Jede GUI-Adapter Klasse im paket "se" besitzt intern ein Field vom type OKWLocator!
 
-### Die Methoden `getLOCATOR()` und `getLocator()`
-Wie schon erwähnt, die Methode `getLOCATOR()` holt die _Referenz_ auf dieses Field.
-
-Daneben existiert die Methode 'getLocator()' (man beachte die GROSS und klein Schreibung!), die den vollständig rekursiv aufgelösten aktuellen Locator Wert zurückgibt.
+Daneben existiert die Methode 'getLocator()' (man beachte die GROSS und klein Schreibung!), die (ggf. den vollständig rekursiv aufgelösten) aktuellen Wert des Locators zurückgibt.
 
 get
 
