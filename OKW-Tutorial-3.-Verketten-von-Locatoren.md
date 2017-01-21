@@ -1,6 +1,6 @@
 ## Wieso die Verkettung von Lokatoren?
 Mit der Verkettung von Locatoren kann sichergestellt werden, das ein Kind-Objekt nur erkannt wenn es sich richtigen Eltern-Objekt befindet. 
-Ein Eingabefeld wie `User` aus dem Beispiel in [Tutorial 3. Der Locator](OKW-Tutorial-3:--Der-Locator), kann in mehreren Fenstern vorkommen und erst in Verbindung mit dem Locator des Eltern-Objekte wird eindeutig, welcher `User` genau gemeint ist.
+Ein Eingabefeld wie `User` aus dem Beispiel in [Tutorial 3. Der Locator](https://github.com/Hrabovszki1023/OKW/wiki/OKW-Tutorial-3:--Der-Locator), kann in mehreren Fenstern vorkommen und erst in Verbindung mit dem Locator des Eltern-Objekte wird eindeutig, welcher `User` genau gemeint ist.
 
 ** DRY
 Nun könnte ohne Verkettung jedes Kind-Objekt einfach die Erkennungseigenschaft des Eltern Objektes mit eingebaut bekommen.
