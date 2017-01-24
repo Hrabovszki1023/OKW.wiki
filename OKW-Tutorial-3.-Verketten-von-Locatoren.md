@@ -76,6 +76,16 @@ public class wp_login extends SeBrowserChild
 
 Das war´s auch schon prinzipiell: Wenn der Locator der Klasse `wp-login"` geändert wird, dann bekommen die _Verketteten_ Kind-Objekte automatisch die Änderung mit.
 
->Hinweis: Dem Konstruktor können mehrer (prinzipiell beliebig viele) Locatoren mitgegeben werden.
+>Hinweis 1: Dem Konstruktor können mehrere (prinzipiell beliebig viele) Locatoren mitgegeben werden. Der erste Parameter ist vom Typ `String` und enthält typischer weise die XPATH. Danach kommen 0 oder mehr LOCATOR referenzen. Der 1. LOCATOR Wert wird bei `%1$s` eingesetzt, der 2. LOCATOR wird bei `%2$s` eingesetzt usw.
+
+>Hinweis 2. Ein LOCATOR kann auch an mehreren Stellen eingesetzt werden.
+```java
+OKWLocator Locator_1 = new OKWLocator("L1");
+OKWLocator Locator_2 = new OKWLocator("L2");
+OKWLocator Locator = new OKWLocator("L2=%2$s, L1=%1$s, L2=%2$s, L1=%1$s", Locator_1, Locator_2);
+
+assertEquals("L2=L2, L1=L1, L2=L2, L1=L1", Locator.getLocator());
+``` 
+
 
 Damit sind wir mit diesem Tutorial auch schon fertig.
