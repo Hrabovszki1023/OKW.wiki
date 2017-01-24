@@ -24,7 +24,7 @@ Das Ziel ist hier, dass der Locator des Eltern-Objektes `wp_login` dem der Locat
 * Eltern-Object Locator: `"//body/div[@id='login']/.."`
 * Kind-Object Locator: `"//*[@id='user_login']"`
 
-* **Ergebniss:** `Username.getLocator()` soll<br>`"//body/div[@id='login']/..//*[@id='user_login']"` ergeben
+* **Ergebniss:** Soll `"//body/div[@id='login']/..//*[@id='user_login']"` ergeben
 
 ### Die Methoden `getLOCATOR()` und `getLocator()`
 Zunächst müssen wir zwei Methoden kennen lernen:
