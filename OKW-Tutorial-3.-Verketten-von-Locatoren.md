@@ -1,7 +1,7 @@
-## Wieso die Verkettung von Lokatoren?
-Eine Verkettung von Locatoren kann notwendig werden, wenn ein Kind-Objekt zusammen mit seinem Eltern-Objekt erkannt werden soll.  
+## Wozu die Verkettung von Lokatoren?
+Eine Verkettung von Locatoren kann notwendig werden, wenn ein Kind-Objekt zusammen mit seinem Eltern-Objekt erkannt werden muss.  
 
-Ein Eingabefeld, wie `User` aus dem Beispiel in [[OKW Tutorial 3: Der Locator|OKW-Tutorial-3:--Der-Locator]], kann in mehreren Fenstern vorkommen und erst in Verbindung mit dem Locator des Eltern-Objektes kann eine Verwechselung mit einem anderen Objekt ausgeschlossen werden.
+So kann Eingabefeld wie `User`, aus dem Beispiel in [[OKW Tutorial 3: Der Locator|OKW-Tutorial-3:--Der-Locator]], in mehreren Fenstern vorkommen und erst in Verbindung mit dem Locator des Eltern-Objektes (=Fenster) kann eine Verwechselung mit einem anderen Objekt ausgeschlossen werden.
 
 ## DRY
 
@@ -9,7 +9,7 @@ Nun könnte ohne Verkettung jedes Kind-Objekt einfach die Erkennungseigenschaft 
 
 Das zieht jedoch immer dann einen Wartungsaufwand nach sich, wenn die Objekt-Erkennungseigenschaft des Eltern-Objektes sich ändert: Dann müssen alle Kind-Objekte angepasst werden, die eine Objekterkennungseigenschaft des Eltern-Objektes besitzen.
 
-Eine Anpassung kann aufwendig sein und der Umstand, dass sich so ein Locator-Fehler der Objekt-Erkennungseigenschaft erst während der Ausführung der Testfälle zeigt, erschwert und verzögert die Wartung.
+Eine Anpassung kann aufwendig sein und der Umstand, dass sich so ein Locator-Fehler der Objekt-Erkennungseigenschaft erst _während_ der Ausführung der Testfälle zeigt, erschwert und verzögert die Wartung.
 
 Dem DRY-Prinzip gemäß, liegt eine/die Lösung in der Verkettung von Locatoren. - Das wird nun hier in diesem Tutorial gezeigt.
 
