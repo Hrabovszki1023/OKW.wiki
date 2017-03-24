@@ -4,7 +4,7 @@
 
 # Latest Tests
 |        | OKW  | OKW-Cucumber |
-| -------|------|--------------|
+| -------|:----:|:------------:|
 | Status | [![Build Status](https://travis-ci.org/Hrabovszki1023/OKW.svg?branch=master)](https://travis-ci.org/Hrabovszki1023/OKW)| [![Build Status](https://travis-ci.org/Hrabovszki1023/OKW-Cucumber.svg?branch=master)](https://travis-ci.org/Hrabovszki1023/OKW-Cucumber)|
 
 # OKW Doxygen Docu
