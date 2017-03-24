@@ -3,10 +3,13 @@
 <img src="https://www.openkeyword.de/images/OKW_Logos/150x78/okw_color_msoffice_nobackground.png" width="150px" height="78px" />
 
 # Latest Tests
-| GitHub-Project     | Status  |
-| -------------------|:-------------|
-| OKW | [![Build Status](https://travis-ci.org/Hrabovszki1023/OKW.svg?branch=master)](https://travis-ci.org/Hrabovszki1023/OKW)|
-| OKW-Cucumber | [![Build Status](https://travis-ci.org/Hrabovszki1023/OKW-Cucumber.svg?branch=master)](https://travis-ci.org/Hrabovszki1023/OKW-Cucumber)|
+|        | OKW  | OKW-Cucumber |
+| -------|------|--------------|
+| Status | [![Build Status](https://travis-ci.org/Hrabovszki1023/OKW.svg?branch=master)](https://travis-ci.org/Hrabovszki1023/OKW)| [![Build Status](https://travis-ci.org/Hrabovszki1023/OKW-Cucumber.svg?branch=master)](https://travis-ci.org/Hrabovszki1023/OKW-Cucumber)|
+
+# OKW Doxygen Docu
+
+[explains how to setup for GitHub projects which automatically generates Doxygen code documentation](https://gist.github.com/vidavidorra/548ffbcdae99d752da02)
 
 # Testcase Description
 * [[List of OKW Keywords]]
