@@ -1,6 +1,8 @@
-
 # Se
 
-OKWGeckodriverPath "/Applications/geckodriver"
+The following OKW constants are reserved.
 
-OKWChromedriverPath "/Applications/chromedriver"
+| OKW Environment variables      | Description  |
+| -------------------|:-------------|
+| [[${OKWGeckodriverPath}|List-of-OKW-Constants#delete]]  | Clears the contents of a GUI object.|
+| [[${OKWChromedriverPath}|List-of-OKW-Constants#ignore]] | Ignore or Step over the keyword.|
