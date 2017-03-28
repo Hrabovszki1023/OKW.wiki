@@ -2,7 +2,7 @@
  
 ### Vorraussetzung:
 
-1. Java 1.8 ist auf dem Rechner installiert.
+1. Java 8 (Version 1.8) ist auf dem Rechner installiert.
 2. Maven (M2) ist auf dem Rechner installiert.
 3. Eclipse ist installiert.
 
