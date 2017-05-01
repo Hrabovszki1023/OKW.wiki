@@ -11,7 +11,7 @@
 
 * [[SeSelect]] for `<select>` tags
 * [[SeTextarea]] for `<textarea>` tags
-* [[SeLink]] for `<a>` tags
+* [SeLink](https://hrabovszki1023.github.io/OKW/html/classokw_1_1gui_1_1adapter_1_1selenium_1_1_se_driver.html) for `<a>` tags
 
 ## Radiolist
 * [[SeRadioList]]
