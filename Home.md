@@ -9,6 +9,8 @@
 
 # OKW Doxygen Docu
 
+[Deutsche DoxyGen-Dokumentation](http://hrabovszki1023.github.io/OKW/html)
+
 [explains how to setup for GitHub projects which automatically generates Doxygen code documentation](https://gist.github.com/vidavidorra/548ffbcdae99d752da02)
 
 # Testcase Description
