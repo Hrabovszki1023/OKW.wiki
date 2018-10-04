@@ -35,7 +35,7 @@
 
 ## Verifying
 
-* `VerifyExists( FN, ExpVal)` - [[More...|VerifyExists( FN, ExpVal)]]
+* `VerifyExists( FN, ExpVal)` - [[More...|VerifyExists( FN, ExpVal )]]
 * `VerifyHasFocus( FN, ExpVal )` - [[More...|VerifyHasFocus( FN, ExpVal )]]
 * `VerifyIsActive( FN, ExpVal )` - [[More...|VerifyIsActive( FN, ExpVal )]]
 
@@ -65,10 +65,18 @@
 
 ## Memorize Values
 
-* `MemorizeValue( FN, MemKey )` use for exact match. [[More...|MemorizeValue( FN, MemKey )]]
+* `MemorizeExists( FN, MemKey )` - [[More...|MemorizeExists( FN, MemKey )]]
+* `MemorizeValue( FN, MemKey )` - [[More...|MemorizeValue( FN, MemKey )]]
+* `MemorizeCaption( FN, MemKey )` - [[More...|MemorizeCaption( FN, MemKey )]]
+* `MemorizeLabel( FN, MemKey )` - [[More...|MemorizeLabel( FN, MemKey )]]
+* `MemorizePlaceholder( FN, MemKey )` - [[More...|MemorizePlaceholder( FN, MemKey )]]
+* `MemorizeTooltip( FN, MemKey )` - [[More...|MemorizeTooltip( FN, MemKey )]]
 
-* `MemorizeExists( FN, MemKey )` - [[More...|MemorizeExists( FN, MemKey)]]
-* `MemorizeCaption( FN, MemKey )` use for exact match. [[More...|MemorizeCaption( FN, MemKey )]]
-* `MemorizeLabel( FN, MemKey )` use for exact match. [[More...|MemorizeLabel( FN, MemKey )]]
-* `MemorizePlaceholder( FN, MemKey )` use for exact match. [[More...|MemorizePlaceholder( FN, MemKey )]]
-* `MemorizeTooltip( FN, MemKey )` use for exact match. [[More...|MemorizeTooltip( FN, MemKey )]]
+## Log Values
+
+* `LogExists( FN )` - [[More...|LogExists( FN )]]
+* `LogValue( FN )` - [[More...|LogValue( FN )]]
+* `LogCaption( FN )` - [[More...|LogCaption( FN )]]
+* `LogLabel( FN )` - [[More...|LogLabel( FN )]]
+* `LogPlaceholder( FN )` - [[More...|LogPlaceholder( FN )]]
+* `LogTooltip( FN )` - [[More...|LogTooltip( FN )]]
