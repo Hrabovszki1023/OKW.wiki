@@ -51,13 +51,6 @@
 * `VerifyLabelWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|VerifyLabelWCM( FN, ExpVal )]]
 * `VerifyLabelREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyLabelREGX( FN, ExpVal )]]
 
-
-### VerifyLabel
-
-* `VerifyLabel( FN, ExpVal )` use for exact match. [[More...|VerifyLabel( FN, ExpVal )]]
-* `VerifyLabelWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|VerifyLabelWCM( FN, ExpVal )]]
-* `VerifyLabelREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyLabelREGX( FN, ExpVal )]]
-
 ### VerifyPlaceholder
 
 * `VerifyPlaceholder( FN, ExpVal )` use for exact match. [[More...|VerifyPlaceholder( FN, ExpVal )]]
@@ -73,3 +66,9 @@
 ## Memorize Values
 
 * `MemorizeValue( FN, MemKey )` use for exact match. [[More...|MemorizeValue( FN, MemKey )]]
+
+* `MemorizeExists( FN, MemKey )` - [[More...|MemorizeExists( FN, MemKey)]]
+* `MemorizeCaption( FN, MemKey )` use for exact match. [[More...|MemorizeCaption( FN, MemKey )]]
+* `MemorizeLabel( FN, MemKey )` use for exact match. [[More...|MemorizeLabel( FN, MemKey )]]
+* `MemorizePlaceholder( FN, MemKey )` use for exact match. [[More...|MemorizePlaceholder( FN, MemKey )]]
+* `MemorizeTooltip( FN, MemKey )` use for exact match. [[More...|MemorizeTooltip( FN, MemKey )]]
