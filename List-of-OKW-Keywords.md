@@ -30,6 +30,7 @@
 ## Window Specific Keywords
 
 * `SelectWindow( FN )` - [[More...|SelectWindow( FN )]]
+* `SelectChild( FN )` - [[More...|SelectChild( FN )]]
 
 
 ## Verifying
@@ -51,18 +52,23 @@
 * `VerifyLabelREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyLabelREGX( FN, ExpVal )]]
 
 
+### VerifyLabel
+
+* `VerifyLabel( FN, ExpVal )` use for exact match. [[More...|VerifyLabel( FN, ExpVal )]]
+* `VerifyLabelWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|VerifyLabelWCM( FN, ExpVal )]]
+* `VerifyLabelREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyLabelREGX( FN, ExpVal )]]
+
 ### VerifyTooltip
 
 * `VerifyTooltip( FN, ExpVal )` use for exact match. [[More...|VerifyTooltip( FN, ExpVal )]]
 * `VerifyTooltipWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|VerifyTooltipWCM( FN, ExpVal )]]
 * `VerifyTooltipREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyTooltipREGX( FN, ExpVal )]]
 
+### VerifyPlaceholder
 
-### VerifyValue
-
-* `VerifyValue( FN, ExpVal )` use for exact match. [[More...|VerifyValue( FN, ExpVal )]]
-* `VerifyValueWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|VerifyValueWCM( FN, ExpVal )]]
-* `VerifyValueREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyValueREGX( FN, ExpVal )]]
+* `VerifyPlaceholder( FN, ExpVal )` use for exact match. [[More...|VerifyPlaceholder( FN, ExpVal )]]
+* `VerifyPlaceholderWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|VerifyPlaceholderWCM( FN, ExpVal )]]
+* `VerifyPlaceholderREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyPlaceholderREGX( FN, ExpVal )]]
 
 ## Memorize Values
 
