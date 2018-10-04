@@ -9,6 +9,9 @@ The following OKW constants are reserved.
 | [[${VSEP}, ${HSEP}|List-of-OKW-Constants#vsep]] | Delimiter for tables. | 
 | -------------------|:-------------|
 | [[${TCN}|List-of-OKW-Constants#tcn]] | Insert the current Test-Case-Name. Value is set by EN.BeginTest( )|
+| -------------------|:-------------|
+| [[${WINDOW}|List-of-OKW-Constants#window]] | Insert the current Window-Name. Value is set by EN.SelectWindow( FN )|
+| [[${CHILD}|List-of-OKW-Constants#child]] | Insert the current Child-Name. Value is set by EN.BeginTest( )|
 
 # ```${DELETE}```
 
