@@ -58,17 +58,17 @@
 * `VerifyLabelWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|VerifyLabelWCM( FN, ExpVal )]]
 * `VerifyLabelREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyLabelREGX( FN, ExpVal )]]
 
-### VerifyTooltip
-
-* `VerifyTooltip( FN, ExpVal )` use for exact match. [[More...|VerifyTooltip( FN, ExpVal )]]
-* `VerifyTooltipWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|VerifyTooltipWCM( FN, ExpVal )]]
-* `VerifyTooltipREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyTooltipREGX( FN, ExpVal )]]
-
 ### VerifyPlaceholder
 
 * `VerifyPlaceholder( FN, ExpVal )` use for exact match. [[More...|VerifyPlaceholder( FN, ExpVal )]]
 * `VerifyPlaceholderWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|VerifyPlaceholderWCM( FN, ExpVal )]]
 * `VerifyPlaceholderREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyPlaceholderREGX( FN, ExpVal )]]
+
+### VerifyTooltip
+
+* `VerifyTooltip( FN, ExpVal )` use for exact match. [[More...|VerifyTooltip( FN, ExpVal )]]
+* `VerifyTooltipWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|VerifyTooltipWCM( FN, ExpVal )]]
+* `VerifyTooltipREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyTooltipREGX( FN, ExpVal )]]
 
 ## Memorize Values
 
