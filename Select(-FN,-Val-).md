@@ -35,7 +35,7 @@ Add one value to the current selection:
 
 ```java
 EN.SelectWindow( "Select" )
-EN.SetValue( "Artist", "Frank Zappa" )
+EN.Select( "Artist", "Frank Zappa" )
 ```
 
 ### Normal Usage With Multiple Values
