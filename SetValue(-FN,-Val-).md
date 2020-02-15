@@ -8,7 +8,6 @@ Keyword sets the text-content of a GUI-Object to the given `Val`.
 2. SetValue does not simulate the keyboard. See: TypeKeys
 
 
-
 ### Parameter
 
 | Parameter | Description                     |
@@ -16,7 +15,7 @@ Keyword sets the text-content of a GUI-Object to the given `Val`.
 | `FN`      | Functionalname of the GUI-Object|
 | `Val`     | Value to be entered.            |
 
-### Reserved `Val` Values
+## Reserved `Val` Values
 
 | ```Val```                 | Description                                                    |
 | --------------------------|:---------------------------------------------------------------|
