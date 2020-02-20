@@ -1,6 +1,6 @@
-## `ClickOn( FN )`
+## `ClickOn( CAT )`
 
-Keyword executes a _single left-click_ on the GUI-Object with the functional name `FN`.
+Keyword executes a _single left-click_ on the GUI-Object with the catagory name `CAT`.
 
 ### Parameter
 
@@ -19,7 +19,7 @@ The Coresponding Option is
 
 ## Examples
 
-### OKW Default Usage
+### OKW
 
 ```java
 EN.SelectWindow( "Login" )
@@ -28,7 +28,7 @@ EN.SelectWindow( "Login" )
   EN.ClickOn( "OK" )
 ```
 
-### Gherkin++ 
+### Gherkin++
 ```
 Categories:
 Page : Login
