@@ -1,5 +1,3 @@
-
-
 <img src="https://www.openkeyword.de/images/OKW_Logos/150x78/okw_color_msoffice_nobackground.png" width="150px" height="78px" />
 
 # Latest Tests
@@ -18,13 +16,13 @@
 * [[List of reserved constants|List-of-OKW-Constants]]
 * [[OKW Glossary|Glossary]]
 
-#GUI-Adapter
+# GUI-Adapter
 ## Selenium
 * [[List of Selenium GUI Adapter]]
 * [[List of Selenium GUI Frames]]
 
 # Examples
 
-##Cucumber Example
+## Cucumber Example
 
 * [[Calculator Example|Cucumber-Calculator-Example]]
