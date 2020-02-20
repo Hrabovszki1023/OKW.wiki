@@ -10,10 +10,9 @@ Keyword executes a _single left-click_ on the GUI-Object with the catagory name 
 
 ### Correspondences
 
-| OKW              | Gherkin++      | Called GUI-Adapter Method  |
-| ---------------- | ---------------| ----------------------------|
-| `ClickOn( CAT )` | `#PRESSED`     | `IGUIChildwindow.ClickOn()` |
-
+| OKW                       | `ClickOn( CAT )`
+| Gherkin++                 | `#PRESSED`                  |
+| Called GUI-Adapter Method | `IGUIChildwindow.ClickOn()` |
 
 The Coresponding Option is
 
