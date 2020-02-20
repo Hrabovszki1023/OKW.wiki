@@ -8,7 +8,7 @@ Keyword executes a _single left-click_ on the GUI-Object with the catagory name 
 | ----------|:-------------|
 | `CAT`     | Category name of GUI-Object|
 
-### Korresponding
+### Correspondences
 
 | OKW              | Gherkin++      | Called GUI-Adapter Method  |
 | ---------------- | ---------------| ----------------------------|
