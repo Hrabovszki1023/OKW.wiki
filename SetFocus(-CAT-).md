@@ -14,7 +14,7 @@ Keyword sets the focus to the GUI-Object with the Category name `CAT`.
 
 ## Opponent
 
-See: [[`VerifyHasFocus( CAT, ExpVal )` - |VerifyHasFocus( CAT, ExpVal )]]
+See: [[VerifyHasFocus( CAT, ExpVal )|VerifyHasFocus( CAT, ExpVal )]], [[LogHasFocus( CAT )|LogHasFocus( CAT )]]
 
 
 ##Examples
