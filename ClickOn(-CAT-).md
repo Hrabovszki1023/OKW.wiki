@@ -16,8 +16,6 @@ Keyword executes a _single left-click_ on the GUI-Object with the catagory name 
 | Gherkin++                 | `CAT (I): #PRESSED`         |
 | Called GUI-Adapter Method | `IGUIChildwindow.ClickOn()` |
 
-The Coresponding Option is
-
 ## Examples
 
 ### OKW
@@ -39,6 +37,6 @@ Acceptance Criteria:
 WHEN User IS John AND
  Password IS ahjelpdqQ
 WHEN OK IS #PRESSED
-....
+
 ```
 
