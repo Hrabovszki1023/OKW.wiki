@@ -8,7 +8,7 @@ Keyword executes a _single left-click_ on the GUI-Object with the functional nam
 | ----------|:-------------|
 | `FN`      | Functionalname of the GUI-Object|
 
-##Examples
+## Examples
 
 ### Default Usage
 
