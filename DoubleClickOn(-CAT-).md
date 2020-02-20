@@ -1,4 +1,4 @@
-## `DoubleClickOn( FN )`
+## `DoubleClickOn( CAT )`
 
 Keyword executes a _double left-click_ on the GUI-Object with the functional name `FN`.
 
@@ -6,13 +6,13 @@ Keyword executes a _double left-click_ on the GUI-Object with the functional nam
 
 | Parameter | Description  |
 | ----------|:-------------|
-| `FN`      | Functionalname of the GUI-Object|
+| `CAT`      | Category name of the GUI-Object|
 
 ## Examples
 
 ### Default Usage
 
-## `DoubleClickOn( FN )`
+## `DoubleClickOn( CAT )`
 
 Keyword executes a _double left-click_ on the GUI-Object with the category name `CAT`.
 
