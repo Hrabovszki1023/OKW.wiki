@@ -8,11 +8,11 @@ Keyword executes a _single left-click_ on the GUI-Object with the catagory name 
 | ----------|:-------------|
 | `CAT`     | Category name of GUI-Object|
 
-### Harmony´s Gherkin++ option
+### Korresponding
 
-| Parameter | Description  |
-| ----------|:-------------|
-| `#PRESSED`|    |
+| OKW            | Gherkin++      | Called GUI-Adapter Method  |
+| -------------- | ---------------| ----------------------------|
+| ClickOn( CAT ) | `#PRESSED`     | `IGUIChildwindow.ClickOn()` |
 
 
 The Coresponding Option is
