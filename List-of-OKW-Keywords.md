@@ -14,7 +14,7 @@
 
 ## User Activities
 
-* `ClickOn( FN )` - [[More...|ClickOn( FN )]]
+* `ClickOn( CAT )` - [[More...|ClickOn( FN )]]
 * `DoubleClickOn( FN )` - [[More...|DoubleClickOn( FN )]]
 * `SetFocus( FN )` - [[More...|SetFocus( FN )]]
 * `SetValue( FN, Val )` - [[More...|SetValue( FN, Val )]]
