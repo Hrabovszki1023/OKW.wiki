@@ -23,25 +23,22 @@ The Coresponding Option is
 ### OKW
 
 ```java
-EN.SelectWindow( "Login" )
-  EN.SetValue( "User"... )
-  EN.SetValue( "Password"... )
-  EN.ClickOn( "OK" )
+EN.SetValue( "User"... )
+EN.SetValue( "Password"... )
+EN.ClickOn( "OK" )
 ```
 
 ### Gherkin++
 ```
 Categories:
-Page : Login
 User (I): John
 Password (I): ahjelpdqQ
 OK (A): #PRESSED
 
 Acceptance Criteria:
-WHEN Page IS Login AND 
-     User IS John AND
- Password IS ahjelpdqQ AND
-       OK IS #PRESSED
+WHEN User IS John AND
+ Password IS ahjelpdqQ
+WHEN OK IS #PRESSED
 ....
 ```
 
