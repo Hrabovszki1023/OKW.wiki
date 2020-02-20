@@ -8,6 +8,16 @@ Keyword executes a _double left-click_ on the GUI-Object with the functional nam
 | ----------|:-------------|
 | `CAT`      | Category name of the GUI-Object|
 
+### Correspondences
+
+### Correspondences
+
+| Abstruction Level         | Expression                  |
+| ------------------------: | :---------------------------|
+| OKW                       | `DoubleClickOn( CAT )`      |
+| Gherkin++                 | _not implemented now_       |
+| Called GUI-Adapter Method | `IGUIChildwindow.DoubleClickOn()` |
+
 ## Examples
 
 ### Default Usage
@@ -24,7 +34,7 @@ Keyword executes a _double left-click_ on the GUI-Object with the category name 
 
 ## Examples
 
-### Default Usage
+### OKW
 
 ```java
 EN.SelectWindow( "Login" )
