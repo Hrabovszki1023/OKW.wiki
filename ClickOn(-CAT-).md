@@ -9,10 +9,11 @@ Keyword executes a _single left-click_ on the GUI-Object with the catagory name 
 | `CAT`     | Category name of GUI-Object|
 
 ### Correspondences
-| Abstruction Level         | Expression     |
-| ------------------------: | :--------------|
-| OKW                       | `ClickOn( CAT )`
-| Gherkin++                 | `#PRESSED`                  |
+
+| Abstruction Level         | Expression                  |
+| ------------------------: | :---------------------------|
+| OKW                       | `ClickOn( CAT )`            |
+| Gherkin++                 | `CAT (I): #PRESSED`         |
 | Called GUI-Adapter Method | `IGUIChildwindow.ClickOn()` |
 
 The Coresponding Option is
