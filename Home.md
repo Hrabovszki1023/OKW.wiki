@@ -32,5 +32,5 @@ A small collection of useful tools for GUI test automation:
 
 * [Angular Material Components](https://v8.material.angular.io/components/categories)
 * [Several formatters and validators](https://www.freeformatter.com)
-⋅* [XPath Tester](https://www.freeformatter.com/xpath-tester.html)
-⋅* [HTML validator](https://www.freeformatter.com/html-validator.html)
+ * [XPath Tester](https://www.freeformatter.com/xpath-tester.html)
+ * [HTML validator](https://www.freeformatter.com/html-validator.html)
