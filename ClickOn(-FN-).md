@@ -35,8 +35,8 @@ Page : Login
 User (I): John
 Password (I): ahjelpdqQ
 OK (A): #PRESSED
-```
-```gherkin
+
+Acceptance Criteria:
 WHEN Page IS Login AND 
      User IS John AND
  Password IS ahjelpdqQ AND
