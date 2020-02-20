@@ -8,21 +8,21 @@ Keyword executes a _double left-click_ on the GUI-Object with the functional nam
 | ----------|:-------------|
 | `FN`      | Functionalname of the GUI-Object|
 
-##Examples
+## Examples
 
 ### Default Usage
 
-## `ClickOn( FN )`
+## `DoubleClickOn( FN )`
 
-Keyword executes a _single left-click_ on the GUI-Object with the functional name `FN`.
+Keyword executes a _double left-click_ on the GUI-Object with the category name `CAT`.
 
 ### Parameter
 
 | Parameter | Description  |
 | ----------|:-------------|
-| `FN`      | Functionalname of the GUI-Object|
+| `CAT`     | Category name of the GUI-Object|
 
-##Examples
+## Examples
 
 ### Default Usage
 
