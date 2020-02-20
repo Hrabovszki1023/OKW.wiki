@@ -6,11 +6,20 @@ Keyword executes a _single left-click_ on the GUI-Object with the functional nam
 
 | Parameter | Description  |
 | ----------|:-------------|
-| `FN`      | Functionalname of the GUI-Object|
+| `CAT`     | Category name of GUI-Object|
+
+### Harmony´s Gherkin++ option
+
+| Parameter | Description  |
+| ----------|:-------------|
+| `#PRESSED`|    |
+
+
+The Coresponding Option is
 
 ## Examples
 
-### Default Usage
+### OKW Default Usage
 
 ```java
 EN.SelectWindow( "Login" )
@@ -18,3 +27,20 @@ EN.SelectWindow( "Login" )
   EN.SetValue( "Password"... )
   EN.ClickOn( "OK" )
 ```
+
+### Gherkin++ 
+```
+Categories:
+Page : Login
+User (I): John
+Password (I): ahjelpdqQ
+OK (A): #PRESSED
+```
+```gherkin
+WHEN Page IS Login AND 
+     User IS John AND
+ Password IS ahjelpdqQ AND
+       OK IS #PRESSED
+....
+```
+
