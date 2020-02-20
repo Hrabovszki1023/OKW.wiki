@@ -18,6 +18,7 @@
 * `DoubleClickOn( CAT )` - [[More...|DoubleClickOn( CAT )]]
 * `SetFocus( FN )` - [[More...|SetFocus( FN )]]
 * `SetValue( FN, Val )` - [[More...|SetValue( FN, Val )]]
+* `SetVar( VN, Val )` - [[More...|SetValue( VN, Val )]]
 * `Select( FN, Val )` - [[More...|Select( FN, Val )]]
 * `SelectMenu( FN )` - [[More...|SelectMenu( FN )]]
 * `SelectMenu( FN, Val )` - [[More...|SelectMenu( FN, Val )]]
@@ -39,6 +40,9 @@
 * `VerifyHasFocus( FN, ExpVal )` - [[More...|VerifyHasFocus( FN, ExpVal )]]
 * `VerifyIsActive( FN, ExpVal )` - [[More...|VerifyIsActive( FN, ExpVal )]]
 
+VerifyMaxLength( String FN, String ExpVal )
+VerifyMinLength( String FN, String ExpVal )
+
 ### VerifyCaption
 
 * `VerifyCaption( FN, ExpVal )` use for exact match. [[More...|VerifyCaption( FN, ExpVal )]]
@@ -57,6 +61,12 @@
 * `VerifyPlaceholderWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|VerifyPlaceholderWCM( FN, ExpVal )]]
 * `VerifyPlaceholderREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifyPlaceholderREGX( FN, ExpVal )]]
 
+### VerifySelectedValue
+
+* `VerifySelectedValue( FN, ExpVal )` use for exact match. [[More...|VerifySelectedValue( FN, ExpVal )]]
+* `VerifySelectedValueWCM( FN, ExpVal )` -> Wildcard match (`?` `*` `#`). [[More...|VerifySelectedValueWCM( FN, ExpVal )]]
+* `VerifySelectedValueREGX( FN, ExpVal )` -> Regular-expression match. [[More...|VerifySelectedValueREGX( FN, ExpVal )]]
+
 ### VerifyTooltip
 
 * `VerifyTooltip( FN, ExpVal )` use for exact match. [[More...|VerifyTooltip( FN, ExpVal )]]
@@ -66,17 +76,25 @@
 ## Memorize Values
 
 * `MemorizeExists( FN, MemKey )` - [[More...|MemorizeExists( FN, MemKey )]]
-* `MemorizeValue( FN, MemKey )` - [[More...|MemorizeValue( FN, MemKey )]]
+* `MemorizeHasFocus( FN, MemKey )` - [[More...|MemorizeHasFocus( FN, MemKey )]]
+* `MemorizeIsActive( CAT, MemKey )` - [[More...|MemorizeIsActive( CAT, MemKey )]]
+
 * `MemorizeCaption( FN, MemKey )` - [[More...|MemorizeCaption( FN, MemKey )]]
 * `MemorizeLabel( FN, MemKey )` - [[More...|MemorizeLabel( FN, MemKey )]]
 * `MemorizePlaceholder( FN, MemKey )` - [[More...|MemorizePlaceholder( FN, MemKey )]]
+* `MemorizeSelectedValue( CAT, MemKey )` - [[More...|MemorizeTooltip( CAT, MemKey )]]
 * `MemorizeTooltip( FN, MemKey )` - [[More...|MemorizeTooltip( FN, MemKey )]]
+* `MemorizeValue( FN, MemKey )` - [[More...|MemorizeValue( FN, MemKey )]]
 
 ## Log Values
 
-* `LogExists( FN )` - [[More...|LogExists( FN )]]
-* `LogValue( FN )` - [[More...|LogValue( FN )]]
+* `LogExists( CAT )` - [[More...|LogExists( CAT )]]
+* `LogHasFocus( CAT )` - [[More...|LogHasFocus( CAT )]]
+* `LogIsActive( CAT )` - [[More...|LogIsActive( CAT )]]
+
 * `LogCaption( FN )` - [[More...|LogCaption( FN )]]
+
 * `LogLabel( FN )` - [[More...|LogLabel( FN )]]
 * `LogPlaceholder( FN )` - [[More...|LogPlaceholder( FN )]]
 * `LogTooltip( FN )` - [[More...|LogTooltip( FN )]]
+* `LogValue( FN )` - [[More...|LogValue( FN )]]
