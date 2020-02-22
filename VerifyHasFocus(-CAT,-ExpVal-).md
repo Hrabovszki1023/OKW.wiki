@@ -37,13 +37,14 @@ EN.VerifyHasFocus( "PASSWORD", "YES" )
 
 ```
 Categories:
+
 User (I): John
 Password (IO): ahjelpdqQ; #FOCUS YES; #FOCUS NO
 OK (A): #PRESSED
 
 Acceptance Criteria:
+
 WHEN User IS John AND
  Password HAS #FOCUS
 THEN PASSWORD HAS #FOCUS
-
 ```
