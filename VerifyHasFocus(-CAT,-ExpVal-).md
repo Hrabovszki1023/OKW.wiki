@@ -43,6 +43,6 @@ OK (A): #PRESSED
 Acceptance Criteria:
 WHEN User IS John AND
  Password HAS #FOCUS
-WHEN PASSWORD HAS #FOCUS
+THEN PASSWORD HAS #FOCUS
 
 ```
