@@ -34,7 +34,8 @@ EN.VerifyHasFocus( "PASSWORD", "YES" )
 ```
 
 ### <img src="https://user-images.githubusercontent.com/15831418/75094375-b47a8e80-558a-11ea-9959-41d2569c21e6.png" height="23">
-```Cucumber
+
+```cucumber
 Categories:
 User (I): John
 Password (IO): ahjelpdqQ; #FOCUS YES; #FOCUS NO
