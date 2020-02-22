@@ -37,7 +37,7 @@
 ## Verifying
 
 * `VerifyExists( FN, ExpVal)` - [[More...|VerifyExists( FN, ExpVal )]]
-* `VerifyHasFocus( FN, ExpVal )` - [[More...|VerifyHasFocus( FN, ExpVal )]]
+* `VerifyHasFocus( CAT, ExpVal )` - [[More...|VerifyHasFocus( CAT, ExpVal )]]
 * `VerifyIsActive( FN, ExpVal )` - [[More...|VerifyIsActive( FN, ExpVal )]]
 
 VerifyMaxLength( String FN, String ExpVal )
