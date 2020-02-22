@@ -26,7 +26,7 @@ EN.SetValue( "Password"... )
 EN.ClickOn( "OK" )
 ```
 
-### <img src="https://user-images.githubusercontent.com/15831418/75094065-d292bf80-5587-11ea-9a32-595b8c45438b.png" height="50">
+### <img src="https://user-images.githubusercontent.com/15831418/75094065-d292bf80-5587-11ea-9a32-595b8c45438b.png" height="50">-Gherkin++
 ```
 Categories:
 User (I): John
