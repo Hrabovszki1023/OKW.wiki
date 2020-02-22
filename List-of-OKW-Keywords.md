@@ -16,7 +16,7 @@
 
 * `ClickOn( CAT )` - [[More...|ClickOn( CAT )]]
 * `DoubleClickOn( CAT )` - [[More...|DoubleClickOn( CAT )]]
-* `SetFocus( FN )` - [[More...|SetFocus( FN )]]
+* `SetFocus( CAT )` - [[More...|SetFocus( CAT )]]
 * `SetValue( FN, Val )` - [[More...|SetValue( FN, Val )]]
 * `SetVar( VN, Val )` - [[More...|SetValue( VN, Val )]]
 * `Select( FN, Val )` - [[More...|Select( FN, Val )]]
