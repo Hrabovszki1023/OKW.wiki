@@ -26,7 +26,7 @@ EN.SetValue( "Password"... )
 EN.ClickOn( "OK" )
 ```
 
-### ![harmony-logo-black](https://user-images.githubusercontent.com/15831418/75094065-d292bf80-5587-11ea-9a32-595b8c45438b.png?v=4&s=200)
+### ![harmony-logo-black](https://user-images.githubusercontent.com/15831418/75094065-d292bf80-5587-11ea-9a32-595b8c45438b.png =100x20)
 ```
 Categories:
 User (I): John
