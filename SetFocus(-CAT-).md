@@ -8,9 +8,10 @@ Keyword sets the focus to the GUI-Object with the Category name `CAT`.
 
 | Abstruction Level         | Expression                  |
 | ------------------------: | :---------------------------|
-| OKW                       | `SetFocus( CAT )`            |
-| Gherkin++                 | `CAT (I): #FOCUS`         |
-| Called GUI-Adapter Method | `IGUIChildwindow.Focus()` |
+| OKW                       | `SetFocus( CAT )`           |
+| Gherkin++ Category        | `CAT (I): #FOCUS`           |
+| Gherkin++ AC              | `WHEM CAT HAS #FOCUS`       |
+| Called OKW GUI-Adapter Method | `IGUIChildwindow.Focus()`   |
 
 ## Opponent
 
