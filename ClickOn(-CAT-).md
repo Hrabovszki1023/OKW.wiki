@@ -26,7 +26,7 @@ EN.SetValue( "Password"... )
 EN.ClickOn( "OK" )
 ```
 
-### Gherkin++
+### ![harmony-logo-black](https://user-images.githubusercontent.com/15831418/75094065-d292bf80-5587-11ea-9a32-595b8c45438b.png)
 ```
 Categories:
 User (I): John
