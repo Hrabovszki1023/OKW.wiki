@@ -20,7 +20,7 @@ Keyword verifies that the GUI object with the category name 'CAT' has the focus.
 
 ## Opponent
 
-See: [[SetFocus( CAT )|SetFocus( CAT )]], [[LogHasFocus( CAT )|LogHasFocus( CAT )]]
+See: [[SetFocus( CAT )|SetFocus( CAT )]],  [[LogHasFocus( CAT )|LogHasFocus( CAT )]]
 
 
 ## Examples
