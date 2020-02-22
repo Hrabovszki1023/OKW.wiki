@@ -32,11 +32,11 @@ EN.SetFocus( "User" )
 Categories:
 User (I): John
 Password (I): ahjelpdqQ
-OK (A): #PRESSED
+OK (A): #PRESSED; #FOUS
 
 Acceptance Criteria:
 WHEN User IS John AND
  Password IS ahjelpdqQ
-WHEN OK IS #PRESSED
+WHEN OK HAS #FOCUS
 
 ```
