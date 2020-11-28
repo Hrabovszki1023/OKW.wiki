@@ -1,8 +1,9 @@
 OpenKeyWord ist entstanden, um einen fertigen "Baukasten" für Testautomatisierungsprojekte anzubieten.
-- Die Testautomatisierung kämpft die immer wieder mit den selben typischen technischen Probleme wie Objekt-Erkennung und Synchronisation und es wird jeweils eine individuelle mehr oder minder gute Lösung gebaut.
+Die Testautomatisierung kämpft immer wieder mit den selben technischen Probleme, wie Objekt-Erkennung und Synchronisation.
+ und es wird jeweils eine individuelle mehr oder minder gute Lösung gebaut.
 
 OKW liefert vordefinierte elementare technologieunabhängigen Interaktionen, wie Select, SetValue, TypeKey, VerifyValue.
-Diese Interaktionen sind für HTML/Selenium GUI-Objekte bereits vollständig für die jeweiligen GUI-Objekt typen wie Textfelder, Buttons, Listen implementiert.
+Diese Interaktionen sind für HTML/Selenium GUI-Objekte bereits vollständig für die jeweiligen GUI-Objekttypen wie Textfelder, Buttons, Listen implementiert.
 
 ## Script-Synchronisation
 Script-Ausführung und Anwendungsausführung laufen asynchron ab und müssen immer wieder synchronisiert werden:
